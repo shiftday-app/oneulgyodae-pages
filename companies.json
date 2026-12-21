@@ -851,8 +851,21 @@
       "name": "한화솔루션",
       "sector": "화학",
       "category": "석유화학·정유·제철",
-      "patternId": "r4-2222",
-      "keywords": "한화,여수,울산,태양광"
+      "patternId": "hanwha-12-m4h2e4h2",
+      "keywords": "한화솔루션,한화,여수,울산,태양광,3조2교대,M4휴2E4휴2,12일,A1,B1,C1",
+      "anchorDate": "2026-12-11",
+      "teamCount": 3,
+      "teamOffsets": [
+        0,
+        4,
+        8
+      ],
+      "teamLabels": [
+        "A1",
+        "B1",
+        "C1"
+      ],
+      "verified": true
     },
     {
       "name": "한화솔루션 여수공장",
@@ -942,8 +955,23 @@
       "name": "롯데정밀화학",
       "sector": "화학",
       "category": "석유화학·정유·제철",
-      "patternId": "r4-2222",
-      "keywords": "롯데정밀화학,울산,대산,가성소다"
+      "patternId": "lotte-16-jujushimcho",
+      "keywords": "롯데정밀화학,정밀화학,롯데,울산,대산,가성소다,4조3교대,주심초,16일,A조,B조,C조,D조",
+      "anchorDate": "2026-12-01",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        4,
+        12,
+        8
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조",
+        "D조"
+      ],
+      "verified": true
     },
     {
       "name": "애경케미칼",
@@ -2547,8 +2575,19 @@
       "name": "롯데칠성음료",
       "sector": "음료",
       "category": "자동차·조선·식품·바이오",
-      "patternId": "r4-2222",
-      "keywords": "롯데칠성,충주,광주,음료"
+      "patternId": "lotte-14-j5h2y5h2",
+      "keywords": "롯데칠성,칠성,음료,2조2교대,주5휴2야5휴2,14일,1조,2조",
+      "anchorDate": "2026-12-07",
+      "teamCount": 2,
+      "teamOffsets": [
+        0,
+        7
+      ],
+      "teamLabels": [
+        "1조",
+        "2조"
+      ],
+      "verified": true
     },
     {
       "name": "하이트진로",
@@ -4894,6 +4933,1294 @@
         "B조",
         "C조",
         "D조"
+      ],
+      "verified": true
+    },
+    {
+      "name": "롯데첨단소재(여수3조)",
+      "sector": "화학",
+      "category": "석유화학·정유·제철",
+      "patternId": "lotte-12-emn",
+      "keywords": "롯데첨단소재,롯데,여수,3조,3조3교대,E4,M4,N4,12일,A조,B조,C조",
+      "anchorDate": "2026-12-12",
+      "teamCount": 3,
+      "teamOffsets": [
+        0,
+        8,
+        4
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조"
+      ],
+      "verified": true
+    },
+    {
+      "name": "롯데첨단소재(여수4조)",
+      "sector": "화학",
+      "category": "석유화학·정유·제철",
+      "patternId": "lotte-16-emnh",
+      "keywords": "롯데첨단소재,롯데,여수,4조,4조3교대,E4,휴,M4,N4,16일,A조,B조,C조,D조",
+      "anchorDate": "2026-12-05",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        4,
+        8,
+        12
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조",
+        "D조"
+      ],
+      "verified": true
+    },
+    {
+      "name": "롯데GS화학(여수)",
+      "sector": "화학",
+      "category": "석유화학·정유·제철",
+      "patternId": "r4-2222",
+      "keywords": "롯데GS화학,롯데,GS화학,여수,4조2교대,주야휴,8일,A조,B조,C조,D조",
+      "anchorDate": "2026-12-08",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        2,
+        4,
+        6
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조",
+        "D조"
+      ],
+      "verified": true
+    },
+    {
+      "name": "롯데MCC(여수)4조2교대",
+      "sector": "화학",
+      "category": "석유화학·정유·제철",
+      "patternId": "r4-2222",
+      "keywords": "롯데MCC,롯데,MCC,여수,4조2교대,주야휴,8일,A조,B조,C조,D조",
+      "anchorDate": "2026-12-02",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        6,
+        4,
+        2
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조",
+        "D조"
+      ],
+      "verified": true
+    },
+    {
+      "name": "롯데몰 동탄",
+      "sector": "유통",
+      "category": "석유화학·정유·제철",
+      "patternId": "lotte-6-juyabi",
+      "keywords": "롯데몰,롯데몰동탄,동탄,아울렛,유통,3조2교대,주주야야비비,6일,1조,2조,3조",
+      "anchorDate": "2026-12-03",
+      "teamCount": 3,
+      "teamOffsets": [
+        0,
+        2,
+        4
+      ],
+      "teamLabels": [
+        "1조",
+        "2조",
+        "3조"
+      ],
+      "verified": true
+    },
+    {
+      "name": "롯데베르살리스엘라스토머",
+      "sector": "화학",
+      "category": "석유화학·정유·제철",
+      "patternId": "lotte-16-emnh",
+      "keywords": "롯데베르살리스,베르살리스,엘라스토머,롯데,여수,4조3교대,E4,M4,N4,16일,A조,B조,C조,D조",
+      "anchorDate": "2026-12-11",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        4,
+        8,
+        12
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조",
+        "D조"
+      ],
+      "verified": true
+    },
+    {
+      "name": "롯데비피화학",
+      "sector": "화학",
+      "category": "석유화학·정유·제철",
+      "patternId": "lotte-16-emnh",
+      "keywords": "롯데비피화학,비피화학,롯데,여수,4조3교대,E4,M4,N4,16일,A조,B조,C조,D조",
+      "anchorDate": "2026-12-15",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        4,
+        8,
+        12
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조",
+        "D조"
+      ],
+      "verified": true
+    },
+    {
+      "name": "롯데에너지머티리얼즈",
+      "sector": "화학",
+      "category": "석유화학·정유·제철",
+      "patternId": "lotte-12-j4h2y4h2",
+      "keywords": "롯데에너지머티리얼즈,에너지머티리얼즈,롯데,일렉포일,3조2교대,주4휴2야4휴2,12일,A조,B조,C조",
+      "anchorDate": "2026-12-10",
+      "teamCount": 3,
+      "teamOffsets": [
+        0,
+        4,
+        8
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조"
+      ],
+      "verified": true
+    },
+    {
+      "name": "롯데에너지머티리얼즈(4조2교대)",
+      "sector": "화학",
+      "category": "석유화학·정유·제철",
+      "patternId": "r4-3333",
+      "keywords": "롯데에너지머티리얼즈,에너지머티리얼즈,롯데,일렉포일,4조2교대,3333,12일,1조,2조,3조,4조",
+      "anchorDate": "2026-12-10",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        9,
+        3,
+        6
+      ],
+      "teamLabels": [
+        "1조",
+        "2조",
+        "3조",
+        "4조"
+      ],
+      "verified": true
+    },
+    {
+      "name": "롯데이네오스화학(4조2교대)",
+      "sector": "화학",
+      "category": "석유화학·정유·제철",
+      "patternId": "r4-2222",
+      "keywords": "롯데이네오스화학,이네오스화학,이네오스,롯데,4조2교대,주야휴,8일,A조,B조,C조,D조",
+      "anchorDate": "2026-12-02",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        6,
+        4,
+        2
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조",
+        "D조"
+      ],
+      "verified": true
+    },
+    {
+      "name": "롯데정밀화학(4조2교대)",
+      "sector": "화학",
+      "category": "석유화학·정유·제철",
+      "patternId": "r4-2222",
+      "keywords": "롯데정밀화학,정밀화학,롯데,4조2교대,주야휴,8일,A조,B조,C조,D조",
+      "anchorDate": "2026-12-02",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        4,
+        6,
+        2
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조",
+        "D조"
+      ],
+      "verified": true
+    },
+    {
+      "name": "롯데첨단소재(4조2교대)",
+      "sector": "화학",
+      "category": "석유화학·정유·제철",
+      "patternId": "r4-2222",
+      "keywords": "롯데첨단소재,롯데,여수,4조2교대,MN,8일,A조,B조,C조,D조",
+      "anchorDate": "2026-12-08",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        2,
+        4,
+        6
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조",
+        "D조"
+      ],
+      "verified": true
+    },
+    {
+      "name": "롯데칠성 CH음료",
+      "sector": "음료",
+      "category": "자동차·조선·식품·바이오",
+      "patternId": "lotte-12-j4h2y4h2",
+      "keywords": "롯데칠성,칠성,CH음료,음료,3조2교대,주4휴2야4휴2,12일,A조,B조,C조",
+      "anchorDate": "2026-12-09",
+      "teamCount": 3,
+      "teamOffsets": [
+        0,
+        4,
+        8
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조"
+      ],
+      "verified": true
+    },
+    {
+      "name": "롯데케미칼(4조2교대)",
+      "sector": "화학",
+      "category": "석유화학·정유·제철",
+      "patternId": "r4-2222",
+      "keywords": "롯데케미칼,롯데,케미칼,4조2교대,주야휴,8일,A조,B조,C조,D조",
+      "anchorDate": "2026-12-01",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        5,
+        3,
+        7
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조",
+        "D조"
+      ],
+      "verified": true
+    },
+    {
+      "name": "롯데케미칼 3교대",
+      "sector": "화학",
+      "category": "석유화학·정유·제철",
+      "patternId": "lotte-21-juhujoya",
+      "keywords": "롯데케미칼,롯데,케미칼,3교대,주조야,21일,A조,B조,C조",
+      "anchorDate": "2026-12-07",
+      "teamCount": 3,
+      "teamOffsets": [
+        0,
+        14,
+        7
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조"
+      ],
+      "verified": true
+    },
+    {
+      "name": "롯데케미칼(대산)",
+      "sector": "화학",
+      "category": "석유화학·정유·제철",
+      "patternId": "lotte-16-emnh",
+      "keywords": "롯데케미칼,롯데,케미칼,대산,서산,4조3교대,E4,M4,N4,16일,A조,B조,C조,D조",
+      "anchorDate": "2026-12-11",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        4,
+        8,
+        12
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조",
+        "D조"
+      ],
+      "verified": true
+    },
+    {
+      "name": "롯데케미칼(대산4조2교대)",
+      "sector": "화학",
+      "category": "석유화학·정유·제철",
+      "patternId": "r4-2222",
+      "keywords": "롯데케미칼,롯데,케미칼,대산,4조2교대,주야휴,8일,1조,2조,3조,4조",
+      "anchorDate": "2026-12-02",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        6,
+        4,
+        2
+      ],
+      "teamLabels": [
+        "1조",
+        "2조",
+        "3조",
+        "4조"
+      ],
+      "verified": true
+    },
+    {
+      "name": "롯데케미칼(여수)",
+      "sector": "화학",
+      "category": "석유화학·정유·제철",
+      "patternId": "lotte-16-d4-o1-e4",
+      "keywords": "롯데케미칼,롯데,케미칼,여수,4조3교대,DEN,16일,A조,B조,C조,D조",
+      "anchorDate": "2026-12-03",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        4,
+        8,
+        12
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조",
+        "D조"
+      ],
+      "verified": true
+    },
+    {
+      "name": "롯데케미칼(여수)Pilot",
+      "sector": "화학",
+      "category": "석유화학·정유·제철",
+      "patternId": "r4-2222",
+      "keywords": "롯데케미칼,롯데,케미칼,여수,파일럿,Pilot,4조2교대,주야휴,8일,A조,B조,C조,D조",
+      "anchorDate": "2026-12-04",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        6,
+        2,
+        4
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조",
+        "D조"
+      ],
+      "verified": true
+    },
+    {
+      "name": "롯데케미칼(울산)",
+      "sector": "화학",
+      "category": "석유화학·정유·제철",
+      "patternId": "lotte-16-emnh",
+      "keywords": "롯데케미칼,롯데,케미칼,울산,4조3교대,E4,M4,N4,16일,A조,B조,C조,D조",
+      "anchorDate": "2026-12-15",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        4,
+        8,
+        12
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조",
+        "D조"
+      ],
+      "verified": true
+    },
+    {
+      "name": "롯데케미칼(울산4조2교대)",
+      "sector": "화학",
+      "category": "석유화학·정유·제철",
+      "patternId": "r4-2222",
+      "keywords": "롯데케미칼,롯데,케미칼,울산,4조2교대,주야휴,8일,A조,B조,C조,D조",
+      "anchorDate": "2026-12-01",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        5,
+        3,
+        7
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조",
+        "D조"
+      ],
+      "verified": true
+    },
+    {
+      "name": "롯데푸드(청주공장)",
+      "sector": "식품",
+      "category": "자동차·조선·식품·바이오",
+      "patternId": "lotte-14-j5h2y5h2",
+      "keywords": "롯데푸드,롯데,푸드,청주,청주공장,2조2교대,주5휴2야5휴2,14일,A조,B조",
+      "anchorDate": "2026-12-14",
+      "teamCount": 2,
+      "teamOffsets": [
+        0,
+        7
+      ],
+      "teamLabels": [
+        "A조",
+        "B조"
+      ],
+      "verified": true
+    },
+    {
+      "name": "한화",
+      "sector": "화학",
+      "category": "석유화학·정유·제철",
+      "patternId": "hanwha-16-1o3o2o",
+      "keywords": "한화,4조3교대,1·3·2,16일,A조,B조,C조,D조",
+      "anchorDate": "2026-12-01",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        12,
+        8,
+        4
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조",
+        "D조"
+      ],
+      "verified": true
+    },
+    {
+      "name": "한화 석유수지",
+      "sector": "화학",
+      "category": "석유화학·정유·제철",
+      "patternId": "lotte-16-emnh",
+      "keywords": "한화석유수지,한화,석유수지,4조3교대,E4,M4,N4,16일,A조,B조,C조,D조",
+      "anchorDate": "2026-12-02",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        12,
+        8,
+        4
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조",
+        "D조"
+      ],
+      "verified": true
+    },
+    {
+      "name": "한화글로벌(여수)",
+      "sector": "화학",
+      "category": "석유화학·정유·제철",
+      "patternId": "lotte-16-emnh",
+      "keywords": "한화글로벌,한화,여수,4조3교대,E4,M4,N4,16일,A조,B조,C조,D조",
+      "anchorDate": "2026-12-12",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        12,
+        8,
+        4
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조",
+        "D조"
+      ],
+      "verified": true
+    },
+    {
+      "name": "한화솔루션 (여수)",
+      "sector": "화학",
+      "category": "석유화학·정유·제철",
+      "patternId": "r4-2222",
+      "keywords": "한화솔루션,한화,여수,4조2교대,주야휴,8일,A조,B조,C조,D조",
+      "anchorDate": "2026-12-02",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        6,
+        4,
+        2
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조",
+        "D조"
+      ],
+      "verified": true
+    },
+    {
+      "name": "한화솔루션(3조2교대)",
+      "sector": "화학",
+      "category": "석유화학·정유·제철",
+      "patternId": "hanwha-12-m4h2e4h2",
+      "keywords": "한화솔루션,한화,3조2교대,M4휴2E4휴2,12일,A1,B1,C1",
+      "anchorDate": "2026-12-07",
+      "teamCount": 3,
+      "teamOffsets": [
+        0,
+        4,
+        8
+      ],
+      "teamLabels": [
+        "A1",
+        "B1",
+        "C1"
+      ],
+      "verified": true
+    },
+    {
+      "name": "한화솔루션(4조3교대)",
+      "sector": "화학",
+      "category": "석유화학·정유·제철",
+      "patternId": "lotte-16-emnh",
+      "keywords": "한화솔루션,한화,4조3교대,E4,M4,N4,16일,A조,B조,C조,D조",
+      "anchorDate": "2026-12-15",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        4,
+        8,
+        12
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조",
+        "D조"
+      ],
+      "verified": true
+    },
+    {
+      "name": "한화솔루션(TDI)",
+      "sector": "화학",
+      "category": "석유화학·정유·제철",
+      "patternId": "r4-2222",
+      "keywords": "한화솔루션,한화,TDI,4조2교대,주야휴,8일,A조,B조,C조,D조",
+      "anchorDate": "2026-12-02",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        6,
+        4,
+        2
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조",
+        "D조"
+      ],
+      "verified": true
+    },
+    {
+      "name": "한화솔루션(울산)",
+      "sector": "화학",
+      "category": "석유화학·정유·제철",
+      "patternId": "r4-2222",
+      "keywords": "한화솔루션,한화,울산,태양광,4조2교대,주야휴,8일,A조,B조,C조,D조",
+      "anchorDate": "2026-12-03",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        6,
+        4,
+        2
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조",
+        "D조"
+      ],
+      "verified": true
+    },
+    {
+      "name": "한화시스템",
+      "sector": "방산",
+      "category": "자동차·조선·식품·바이오",
+      "patternId": "hanwha-6-juyahu",
+      "keywords": "한화시스템,한화,3조2교대,주2휴1야2휴1,6일,A조,B조,C조",
+      "anchorDate": "2026-12-04",
+      "teamCount": 3,
+      "teamOffsets": [
+        0,
+        4,
+        2
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조"
+      ],
+      "verified": true
+    },
+    {
+      "name": "한화에너지(군산)",
+      "sector": "에너지",
+      "category": "석유화학·정유·제철",
+      "patternId": "hanwha-16-m4o2n4",
+      "keywords": "한화에너지,한화,군산,4조3교대,M4N4E4,16일,A조,B조,C조,D조",
+      "anchorDate": "2026-12-14",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        4,
+        8,
+        12
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조",
+        "D조"
+      ],
+      "verified": true
+    },
+    {
+      "name": "한화에너지(여수)",
+      "sector": "에너지",
+      "category": "석유화학·정유·제철",
+      "patternId": "hanwha-16-m4e4n4",
+      "keywords": "한화에너지,한화,여수,4조3교대,M4E4N4,16일,A조,B조,C조,D조",
+      "anchorDate": "2026-12-01",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        12,
+        4,
+        8
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조",
+        "D조"
+      ],
+      "verified": true
+    },
+    {
+      "name": "한화유로메트로",
+      "sector": "화학",
+      "category": "석유화학·정유·제철",
+      "patternId": "hanwha-6-juyabi",
+      "keywords": "한화유로메트로,한화,유로메트로,3조2교대,주2야2비2,6일,A조,B조,C조",
+      "anchorDate": "2026-12-02",
+      "teamCount": 3,
+      "teamOffsets": [
+        0,
+        4,
+        2
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조"
+      ],
+      "verified": true
+    },
+    {
+      "name": "한화종합화학",
+      "sector": "화학",
+      "category": "석유화학·정유·제철",
+      "patternId": "lotte-16-emnh",
+      "keywords": "한화종합화학,한화,4조3교대,E4,M4,N4,16일,A조,B조,C조,D조",
+      "anchorDate": "2026-12-08",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        8,
+        12,
+        4
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조",
+        "D조"
+      ],
+      "verified": true
+    },
+    {
+      "name": "한화종합화학(3조)",
+      "sector": "화학",
+      "category": "석유화학·정유·제철",
+      "patternId": "hanwha-12-ju-m4-o2-e4",
+      "keywords": "한화종합화학,한화,3조3교대,주M4E4,12일,A조,B조,C조",
+      "anchorDate": "2026-12-08",
+      "teamCount": 3,
+      "teamOffsets": [
+        0,
+        4,
+        8
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조"
+      ],
+      "verified": true
+    },
+    {
+      "name": "한화컴파운드",
+      "sector": "화학",
+      "category": "석유화학·정유·제철",
+      "patternId": "hanwha-3-hu-ju-ya",
+      "keywords": "한화컴파운드,한화컴파운드_1근,후주야,3교대,3일,1근,2근,3근",
+      "anchorDate": "2026-12-01",
+      "teamCount": 3,
+      "teamOffsets": [
+        0,
+        1,
+        2
+      ],
+      "teamLabels": [
+        "1근",
+        "2근",
+        "3근"
+      ],
+      "verified": true
+    },
+    {
+      "name": "한화케미칼(4조2교대)",
+      "sector": "화학",
+      "category": "석유화학·정유·제철",
+      "patternId": "r4-2222",
+      "keywords": "한화케미칼,한화,4조2교대,주야휴,8일,A조,B조,C조,D조",
+      "anchorDate": "2026-12-02",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        6,
+        4,
+        2
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조",
+        "D조"
+      ],
+      "verified": true
+    },
+    {
+      "name": "한화케미칼(여수)",
+      "sector": "화학",
+      "category": "석유화학·정유·제철",
+      "patternId": "lotte-16-emnh",
+      "keywords": "한화케미칼,한화,여수,4조3교대,E4,M4,N4,16일,A조,B조,C조,D조",
+      "anchorDate": "2026-12-15",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        4,
+        8,
+        12
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조",
+        "D조"
+      ],
+      "verified": true
+    },
+    {
+      "name": "한화케미칼(DCPD)",
+      "sector": "화학",
+      "category": "석유화학·정유·제철",
+      "patternId": "lotte-16-emnh",
+      "keywords": "한화케미칼,한화,DCPD,4조3교대,E4,M4,N4,16일,A조,B조,C조,D조",
+      "anchorDate": "2026-12-16",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        12,
+        8,
+        4
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조",
+        "D조"
+      ],
+      "verified": true
+    },
+    {
+      "name": "한화케미칼(TDI)",
+      "sector": "화학",
+      "category": "석유화학·정유·제철",
+      "patternId": "hanwha-16-e4-o-m4-o-n4-oo",
+      "keywords": "한화케미칼,한화,TDI,4조3교대,E4M4N4,16일,A조,B조,C조,D조",
+      "anchorDate": "2026-12-05",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        12,
+        8,
+        4
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조",
+        "D조"
+      ],
+      "verified": true
+    },
+    {
+      "name": "한화케미칼(울산1)",
+      "sector": "화학",
+      "category": "석유화학·정유·제철",
+      "patternId": "lotte-16-emnh",
+      "keywords": "한화케미칼,한화,울산,4조3교대,E4,M4,N4,16일,A조,B조,C조,D조",
+      "anchorDate": "2026-12-01",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        4,
+        8,
+        12
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조",
+        "D조"
+      ],
+      "verified": true
+    },
+    {
+      "name": "한화케미칼(울산2)",
+      "sector": "화학",
+      "category": "석유화학·정유·제철",
+      "patternId": "lotte-16-emnh",
+      "keywords": "한화케미칼,한화,울산,4조3교대,E4,M4,N4,16일,A조,B조,C조,D조",
+      "anchorDate": "2026-12-05",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        12,
+        8,
+        4
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조",
+        "D조"
+      ],
+      "verified": true
+    },
+    {
+      "name": "한화케미칼(폴리실리콘)",
+      "sector": "화학",
+      "category": "석유화학·정유·제철",
+      "patternId": "hanwha-16-e4-o-m4-n4-ooo",
+      "keywords": "한화케미칼,한화,폴리실리콘,4조3교대,E4M4N4,16일,A조,B조,C조,D조",
+      "anchorDate": "2026-12-15",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        4,
+        8,
+        12
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조",
+        "D조"
+      ],
+      "verified": true
+    },
+    {
+      "name": "한화큐셀(4조2교대)",
+      "sector": "화학",
+      "category": "석유화학·정유·제철",
+      "patternId": "hanwha-12-3-juyahu",
+      "keywords": "한화큐셀,한화,4조2교대,주3휴3야3휴3,12일,A조,B조,C조,D조",
+      "anchorDate": "2026-12-11",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        9,
+        3,
+        6
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조",
+        "D조"
+      ],
+      "verified": true
+    },
+    {
+      "name": "한화큐셀코리아",
+      "sector": "화학",
+      "category": "석유화학·정유·제철",
+      "patternId": "hanwha-21-qcells",
+      "keywords": "한화큐셀코리아,한화,3조3교대,21일,M·E·N,A조,B조,C조",
+      "anchorDate": "2026-12-01",
+      "teamCount": 3,
+      "teamOffsets": [
+        0,
+        14,
+        7
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조"
+      ],
+      "verified": true
+    },
+    {
+      "name": "한화토탈(4조2교대)",
+      "sector": "Capstec SK",
+      "category": "SK picglobal",
+      "patternId": "SK",
+      "keywords": "SK E&S 나래에너지",
+      "anchorDate": "2026-12-05",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        6,
+        2,
+        4
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조",
+        "D조"
+      ],
+      "verified": true
+    },
+    {
+      "name": "Capstec SK",
+      "sector": "SK",
+      "category": "SK아이이테크놀로지",
+      "patternId": "SK E&S 나래에너지",
+      "keywords": "SK picglobal",
+      "anchorDate": "2026-12-07",
+      "teamCount": 3,
+      "teamOffsets": [
+        0,
+        2,
+        4
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조"
+      ],
+      "verified": true
+    },
+    {
+      "name": "SK",
+      "sector": "에너지",
+      "category": "석유화학·정유·제철",
+      "patternId": "r4-2222",
+      "keywords": "SK,SK주식회사,4조2교대,야휴,8일,M·N,1조,2조,3조,4조",
+      "anchorDate": "2026-12-04",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        2,
+        6,
+        4
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조",
+        "D조"
+      ],
+      "verified": true
+    },
+    {
+      "name": "SK E&S 나래에너지",
+      "sector": "에너지",
+      "category": "석유화학·정유·제철",
+      "patternId": "r4-2222",
+      "keywords": "SK E&S,나래에너지,SK,4조2교대,주야휴,8일,D·N,A조,B조,C조,D조",
+      "anchorDate": "2026-12-01",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        6,
+        4,
+        2
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조",
+        "D조"
+      ],
+      "verified": true
+    },
+    {
+      "name": "SK picglobal",
+      "sector": "화학",
+      "category": "석유화학·정유·제철",
+      "patternId": "skpic-16-n4-s4-m4",
+      "keywords": "SK picglobal,SKpicglobal,피지글로벌,4조3교대,M·N·S,16일,1조,2조,3조,4조",
+      "anchorDate": "2026-12-06",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        8,
+        12,
+        4
+      ],
+      "teamLabels": [
+        "1조",
+        "2조",
+        "3조",
+        "4조"
+      ],
+      "verified": true
+    },
+    {
+      "name": "SK아이이테크놀로지",
+      "sector": "배터리소재",
+      "category": "석유화학·정유·제철",
+      "patternId": "hanwha-12-3-juyahu",
+      "keywords": "SK아이이테크놀로지,SKAG,SKIET,4조2교대,야3주3,12일,A,B,C,D",
+      "anchorDate": "2026-12-02",
+      "teamCount": 4,
+      "teamOffsets": [
+        6,
+        3,
+        9,
+        0
+      ],
+      "teamLabels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "verified": true
+    },
+    {
+      "name": "SKC(수원)",
+      "sector": "SKC에보닉(울산)",
+      "category": "SKGC",
+      "patternId": "SKC코오롱PI",
+      "keywords": "SKC페라이트",
+      "anchorDate": "2026-12-02",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        15,
+        10,
+        5
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조",
+        "D조"
+      ],
+      "verified": true
+    },
+    {
+      "name": "SKC에보닉(울산)",
+      "sector": "화학",
+      "category": "석유화학·정유·제철",
+      "patternId": "lotte-16-emnh",
+      "keywords": "SKC에보닉,SKC,에보닉,울산,4조3교대,E4,M4,N4,16일,A조,B조,C조,D조",
+      "anchorDate": "2026-12-01",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        4,
+        8,
+        12
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조",
+        "D조"
+      ],
+      "verified": true
+    },
+    {
+      "name": "SKC코오롱PI",
+      "sector": "화학",
+      "category": "석유화학·정유·제철",
+      "patternId": "skc-8-juyahu4",
+      "keywords": "SKC코오롱PI,SKC,코오롱PI,4조2교대,주2야2휴4,8일,A조,B조,C조,D조",
+      "anchorDate": "2026-12-04",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        6,
+        4,
+        2
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조",
+        "D조"
+      ],
+      "verified": true
+    },
+    {
+      "name": "SKC페라이트",
+      "sector": "소재",
+      "category": "석유화학·정유·제철",
+      "patternId": "skc-12-ju4-ya4",
+      "keywords": "SKC페라이트,SKC,페라이트,3조2교대,주4야4휴2,12일,A조,B조,C조",
+      "anchorDate": "2026-12-02",
+      "teamCount": 3,
+      "teamOffsets": [
+        0,
+        8,
+        4
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조"
+      ],
+      "verified": true
+    },
+    {
+      "name": "SKGC",
+      "sector": "화학",
+      "category": "석유화학·정유·제철",
+      "patternId": "skpic-16-n4-s4-m4",
+      "keywords": "SKGC,SK,4조3교대,M·N·S,16일,1조,2조,3조,4조",
+      "anchorDate": "2026-12-07",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        8,
+        1,
+        4
+      ],
+      "teamLabels": [
+        "1조",
+        "2조",
+        "3조",
+        "4조"
+      ],
+      "verified": true
+    },
+    {
+      "name": "SKGC(4조2교대)",
+      "sector": "화학",
+      "category": "석유화학·정유·제철",
+      "patternId": "r4-2222",
+      "keywords": "SKGC,SK,4조2교대,주야휴,8일,1조,2조,3조,4조",
+      "anchorDate": "2027-01-03",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        2,
+        6,
+        4
+      ],
+      "teamLabels": [
+        "1조",
+        "2조",
+        "3조",
+        "4조"
+      ],
+      "verified": true
+    },
+    {
+      "name": "SKMA",
+      "sector": "화학",
+      "category": "석유화학·정유·제철",
+      "patternId": "hanwha-12-3-juyahu",
+      "keywords": "SKMA,SK,4조2교대,주3야3,12일,A,B,C,D",
+      "anchorDate": "2027-01-01",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        9,
+        3,
+        6
+      ],
+      "teamLabels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "verified": true
+    },
+    {
+      "name": "SK가스",
+      "sector": "에너지",
+      "category": "석유화학·정유·제철",
+      "patternId": "skgas-6-bi-ju-ya",
+      "keywords": "SK가스,SK,3조2교대,비·주·야,6일,A조,B조,C조",
+      "anchorDate": "2026-12-01",
+      "teamCount": 3,
+      "teamOffsets": [
+        0,
+        2,
+        4
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조"
       ],
       "verified": true
     }
