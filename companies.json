@@ -1,8 +1,8 @@
 {
   "format": "gyodae-companies",
   "version": 2,
-  "updatedAt": "2026-12-21T18:27:00+09:00",
-  "source": "교대근무 built-in seed v1.4.2 (실측 근무표 회사·조 명칭·오프셋 반영 376곳)",
+  "updatedAt": "2026-12-21T18:45:00+09:00",
+  "source": "교대근무 built-in seed v1.4.2 (실측 근무표 회사·조 명칭·오프셋 반영 407곳)",
   "categories": [
     {
       "name": "반도체·전자·디스플레이",
@@ -4119,6 +4119,775 @@
         15,
         10,
         5
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조",
+        "D조"
+      ],
+      "verified": true
+    },
+    {
+      "name": "LG디스플레이(4조2교대)",
+      "sector": "디스플레이",
+      "category": "반도체·전자·디스플레이",
+      "patternId": "r4-3333",
+      "keywords": "LG디스플레이,LGD,LG DISPLAY,4조2교대,주3휴3야3휴3,A조,B조,C조,D조",
+      "anchorDate": "2026-10-26",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        3,
+        9,
+        6
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조",
+        "D조"
+      ],
+      "verified": true
+    },
+    {
+      "name": "LG디스플레이(3조2교대)",
+      "sector": "디스플레이",
+      "category": "반도체·전자·디스플레이",
+      "patternId": "r32-4242",
+      "keywords": "LG디스플레이,LGD,LG Display,CO,3조2교대,주4휴2야4휴2,A조,B조,C조",
+      "anchorDate": "2026-10-25",
+      "teamCount": 3,
+      "teamOffsets": [
+        0,
+        8,
+        4
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조"
+      ],
+      "verified": true
+    },
+    {
+      "name": "LG디스플레이(NEW)",
+      "sector": "디스플레이",
+      "category": "반도체·전자·디스플레이",
+      "patternId": "lgd-new-28",
+      "keywords": "LG디스플레이,LGD,LG DISPLAY,NEW,4조3교대,28일,1·2·3,A,B,C,D",
+      "anchorDate": "2026-10-05",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        7,
+        14,
+        21
+      ],
+      "teamLabels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "verified": true
+    },
+    {
+      "name": "LG디스플레이(5조3교대)",
+      "sector": "디스플레이",
+      "category": "반도체·전자·디스플레이",
+      "patternId": "lgd-5jo-20",
+      "keywords": "LG디스플레이,LGD,5조3교대,20일,1·2·3,A,B,C,D,E",
+      "anchorDate": "2026-10-13",
+      "teamCount": 5,
+      "teamOffsets": [
+        0,
+        4,
+        16,
+        8,
+        12
+      ],
+      "teamLabels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "verified": true
+    },
+    {
+      "name": "LG디스플레이(3조3교대)",
+      "sector": "디스플레이",
+      "category": "반도체·전자·디스플레이",
+      "patternId": "lgd-21-e5n5d5",
+      "keywords": "LG디스플레이,LGD,3조3교대,21일,후·전·야·휴,A조,B조,C조",
+      "anchorDate": "2026-10-12",
+      "teamCount": 3,
+      "teamOffsets": [
+        0,
+        7,
+        14
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조"
+      ],
+      "verified": true
+    },
+    {
+      "name": "LG디스플레이(4조3교대 신형)",
+      "sector": "디스플레이",
+      "category": "반도체·전자·디스플레이",
+      "patternId": "lgd-28-777",
+      "keywords": "LG디스플레이,LGD,LGDisplay,4조3교대,신형,28일,전·후·야·휴,A,B,C,D",
+      "anchorDate": "2026-11-04",
+      "teamCount": 4,
+      "teamLabels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "teamCycles": [
+        [
+          "EVENING",
+          "EVENING",
+          "EVENING",
+          "EVENING",
+          "EVENING",
+          "EVENING",
+          "EVENING",
+          "OFF",
+          "OFF",
+          "NIGHT",
+          "NIGHT",
+          "NIGHT",
+          "NIGHT",
+          "NIGHT",
+          "NIGHT",
+          "NIGHT",
+          "OFF",
+          "OFF",
+          "DAY",
+          "DAY",
+          "DAY",
+          "DAY",
+          "DAY",
+          "DAY",
+          "DAY",
+          "OFF",
+          "OFF"
+        ],
+        [
+          "OFF",
+          "OFF",
+          "NIGHT",
+          "NIGHT",
+          "NIGHT",
+          "NIGHT",
+          "NIGHT",
+          "NIGHT",
+          "NIGHT",
+          "OFF",
+          "OFF",
+          "OFF",
+          "DAY",
+          "DAY",
+          "DAY",
+          "DAY",
+          "DAY",
+          "DAY",
+          "DAY",
+          "OFF",
+          "OFF",
+          "EVENING",
+          "EVENING",
+          "EVENING",
+          "EVENING",
+          "EVENING",
+          "EVENING",
+          "EVENING"
+        ],
+        [
+          "NIGHT",
+          "NIGHT",
+          "OFF",
+          "OFF",
+          "OFF",
+          "DAY",
+          "DAY",
+          "DAY",
+          "DAY",
+          "DAY",
+          "DAY",
+          "DAY",
+          "OFF",
+          "OFF",
+          "EVENING",
+          "EVENING",
+          "EVENING",
+          "EVENING",
+          "EVENING",
+          "EVENING",
+          "EVENING",
+          "OFF",
+          "OFF",
+          "NIGHT",
+          "NIGHT",
+          "NIGHT",
+          "NIGHT",
+          "NIGHT"
+        ],
+        [
+          "DAY",
+          "DAY",
+          "DAY",
+          "DAY",
+          "DAY",
+          "OFF",
+          "OFF",
+          "EVENING",
+          "EVENING",
+          "EVENING",
+          "EVENING",
+          "EVENING",
+          "EVENING",
+          "EVENING",
+          "OFF",
+          "OFF",
+          "NIGHT",
+          "NIGHT",
+          "NIGHT",
+          "NIGHT",
+          "NIGHT",
+          "NIGHT",
+          "NIGHT",
+          "OFF",
+          "OFF",
+          "OFF",
+          "DAY",
+          "DAY"
+        ]
+      ],
+      "verified": true
+    },
+    {
+      "name": "LGD협력사(3조2교대)",
+      "sector": "디스플레이·협력사",
+      "category": "반도체·전자·디스플레이",
+      "patternId": "lgd-12-juyabi",
+      "keywords": "LGD협력사,LGD,협력사,3조2교대,주4비2야4비2,비,A조,B조,C조",
+      "anchorDate": "2026-10-29",
+      "teamCount": 3,
+      "teamOffsets": [
+        0,
+        8,
+        4
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조"
+      ],
+      "verified": true
+    },
+    {
+      "name": "LG이노텍(광주)",
+      "sector": "전자부품",
+      "category": "반도체·전자·디스플레이",
+      "patternId": "r32-4242",
+      "keywords": "LG이노텍,이노텍,광주,3조2교대,주4휴2야4휴2,A조,B조,C조",
+      "anchorDate": "2026-10-30",
+      "teamCount": 3,
+      "teamOffsets": [
+        0,
+        4,
+        8
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조"
+      ],
+      "verified": true
+    },
+    {
+      "name": "LG이노텍(구미)",
+      "sector": "전자부품",
+      "category": "반도체·전자·디스플레이",
+      "patternId": "r32-4242",
+      "keywords": "LG이노텍,이노텍,구미,3조2교대,주4휴2야4휴2,A조,B조,C조",
+      "anchorDate": "2026-10-30",
+      "teamCount": 3,
+      "teamOffsets": [
+        0,
+        4,
+        8
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조"
+      ],
+      "verified": true
+    },
+    {
+      "name": "LG이노텍(청주)",
+      "sector": "전자부품",
+      "category": "반도체·전자·디스플레이",
+      "patternId": "lgd-24-n6s6e6",
+      "keywords": "LG이노텍,이노텍,청주,4조3교대,24일,야6조6후6,조·야·후,A조,B조,C조,D조",
+      "anchorDate": "2026-10-10",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        18,
+        12,
+        6
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조",
+        "D조"
+      ],
+      "verified": true
+    },
+    {
+      "name": "LG이노텍(청주3조2교대)",
+      "sector": "전자부품",
+      "category": "반도체·전자·디스플레이",
+      "patternId": "r32-4242",
+      "keywords": "LG이노텍,이노텍,청주,3조2교대,주4휴2야4휴2,A조,B조,C조",
+      "anchorDate": "2026-11-23",
+      "teamCount": 3,
+      "teamOffsets": [
+        0,
+        4,
+        8
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조"
+      ],
+      "verified": true
+    },
+    {
+      "name": "LG이노텍(파주)",
+      "sector": "전자부품",
+      "category": "반도체·전자·디스플레이",
+      "patternId": "r32-4242",
+      "keywords": "LG이노텍,이노텍,파주,3조2교대,주4휴2야4휴2,A조,B조,C조",
+      "anchorDate": "2026-11-23",
+      "teamCount": 3,
+      "teamOffsets": [
+        0,
+        4,
+        8
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조"
+      ],
+      "verified": true
+    },
+    {
+      "name": "LG전자 PDP(3조3교대)",
+      "sector": "전자",
+      "category": "반도체·전자·디스플레이",
+      "patternId": "lgd-21-7-7-1-6",
+      "keywords": "LG전자,PDP,3조3교대,21일,전·후·야·휴,A조,B조,C조",
+      "anchorDate": "2026-11-29",
+      "teamCount": 3,
+      "teamOffsets": [
+        0,
+        14,
+        7
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조"
+      ],
+      "verified": true
+    },
+    {
+      "name": "LG전자(3조2교대)",
+      "sector": "전자",
+      "category": "반도체·전자·디스플레이",
+      "patternId": "r32-4242",
+      "keywords": "LG전자,3조2교대,주4휴2야4휴2,A조,B조,C조",
+      "anchorDate": "2026-11-22",
+      "teamCount": 3,
+      "teamOffsets": [
+        0,
+        8,
+        4
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조"
+      ],
+      "verified": true
+    },
+    {
+      "name": "LG캡스텍",
+      "sector": "보안·시설관리",
+      "category": "보안·물류·교통",
+      "patternId": "r32-4242",
+      "keywords": "LG캡스텍,캡스텍,3조2교대,주4휴2야4휴2,A,B,C",
+      "anchorDate": "2026-12-01",
+      "teamCount": 3,
+      "teamOffsets": [
+        0,
+        8,
+        4
+      ],
+      "teamLabels": [
+        "A",
+        "B",
+        "C"
+      ],
+      "verified": true
+    },
+    {
+      "name": "LG화학 여수공장 PC",
+      "sector": "석유화학",
+      "category": "석유화학·정유·제철",
+      "patternId": "lg-6-meeoo",
+      "keywords": "LG화학,여수,여수공장,PC,3조,6일,M·E·휴,A조,B조,C조",
+      "anchorDate": "2026-11-30",
+      "teamCount": 3,
+      "teamOffsets": [
+        0,
+        2,
+        4
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조"
+      ],
+      "verified": true
+    },
+    {
+      "name": "LG화학(김천)",
+      "sector": "석유화학",
+      "category": "석유화학·정유·제철",
+      "patternId": "lg-16-4-2-4-1",
+      "keywords": "LG화학,김천,4조3교대,16일,주4휴2야4휴1오4휴1,A조,B조,C조,D조",
+      "anchorDate": "2026-11-18",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        12,
+        8,
+        4
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조",
+        "D조"
+      ],
+      "verified": true
+    },
+    {
+      "name": "LG화학(김천4조2교대)",
+      "sector": "석유화학",
+      "category": "석유화학·정유·제철",
+      "patternId": "r4-2222",
+      "keywords": "LG화학,김천,4조2교대,주2휴2야2휴2,A조,B조,C조,D조",
+      "anchorDate": "2026-11-26",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        2,
+        6,
+        4
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조",
+        "D조"
+      ],
+      "verified": true
+    },
+    {
+      "name": "LG화학(나주)",
+      "sector": "석유화학",
+      "category": "석유화학·정유·제철",
+      "patternId": "lg-16-m4o1n4o2e4o1",
+      "keywords": "LG화학,나주,4조3교대,16일,M·N·E·휴,A조,B조,C조,D조",
+      "anchorDate": "2026-11-24",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        12,
+        8,
+        4
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조",
+        "D조"
+      ],
+      "verified": true
+    },
+    {
+      "name": "LG화학(나주4조2교대)",
+      "sector": "석유화학",
+      "category": "석유화학·정유·제철",
+      "patternId": "r4-2222",
+      "keywords": "LG화학,나주,4조2교대,주2휴2야2휴2,1조,2조,3조,4조",
+      "anchorDate": "2026-11-30",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        2,
+        4,
+        6
+      ],
+      "teamLabels": [
+        "1조",
+        "2조",
+        "3조",
+        "4조"
+      ],
+      "verified": true
+    },
+    {
+      "name": "LG화학(여수4조2교대)",
+      "sector": "석유화학",
+      "category": "석유화학·정유·제철",
+      "patternId": "r4-2222",
+      "keywords": "LG화학,여수,4조2교대,주2휴2야2휴2,A조,B조,C조,D조",
+      "anchorDate": "2026-11-30",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        2,
+        4,
+        6
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조",
+        "D조"
+      ],
+      "verified": true
+    },
+    {
+      "name": "LG화학(당진)",
+      "sector": "석유화학",
+      "category": "석유화학·정유·제철",
+      "patternId": "r4-2222",
+      "keywords": "LG화학,당진,4조2교대,주2휴2야2휴2,A,B,C,D",
+      "anchorDate": "2026-11-30",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        4,
+        6,
+        2
+      ],
+      "teamLabels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "verified": true
+    },
+    {
+      "name": "LG화학(오창)",
+      "sector": "석유화학",
+      "category": "석유화학·정유·제철",
+      "patternId": "lg-21-jungcho",
+      "keywords": "LG화학,오창,3조3교대,21일,중·초·야·휴,A조,B조,C조",
+      "anchorDate": "2026-11-30",
+      "teamCount": 3,
+      "teamOffsets": [
+        0,
+        14,
+        7
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조"
+      ],
+      "verified": true
+    },
+    {
+      "name": "LG화학(익산전지재료)",
+      "sector": "석유화학",
+      "category": "석유화학·정유·제철",
+      "patternId": "lg-21-jungchojuhuya",
+      "keywords": "LG화학,익산,전지재료,3조,21일,중·초·주·후·야·휴,A조,B조,C조",
+      "anchorDate": "2026-11-30",
+      "teamCount": 3,
+      "teamOffsets": [
+        0,
+        7,
+        14
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조"
+      ],
+      "verified": true
+    },
+    {
+      "name": "LG화학(익산)",
+      "sector": "석유화학",
+      "category": "석유화학·정유·제철",
+      "patternId": "lg-21-e7m7n7",
+      "keywords": "LG화학,익산,3조3교대,21일,E·M·N,A조,B조,C조",
+      "anchorDate": "2026-11-29",
+      "teamCount": 3,
+      "teamOffsets": [
+        0,
+        7,
+        14
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조"
+      ],
+      "verified": true
+    },
+    {
+      "name": "LG화학(주야비)",
+      "sector": "석유화학",
+      "category": "석유화학·정유·제철",
+      "patternId": "lg-3-juyabi",
+      "keywords": "LG화학,주야비,3일,비·주·야,A조,B조,C조",
+      "anchorDate": "2026-12-01",
+      "teamCount": 3,
+      "teamOffsets": [
+        0,
+        1,
+        2
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조"
+      ],
+      "verified": true
+    },
+    {
+      "name": "GS",
+      "sector": "정유",
+      "category": "석유화학·정유·제철",
+      "patternId": "gs-16-m4o3n4s4o1",
+      "keywords": "GS,GS_A,M·N·S·휴,4조3교대,16일,A,B,C,D",
+      "anchorDate": "2026-11-29",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        12,
+        8,
+        4
+      ],
+      "teamLabels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "verified": true
+    },
+    {
+      "name": "GSC",
+      "sector": "정유",
+      "category": "석유화학·정유·제철",
+      "patternId": "gs-16-m4o3n4s4o1",
+      "keywords": "GSC,GSC_A,GS,M·N·S·휴,4조3교대,16일,A,B,C,D",
+      "anchorDate": "2026-11-29",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        12,
+        8,
+        4
+      ],
+      "teamLabels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "verified": true
+    },
+    {
+      "name": "GS E",
+      "sector": "정유·에너지",
+      "category": "석유화학·정유·제철",
+      "patternId": "gs-e-8-ddnoo",
+      "keywords": "GS E,GS E_1파트,GS E_1파트~4파트,4조2교대,8일,D·N·휴,1파트,2파트,3파트,4파트",
+      "anchorDate": "2026-11-24",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        6,
+        4,
+        2
+      ],
+      "teamLabels": [
+        "1파트",
+        "2파트",
+        "3파트",
+        "4파트"
+      ],
+      "verified": true
+    },
+    {
+      "name": "GS칼텍스(군산실증센터)",
+      "sector": "정유",
+      "category": "석유화학·정유·제철",
+      "patternId": "r4-jujuyayahu4",
+      "keywords": "GS칼텍스,칼텍스,군산,군산실증센터,실증센터,4조2교대,주2야2휴4,A,B,C,D",
+      "anchorDate": "2026-11-28",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        6,
+        4,
+        2
+      ],
+      "teamLabels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "verified": true
+    },
+    {
+      "name": "GS칼텍스(인천물류센터)",
+      "sector": "정유",
+      "category": "석유화학·정유·제철",
+      "patternId": "gs-12-n3os3om3o",
+      "keywords": "GS칼텍스,칼텍스,인천,인천물류센터,물류센터,4조3교대,12일,N·S·M·휴,A조,B조,C조,D조",
+      "anchorDate": "2026-12-01",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        6,
+        9,
+        3
       ],
       "teamLabels": [
         "A조",
