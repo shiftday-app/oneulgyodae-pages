@@ -182,7 +182,7 @@
   <header class="hero">
     <span class="app">교대근무 · com.jin.shiftalarm.store</span>
     <h1>개인정보처리방침</h1>
-    <p>시행일 2026년 12월 21일</p>
+    <p>시행일 2026년 12월 22일 (v1.7.2 개정)</p>
   </header>
 
   <div class="meta">
@@ -194,9 +194,9 @@
       <dt>운영자</dt>
       <dd>교대근무 개발자</dd>
       <dt>문의처</dt>
-      <dd><a href="mailto:tidzmtmzkftl2@naver.com">tidzmtmzkftl2@naver.com</a></dd>
+      <dd>앱 내 [설정 → 오류 문제 보고] (출시 전 스토어 전용 이메일 반영 예정)</dd>
       <dt>시행일</dt>
-      <dd>2026년 12월 21일</dd>
+      <dd>2026년 12월 22일</dd>
     </dl>
   </div>
 
@@ -210,8 +210,9 @@
       <li><a href="#s5">제3자 제공 및 처리 위탁</a></li>
       <li><a href="#s6">이용자의 권리</a></li>
       <li><a href="#s7">자동 수집 정보 및 광고</a></li>
-      <li><a href="#s8">개인정보 보호책임자</a></li>
-      <li><a href="#s9">방침의 변경</a></li>
+      <li><a href="#s8">만 14세 미만 아동 및 파기 절차</a></li>
+      <li><a href="#s9">참고용 면책 고지</a></li>
+      <li><a href="#s10">개인정보 보호책임자 및 방침 변경</a></li>
     </ol>
   </nav>
 
@@ -263,6 +264,13 @@
       <li><strong>전송·백업:</strong> 사진은 서버로 전송되지 않으며 클라우드 백업에 포함되지 않습니다. 동료 공유 시에도 개인 메모와 사진은 제외됩니다.</li>
     </ul>
     <div class="warn">사진은 이 기기에만 저장되며 클라우드 백업에는 포함되지 않아요.</div>
+
+    <h3>6) 익명 오류 문제 보고를 보내는 경우</h3>
+    <ul>
+      <li><strong>처리 항목:</strong> 이용자가 작성한 오류 설명, 앱 버전 (이메일·이름·계정 식별자 등 개인을 특정할 수 있는 정보는 전송하지 않습니다)</li>
+      <li><strong>저장 위치:</strong> Supabase <code>error_reports</code> 테이블 (익명 INSERT 전용 RLS 적용 — 타인이 조회·수정·삭제할 수 없음)</li>
+      <li><strong>이용 목적:</strong> 오류 수정 및 앱 품질 개선, 개인정보 삭제·정정·파기 요청 접수</li>
+    </ul>
   </section>
 
   <section class="card" id="s3">
@@ -309,7 +317,7 @@
     <h2><span class="num">05</span>제3자 제공 및 처리 위탁</h2>
     <p>앱은 이용자의 개인정보를 제3자에게 판매하거나 제공하지 않습니다.</p>
     <ul>
-      <li><strong>처리 위탁 / 인프라:</strong> 클라우드 백업과 근무표 등록 요청·직접 만든 근무표 공유의 저장·전송을 위해 <strong>Supabase</strong>(인증, 데이터베이스, 스토리지)를 인프라로 사용합니다.</li>
+      <li><strong>처리 위탁 / 인프라(국외 이전 포함):</strong> 클라우드 백업, 근무표 등록 요청·이미지, 익명 오류 문제 보고의 저장·전송을 위해 <strong>Supabase</strong>(인증, 데이터베이스, 스토리지 · HTTPS 암호화 전송)를 인프라로 사용합니다.</li>
       <li><strong>로그인 인증:</strong> Google 또는 카카오 로그인을 선택한 경우, 해당 서비스의 로그인 인증을 통해 계정 식별자와 이메일을 받습니다.</li>
       <li><strong>공휴일·회사 프리셋 업데이트:</strong> 공휴일 및 회사 프리셋 목록 파일을 내려받기 위해 서버에 접속하지만, 이때 개인정보는 전송하지 않습니다.</li>
     </ul>
@@ -337,17 +345,30 @@
   </section>
 
   <section class="card" id="s8">
-    <h2><span class="num">08</span>개인정보 보호책임자</h2>
-    <p>개인정보 처리에 관한 문의, 불만, 권리 행사 요청은 아래로 연락해 주세요.</p>
+    <h2><span class="num">08</span>만 14세 미만 아동 및 파기 절차</h2>
     <ul>
-      <li><strong>개인정보 보호책임자:</strong> 교대근무 개발자</li>
-      <li><strong>이메일:</strong> <a href="mailto:tidzmtmzkftl2@naver.com">tidzmtmzkftl2@naver.com</a></li>
+      <li>본 앱은 <strong>만 14세 이상</strong>을 대상으로 하며, 법정대리인의 동의 없이 만 14세 미만 아동의 개인정보를 고의로 수집하지 않습니다.</li>
+      <li>만 14세 미만 아동의 정보가 수집된 사실을 인지하거나 법정대리인·이용자의 삭제·파기 요청이 접수되면 <strong>지체 없이(늦어도 10일 이내)</strong> 해당 데이터와 첨부 파일을 영구 삭제합니다.</li>
+      <li><strong>파기 방법:</strong> 전자 파일은 복구 불가능한 방식으로 데이터베이스 및 스토리지에서 영구 삭제하며, 목적 달성 후 지체 없이 파기합니다.</li>
     </ul>
   </section>
 
   <section class="card" id="s9">
-    <h2><span class="num">09</span>방침의 변경</h2>
-    <p>이 개인정보처리방침은 <strong>2026년 12월 21일</strong>부터 시행됩니다. 내용이 변경되는 경우에는 이 페이지를 통해 변경 사항과 시행일을 미리 안내합니다.</p>
+    <h2><span class="num">09</span>참고용 면책 고지</h2>
+    <ul>
+      <li>앱의 근무표·공휴일·급여 계산 결과는 참고용이며, 실제 근무 편성·수당·연차·세액은 소속 회사의 취업규칙과 급여명세서를 기준으로 확인해 주세요.</li>
+      <li>제조사 배터리 절전·권한 미허용·OS 정책에 따른 알람 지연·미동작이나, 이용자의 오입력·기기 분실로 인한 데이터 손실에 대해 개발자는 법령이 허용하는 범위에서 책임을 지지 않습니다.</li>
+    </ul>
+  </section>
+
+  <section class="card" id="s10">
+    <h2><span class="num">10</span>개인정보 보호책임자 및 방침 변경</h2>
+    <p>개인정보 처리에 관한 문의, 열람·정정·삭제·파기 요청은 아래로 접수해 주세요.</p>
+    <ul>
+      <li><strong>개인정보 보호책임자:</strong> 교대근무 개발자</li>
+      <li><strong>접수 경로:</strong> 앱 내 [설정 → 오류 문제 보고] (출시 전 스토어 전용 이메일 반영 예정)</li>
+      <li><strong>시행일:</strong> <strong>2026년 12월 22일</strong> (변경 시 이 페이지에서 사전 안내)</li>
+    </ul>
   </section>
 
   <footer>
