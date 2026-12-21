@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>교대근무 · 함께보기 초대</title>
+<style>
+  :root { color-scheme: light; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center;
+    font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif;
+    background: #F5F7FA; color: #1B2430; padding: 20px;
+  }
+  .card {
+    width: 100%; max-width: 420px; background: #FFFFFF; border-radius: 20px;
+    padding: 26px 22px; box-shadow: 0 8px 30px rgba(20, 40, 80, 0.10); border: 1px solid #E3E8EF;
+  }
+  .badge {
+    display: inline-block; font-size: 11px; font-weight: 700; color: #1B6EF3;
+    background: #E8F1FF; border-radius: 999px; padding: 4px 10px; margin-bottom: 10px;
+  }
+  h1 { font-size: 20px; line-height: 1.35; margin: 0 0 8px; letter-spacing: -0.02em; }
+  p { font-size: 13.5px; line-height: 1.6; color: #4B5563; margin: 0 0 16px; }
+  .btn {
+    display: block; width: 100%; text-align: center; text-decoration: none; cursor: pointer;
+    border-radius: 12px; padding: 13px 14px; font-size: 14.5px; font-weight: 700; margin-top: 9px;
+    border: 1px solid #D7DEE8; background: #FFFFFF; color: #1B2430;
+  }
+  .btn.primary { background: #1B6EF3; border-color: #1B6EF3; color: #FFFFFF; }
+  .code {
+    margin-top: 14px; padding: 11px 12px; border-radius: 12px; background: #F5F7FA;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 11.5px;
+    color: #334155; word-break: break-all; line-height: 1.5; border: 1px solid #E3E8EF;
+  }
+  .note { margin-top: 14px; font-size: 12px; color: #6B7280; line-height: 1.55; }
+  .hidden { display: none; }
+</style>
+</head>
+<body>
+  <main class="card">
+    <div class="badge">교대근무 · 함께보기 초대</div>
+    <h1 id="title">함께보기 모임에 초대받았어요</h1>
+    <p id="desc">아래 버튼을 누르면 <b>내 근무표는 그대로 두고</b> 함께보기 탭에 새 모임이 추가돼요.</p>
+
+    <a id="openScheme" class="btn primary" href="#">앱에서 열기</a>
+    <a id="openIntent" class="btn" href="#">안드로이드 앱으로 바로 열기</a>
+    <button id="copyBtn" class="btn" type="button">초대 코드 복사</button>
+
+    <div id="codeBox" class="code hidden"></div>
+    <p id="noData" class="note hidden">초대 코드가 없어요. 카톡으로 받은 초대 링크를 다시 눌러 주세요.</p>
+    <p id="status" class="note">앱이 자동으로 열리지 않으면 위 버튼을 눌러 주세요. ‘교대근무’ 앱이 설치돼 있어야 열려요.</p>
+  </main>
+
+<script>
+(function () {
+  var params = new URLSearchParams(window.location.search);
+  var data = params.get('data') || '';
+  var encoded = data ? encodeURIComponent(data) : '';
+
+  var schemeUrl = encoded ? ('shiftday://together?data=' + encoded) : '';
+  // 안드로이드 Chrome/WebView 용 intent:// 링크
+  var intentUrl = encoded
+    ? ('intent://together?data=' + encoded + '#Intent;scheme=shiftday;package=com.jin.shiftalarm.store;end')
+    : '';
+
+  var openScheme = document.getElementById('openScheme');
+  var openIntent = document.getElementById('openIntent');
+  var copyBtn = document.getElementById('copyBtn');
+  var codeBox = document.getElementById('codeBox');
+  var noData = document.getElementById('noData');
+  var status = document.getElementById('status');
+
+  if (!data) {
+    openScheme.classList.add('hidden');
+    openIntent.classList.add('hidden');
+    copyBtn.classList.add('hidden');
+    noData.classList.remove('hidden');
+    status.classList.add('hidden');
+    return;
+  }
+
+  openScheme.href = schemeUrl;
+  openIntent.href = intentUrl;
+  codeBox.textContent = '초대 코드: ' + data;
+  codeBox.classList.remove('hidden');
+
+  copyBtn.addEventListener('click', function () {
+    var done = function () {
+      copyBtn.textContent = '복사했어요 ✓';
+      setTimeout(function () { copyBtn.textContent = '초대 코드 복사'; }, 1800);
+    };
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(data).then(done).catch(function () { fallbackCopy(data, done); });
+    } else {
+      fallbackCopy(data, done);
+    }
+  });
+
+  function fallbackCopy(text, done) {
+    var ta = document.createElement('textarea');
+    ta.value = text; ta.style.position = 'fixed'; ta.style.opacity = '0';
+    document.body.appendChild(ta); ta.select();
+    try { document.execCommand('copy'); done(); } catch (e) {}
+    document.body.removeChild(ta);
+  }
+
+  // 접속하면 즉시 앱으로 이동을 시도한다. (shiftday 스킴 → 안드로이드면 intent 링크)
+  var isAndroid = /Android/i.test(navigator.userAgent || '');
+  var target = isAndroid && intentUrl ? intentUrl : schemeUrl;
+  setTimeout(function () { window.location.href = target; }, 60);
+})();
+</script>
+</body>
+</html>
