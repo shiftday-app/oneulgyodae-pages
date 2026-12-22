@@ -1,8 +1,8 @@
 {
   "format": "gyodae-companies",
   "version": 2,
-  "updatedAt": "2026-12-22T16:36:02+09:00",
-  "source": "교대근무 built-in seed v1.4.2 (실측 근무표 회사·조 명칭·오프셋 반영 629곳)",
+  "updatedAt": "2026-12-22T17:03:10+09:00",
+  "source": "교대근무 built-in seed v1.4.2 (실측 근무표 회사·조 명칭·오프셋 반영 591곳)",
   "categories": [
     {
       "name": "반도체·전자·디스플레이",
@@ -19,10 +19,6 @@
     {
       "name": "소방·경찰·해경·교정·관제",
       "description": "소방·119 관제, 경찰·112 관제, 해경 VTS, 항공·철도 관제, 교정·출입국"
-    },
-    {
-      "name": "병원·간호·의료",
-      "description": "상급종합병원 간호사 3교대, 응급·중환자실, 국립병원"
     },
     {
       "name": "보안·물류·교통",
@@ -5076,13 +5072,6 @@
       "keywords": "생건,청주,울산"
     },
     {
-      "name": "LG화학",
-      "sector": "화학",
-      "category": "석유화학·정유·제철",
-      "patternId": "r4-2222",
-      "keywords": "LG,화학,대산,여수,나주,POE,석유화학"
-    },
-    {
       "name": "OCI",
       "sector": "화학",
       "category": "석유화학·정유·제철",
@@ -5130,13 +5119,6 @@
       "category": "석유화학·정유·제철",
       "patternId": "r4-2222",
       "keywords": "동국제강,인천,당진,포항"
-    },
-    {
-      "name": "롯데케미칼",
-      "sector": "화학",
-      "category": "석유화학·정유·제철",
-      "patternId": "r4-2222",
-      "keywords": "롯데,케미칼,여수,대산,울산"
     },
     {
       "name": "삼성엔지니어링",
@@ -6467,6 +6449,30 @@
       "keywords": "원자력연료,대전,핵연료"
     },
     {
+      "name": "119산불특수대응단",
+      "sector": "소방",
+      "category": "소방·경찰·해경·교정·관제",
+      "patternId": "fire-5-jujudangbi",
+      "keywords": "119산불특수대응단,당,비,주,5일",
+      "anchorDate": "2026-12-02",
+      "teamCount": 5,
+      "teamOffsets": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "teamLabels": [
+        "1팀",
+        "2팀",
+        "3팀",
+        "4팀",
+        "5팀"
+      ],
+      "verified": true
+    },
+    {
       "name": "119산불특수대응단 (당비당비비)",
       "sector": "소방",
       "category": "소방·경찰·해경·교정·관제",
@@ -6520,6 +6526,28 @@
       "category": "소방·경찰·해경·교정·관제",
       "patternId": "fire-4-jubibiya",
       "keywords": "119,상황실,소방관제,구급상황,119종합상황실(소방 관제),주비비야,1팀,2팀,3팀,4팀",
+      "anchorDate": "2026-12-02",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        3,
+        2,
+        1
+      ],
+      "teamLabels": [
+        "1팀",
+        "2팀",
+        "3팀",
+        "4팀"
+      ],
+      "verified": true
+    },
+    {
+      "name": "119종합상황실(당비휴휴)",
+      "sector": "소방관제",
+      "category": "소방·경찰·해경·교정·관제",
+      "patternId": "n1222-13",
+      "keywords": "119종합상황실(당비휴휴),당,비,휴,4일",
       "anchorDate": "2026-12-02",
       "teamCount": 4,
       "teamOffsets": [
@@ -7644,6 +7672,28 @@
       "verified": true
     },
     {
+      "name": "서울119항공대",
+      "sector": "소방",
+      "category": "소방·경찰·해경·교정·관제",
+      "patternId": "hy-4-dangbijuhyu",
+      "keywords": "서울119항공대,당,비,주,휴,4일",
+      "anchorDate": "2026-12-04",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        3,
+        2,
+        1
+      ],
+      "teamLabels": [
+        "1팀",
+        "2팀",
+        "3팀",
+        "4팀"
+      ],
+      "verified": true
+    },
+    {
       "name": "서울경찰 202경비단",
       "sector": "경찰",
       "category": "소방·경찰·해경·교정·관제",
@@ -8678,273 +8728,6 @@
       "keywords": "해경,해양경찰,구조,단속"
     },
     {
-      "name": "삼성의료원",
-      "sector": "의료",
-      "category": "병원·간호·의료",
-      "patternId": "samsung-medical-8",
-      "keywords": "삼성의료원,삼성서울병원,병원,의료,D2,N2,비2,E2,1,2,3,4",
-      "anchorDate": "2026-12-05",
-      "teamCount": 4,
-      "teamOffsets": [
-        0,
-        6,
-        2,
-        4
-      ],
-      "teamLabels": [
-        "1",
-        "2",
-        "3",
-        "4"
-      ],
-      "verified": true
-    },
-    {
-      "name": "가천대학교길병원",
-      "sector": "병원·간호사",
-      "category": "병원·간호·의료",
-      "patternId": "nurse-3shift",
-      "keywords": "길병원,가천대,인천,간호사"
-    },
-    {
-      "name": "가톨릭대학교서울성모병원",
-      "sector": "병원·간호사",
-      "category": "병원·간호·의료",
-      "patternId": "nurse-3shift",
-      "keywords": "성모병원,간호사"
-    },
-    {
-      "name": "가톨릭대학교여의도성모병원",
-      "sector": "병원·간호사",
-      "category": "병원·간호·의료",
-      "patternId": "nurse-3shift",
-      "keywords": "여의도성모,간호사"
-    },
-    {
-      "name": "강남세브란스병원",
-      "sector": "병원·간호사",
-      "category": "병원·간호·의료",
-      "patternId": "nurse-3shift",
-      "keywords": "강남세브란스,간호사"
-    },
-    {
-      "name": "건국대학교병원",
-      "sector": "병원·간호사",
-      "category": "병원·간호·의료",
-      "patternId": "nurse-3shift",
-      "keywords": "건국대병원,간호사"
-    },
-    {
-      "name": "경상국립대학교병원",
-      "sector": "병원·간호사",
-      "category": "병원·간호·의료",
-      "patternId": "nurse-3shift",
-      "keywords": "경상대병원,진주,간호사"
-    },
-    {
-      "name": "경희대학교병원",
-      "sector": "병원·간호사",
-      "category": "병원·간호·의료",
-      "patternId": "nurse-3shift",
-      "keywords": "경희대병원,간호사"
-    },
-    {
-      "name": "계명대학교동산병원",
-      "sector": "병원·간호사",
-      "category": "병원·간호·의료",
-      "patternId": "nurse-3shift",
-      "keywords": "동산병원,대구,간호사"
-    },
-    {
-      "name": "고려대학교구로병원",
-      "sector": "병원·간호사",
-      "category": "병원·간호·의료",
-      "patternId": "nurse-3shift",
-      "keywords": "고대구로,간호사"
-    },
-    {
-      "name": "고려대학교안암병원",
-      "sector": "병원·간호사",
-      "category": "병원·간호·의료",
-      "patternId": "nurse-3shift",
-      "keywords": "고대안암,간호사"
-    },
-    {
-      "name": "국립암센터",
-      "sector": "병원·간호사",
-      "category": "병원·간호·의료",
-      "patternId": "nurse-3shift",
-      "keywords": "국립암센터,고양,간호사"
-    },
-    {
-      "name": "국립중앙의료원",
-      "sector": "병원·간호사",
-      "category": "병원·간호·의료",
-      "patternId": "nurse-3shift",
-      "keywords": "중앙의료원,간호사,응급"
-    },
-    {
-      "name": "대형병원 간호사 3교대",
-      "sector": "병원·간호사",
-      "category": "병원·간호·의료",
-      "patternId": "nurse-3shift",
-      "keywords": "간호사,병원,3교대,D,E,N,Off"
-    },
-    {
-      "name": "동국대학교병원",
-      "sector": "병원·간호사",
-      "category": "병원·간호·의료",
-      "patternId": "nurse-3shift",
-      "keywords": "동국대병원,간호사"
-    },
-    {
-      "name": "부산대학교병원",
-      "sector": "병원·간호사",
-      "category": "병원·간호·의료",
-      "patternId": "nurse-3shift",
-      "keywords": "부산대병원,간호사"
-    },
-    {
-      "name": "분당서울대학교병원",
-      "sector": "병원·간호사",
-      "category": "병원·간호·의료",
-      "patternId": "nurse-3shift",
-      "keywords": "분당서울대,간호사,성남"
-    },
-    {
-      "name": "삼성서울병원",
-      "sector": "병원·간호사",
-      "category": "병원·간호·의료",
-      "patternId": "nurse-3shift",
-      "keywords": "삼성병원,간호사"
-    },
-    {
-      "name": "서울대학교병원",
-      "sector": "병원·간호사",
-      "category": "병원·간호·의료",
-      "patternId": "nurse-3shift",
-      "keywords": "서울대병원,간호사"
-    },
-    {
-      "name": "서울아산병원",
-      "sector": "병원·간호사",
-      "category": "병원·간호·의료",
-      "patternId": "nurse-3shift",
-      "keywords": "아산병원,간호사,3교대,데이,이브닝,나이트"
-    },
-    {
-      "name": "서울특별시보라매병원",
-      "sector": "병원·간호사",
-      "category": "병원·간호·의료",
-      "patternId": "nurse-3shift",
-      "keywords": "보라매병원,간호사"
-    },
-    {
-      "name": "서울특별시서울의료원",
-      "sector": "병원·간호사",
-      "category": "병원·간호·의료",
-      "patternId": "nurse-3shift",
-      "keywords": "서울의료원,간호사"
-    },
-    {
-      "name": "성균관대학교삼성창원병원",
-      "sector": "병원·간호사",
-      "category": "병원·간호·의료",
-      "patternId": "nurse-3shift",
-      "keywords": "삼성창원병원,간호사"
-    },
-    {
-      "name": "아주대학교병원",
-      "sector": "병원·간호사",
-      "category": "병원·간호·의료",
-      "patternId": "nurse-3shift",
-      "keywords": "아주대병원,수원,간호사"
-    },
-    {
-      "name": "연세대학교세브란스병원",
-      "sector": "병원·간호사",
-      "category": "병원·간호·의료",
-      "patternId": "nurse-3shift",
-      "keywords": "세브란스,간호사"
-    },
-    {
-      "name": "영남대학교병원",
-      "sector": "병원·간호사",
-      "category": "병원·간호·의료",
-      "patternId": "nurse-3shift",
-      "keywords": "영남대병원,대구,간호사"
-    },
-    {
-      "name": "용인세브란스병원",
-      "sector": "병원·간호사",
-      "category": "병원·간호·의료",
-      "patternId": "nurse-3shift",
-      "keywords": "용인세브란스,간호사"
-    },
-    {
-      "name": "원주세브란스기독병원",
-      "sector": "병원·간호사",
-      "category": "병원·간호·의료",
-      "patternId": "nurse-3shift",
-      "keywords": "원주세브란스,간호사"
-    },
-    {
-      "name": "이화여자대학교목동병원",
-      "sector": "병원·간호사",
-      "category": "병원·간호·의료",
-      "patternId": "nurse-3shift",
-      "keywords": "이대목동,간호사"
-    },
-    {
-      "name": "이화여자대학교서울병원",
-      "sector": "병원·간호사",
-      "category": "병원·간호·의료",
-      "patternId": "nurse-3shift",
-      "keywords": "이대서울,간호사"
-    },
-    {
-      "name": "인하대학교병원",
-      "sector": "병원·간호사",
-      "category": "병원·간호·의료",
-      "patternId": "nurse-3shift",
-      "keywords": "인하대병원,간호사"
-    },
-    {
-      "name": "전남대학교병원",
-      "sector": "병원·간호사",
-      "category": "병원·간호·의료",
-      "patternId": "nurse-3shift",
-      "keywords": "전남대병원,광주,간호사"
-    },
-    {
-      "name": "중앙대학교병원",
-      "sector": "병원·간호사",
-      "category": "병원·간호·의료",
-      "patternId": "nurse-3shift",
-      "keywords": "중앙대병원,간호사"
-    },
-    {
-      "name": "충남대학교병원",
-      "sector": "병원·간호사",
-      "category": "병원·간호·의료",
-      "patternId": "nurse-3shift",
-      "keywords": "충남대병원,대전,간호사"
-    },
-    {
-      "name": "한양대학교구리병원",
-      "sector": "병원·간호사",
-      "category": "병원·간호·의료",
-      "patternId": "nurse-3shift",
-      "keywords": "한양대구리,간호사"
-    },
-    {
-      "name": "한양대학교병원",
-      "sector": "병원·간호사",
-      "category": "병원·간호·의료",
-      "patternId": "nurse-3shift",
-      "keywords": "한양대병원,간호사"
-    },
-    {
       "name": "GS인천물류",
       "sector": "물류",
       "category": "보안·물류·교통",
@@ -9426,52 +9209,6 @@
       "keywords": "화물차,용달,화물운송,지입"
     },
     {
-      "name": "119산불특수대응단",
-      "sector": "제조",
-      "category": "자동차·조선·식품·바이오",
-      "patternId": "fire-5-jujudangbi",
-      "keywords": "119산불특수대응단,당,비,주,5일",
-      "anchorDate": "2026-12-02",
-      "teamCount": 5,
-      "teamOffsets": [
-        0,
-        1,
-        2,
-        3,
-        4
-      ],
-      "teamLabels": [
-        "1팀",
-        "2팀",
-        "3팀",
-        "4팀",
-        "5팀"
-      ],
-      "verified": true
-    },
-    {
-      "name": "119종합상황실(당비휴휴)",
-      "sector": "제조",
-      "category": "자동차·조선·식품·바이오",
-      "patternId": "n1222-13",
-      "keywords": "119종합상황실(당비휴휴),당,비,휴,4일",
-      "anchorDate": "2026-12-02",
-      "teamCount": 4,
-      "teamOffsets": [
-        0,
-        3,
-        2,
-        1
-      ],
-      "teamLabels": [
-        "1팀",
-        "2팀",
-        "3팀",
-        "4팀"
-      ],
-      "verified": true
-    },
-    {
       "name": "CJ제일제당",
       "sector": "식품",
       "category": "자동차·조선·식품·바이오",
@@ -9707,28 +9444,6 @@
         0,
         8,
         4
-      ],
-      "verified": true
-    },
-    {
-      "name": "서울119항공대",
-      "sector": "제조",
-      "category": "자동차·조선·식품·바이오",
-      "patternId": "hy-4-dangbijuhyu",
-      "keywords": "서울119항공대,당,비,주,휴,4일",
-      "anchorDate": "2026-12-04",
-      "teamCount": 4,
-      "teamOffsets": [
-        0,
-        3,
-        2,
-        1
-      ],
-      "teamLabels": [
-        "1팀",
-        "2팀",
-        "3팀",
-        "4팀"
       ],
       "verified": true
     },
