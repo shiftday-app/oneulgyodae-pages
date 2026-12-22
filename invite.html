@@ -45,7 +45,6 @@
     <p id="desc">아래 버튼을 누르면 <b>내 근무표는 그대로 두고</b> 함께보기 탭에 새 모임이 추가돼요.</p>
 
     <a id="openScheme" class="btn primary" href="#">앱에서 열기</a>
-    <a id="openIntent" class="btn" href="#">안드로이드 앱으로 바로 열기</a>
     <button id="copyBtn" class="btn" type="button">초대 코드 복사</button>
 
     <div id="codeBox" class="code hidden"></div>
@@ -57,33 +56,37 @@
 (function () {
   var params = new URLSearchParams(window.location.search);
   var data = params.get('data') || '';
-  var encoded = data ? encodeURIComponent(data) : '';
+  // v2.2.0 (#11·#12): 모임(그룹)별 고유 초대 코드 링크 — shiftday://join?group=…
+  var group = params.get('group') || '';
+  var encoded = (group || data) ? encodeURIComponent(group || data) : '';
 
-  var schemeUrl = encoded ? ('shiftday://together?data=' + encoded) : '';
+  var schemeUrl = group
+    ? ('shiftday://join?group=' + encoded)
+    : (encoded ? ('shiftday://together?data=' + encoded) : '');
   // 안드로이드 Chrome/WebView 용 intent:// 링크
-  var intentUrl = encoded
-    ? ('intent://together?data=' + encoded + '#Intent;scheme=shiftday;package=com.jin.shiftalarm.store;end')
-    : '';
+  var intentUrl = group
+    ? ('intent://join?group=' + encoded + '#Intent;scheme=shiftday;package=com.jin.shiftalarm.store;end')
+    : (encoded
+      ? ('intent://together?data=' + encoded + '#Intent;scheme=shiftday;package=com.jin.shiftalarm.store;end')
+      : '');
 
+  var isAndroidEarly = /Android/i.test(navigator.userAgent || '');
   var openScheme = document.getElementById('openScheme');
-  var openIntent = document.getElementById('openIntent');
   var copyBtn = document.getElementById('copyBtn');
   var codeBox = document.getElementById('codeBox');
   var noData = document.getElementById('noData');
   var status = document.getElementById('status');
 
-  if (!data) {
+  if (!data && !group) {
     openScheme.classList.add('hidden');
-    openIntent.classList.add('hidden');
     copyBtn.classList.add('hidden');
     noData.classList.remove('hidden');
     status.classList.add('hidden');
     return;
   }
 
-  openScheme.href = schemeUrl;
-  openIntent.href = intentUrl;
-  codeBox.textContent = '초대 코드: ' + data;
+  openScheme.href = (isAndroidEarly && intentUrl) ? intentUrl : schemeUrl;
+  codeBox.textContent = '초대 코드: ' + (group || data);
   codeBox.classList.remove('hidden');
 
   copyBtn.addEventListener('click', function () {
@@ -91,10 +94,11 @@
       copyBtn.textContent = '복사했어요 ✓';
       setTimeout(function () { copyBtn.textContent = '초대 코드 복사'; }, 1800);
     };
+    var copyValue = group || data;
     if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(data).then(done).catch(function () { fallbackCopy(data, done); });
+      navigator.clipboard.writeText(copyValue).then(done).catch(function () { fallbackCopy(copyValue, done); });
     } else {
-      fallbackCopy(data, done);
+      fallbackCopy(copyValue, done);
     }
   });
 
