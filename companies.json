@@ -1,8 +1,8 @@
 {
   "format": "gyodae-companies",
   "version": 2,
-  "updatedAt": "2026-12-22T17:03:10+09:00",
-  "source": "교대근무 built-in seed v1.4.2 (실측 근무표 회사·조 명칭·오프셋 반영 591곳)",
+  "updatedAt": "2026-12-23T04:54:15+09:00",
+  "source": "교대근무 built-in seed v1.4.2 (실측 근무표 회사·조 명칭·오프셋 반영 581곳)",
   "categories": [
     {
       "name": "반도체·전자·디스플레이",
@@ -228,143 +228,6 @@
         "B조",
         "C조",
         "D조"
-      ],
-      "verified": true
-    },
-    {
-      "name": "LG디스플레이(4조3교대 신형)",
-      "sector": "디스플레이",
-      "category": "반도체·전자·디스플레이",
-      "patternId": "lgd-28-777",
-      "keywords": "LG디스플레이,LGD,LGDisplay,4조3교대,신형,28일,전·후·야·휴,A,B,C,D",
-      "anchorDate": "2026-11-04",
-      "teamCount": 4,
-      "teamLabels": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "teamCycles": [
-        [
-          "EVENING",
-          "EVENING",
-          "EVENING",
-          "EVENING",
-          "EVENING",
-          "EVENING",
-          "EVENING",
-          "OFF",
-          "OFF",
-          "NIGHT",
-          "NIGHT",
-          "NIGHT",
-          "NIGHT",
-          "NIGHT",
-          "NIGHT",
-          "NIGHT",
-          "OFF",
-          "OFF",
-          "DAY",
-          "DAY",
-          "DAY",
-          "DAY",
-          "DAY",
-          "DAY",
-          "DAY",
-          "OFF",
-          "OFF"
-        ],
-        [
-          "OFF",
-          "OFF",
-          "NIGHT",
-          "NIGHT",
-          "NIGHT",
-          "NIGHT",
-          "NIGHT",
-          "NIGHT",
-          "NIGHT",
-          "OFF",
-          "OFF",
-          "OFF",
-          "DAY",
-          "DAY",
-          "DAY",
-          "DAY",
-          "DAY",
-          "DAY",
-          "DAY",
-          "OFF",
-          "OFF",
-          "EVENING",
-          "EVENING",
-          "EVENING",
-          "EVENING",
-          "EVENING",
-          "EVENING",
-          "EVENING"
-        ],
-        [
-          "NIGHT",
-          "NIGHT",
-          "OFF",
-          "OFF",
-          "OFF",
-          "DAY",
-          "DAY",
-          "DAY",
-          "DAY",
-          "DAY",
-          "DAY",
-          "DAY",
-          "OFF",
-          "OFF",
-          "EVENING",
-          "EVENING",
-          "EVENING",
-          "EVENING",
-          "EVENING",
-          "EVENING",
-          "EVENING",
-          "OFF",
-          "OFF",
-          "NIGHT",
-          "NIGHT",
-          "NIGHT",
-          "NIGHT",
-          "NIGHT"
-        ],
-        [
-          "DAY",
-          "DAY",
-          "DAY",
-          "DAY",
-          "DAY",
-          "OFF",
-          "OFF",
-          "EVENING",
-          "EVENING",
-          "EVENING",
-          "EVENING",
-          "EVENING",
-          "EVENING",
-          "EVENING",
-          "OFF",
-          "OFF",
-          "NIGHT",
-          "NIGHT",
-          "NIGHT",
-          "NIGHT",
-          "NIGHT",
-          "NIGHT",
-          "NIGHT",
-          "OFF",
-          "OFF",
-          "OFF",
-          "DAY",
-          "DAY"
-        ]
       ],
       "verified": true
     },
@@ -752,77 +615,6 @@
         15,
         10,
         5
-      ],
-      "verified": true
-    },
-    {
-      "name": "삼성SDI(변형3조3교대)",
-      "sector": "배터리",
-      "category": "반도체·전자·디스플레이",
-      "patternId": "sdi-modified-3shift",
-      "keywords": "SDI,삼성SDI,변형3조3교대,변형,배터리,A조,B조,C조",
-      "anchorDate": "2026-12-16",
-      "teamCount": 3,
-      "teamLabels": [
-        "A조",
-        "B조",
-        "C조"
-      ],
-      "teamCycles": [
-        [
-          "NIGHT",
-          "NIGHT",
-          "NIGHT",
-          "NIGHT",
-          "DAY",
-          "OFF",
-          "DAY",
-          "DAY",
-          "DAY",
-          "DAY",
-          "DAY",
-          "DAY",
-          "OFF",
-          "DAY",
-          "NIGHT",
-          "NIGHT"
-        ],
-        [
-          "DAY",
-          "DAY",
-          "DAY",
-          "DAY",
-          "DAY",
-          "DAY",
-          "OFF",
-          "DAY",
-          "NIGHT",
-          "NIGHT",
-          "NIGHT",
-          "NIGHT",
-          "NIGHT",
-          "NIGHT",
-          "OFF",
-          "DAY"
-        ],
-        [
-          "OFF",
-          "DAY",
-          "DAY",
-          "DAY",
-          "NIGHT",
-          "NIGHT",
-          "NIGHT",
-          "NIGHT",
-          "OFF",
-          "DAY",
-          "DAY",
-          "DAY",
-          "DAY",
-          "DAY",
-          "DAY",
-          "DAY"
-        ]
       ],
       "verified": true
     },
@@ -1242,13 +1034,6 @@
       "keywords": "HPSP,고압수소,평택,어닐링"
     },
     {
-      "name": "LG디스플레이",
-      "sector": "디스플레이",
-      "category": "반도체·전자·디스플레이",
-      "patternId": "r4-2222",
-      "keywords": "LGD,디스플레이,파주,구미"
-    },
-    {
       "name": "LG디스플레이 구미사업장",
       "sector": "디스플레이",
       "category": "반도체·전자·디스플레이",
@@ -1263,6 +1048,142 @@
       "keywords": "LGD,파주,OLED,패널"
     },
     {
+      "name": "LG디스플레이(4조3교대 신형)",
+      "sector": "디스플레이",
+      "category": "반도체·전자·디스플레이",
+      "patternId": "lgd-28-777",
+      "keywords": "LG디스플레이,LGD,LGDisplay,4조3교대,신형,28일,전·후·야·휴,A,B,C,D",
+      "anchorDate": "2026-11-04",
+      "teamCount": 4,
+      "teamLabels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "teamCycles": [
+        [
+          "EVENING",
+          "EVENING",
+          "EVENING",
+          "EVENING",
+          "EVENING",
+          "EVENING",
+          "EVENING",
+          "OFF",
+          "OFF",
+          "NIGHT",
+          "NIGHT",
+          "NIGHT",
+          "NIGHT",
+          "NIGHT",
+          "NIGHT",
+          "NIGHT",
+          "OFF",
+          "OFF",
+          "DAY",
+          "DAY",
+          "DAY",
+          "DAY",
+          "DAY",
+          "DAY",
+          "DAY",
+          "OFF",
+          "OFF"
+        ],
+        [
+          "OFF",
+          "OFF",
+          "NIGHT",
+          "NIGHT",
+          "NIGHT",
+          "NIGHT",
+          "NIGHT",
+          "NIGHT",
+          "NIGHT",
+          "OFF",
+          "OFF",
+          "OFF",
+          "DAY",
+          "DAY",
+          "DAY",
+          "DAY",
+          "DAY",
+          "DAY",
+          "DAY",
+          "OFF",
+          "OFF",
+          "EVENING",
+          "EVENING",
+          "EVENING",
+          "EVENING",
+          "EVENING",
+          "EVENING",
+          "EVENING"
+        ],
+        [
+          "NIGHT",
+          "NIGHT",
+          "OFF",
+          "OFF",
+          "OFF",
+          "DAY",
+          "DAY",
+          "DAY",
+          "DAY",
+          "DAY",
+          "DAY",
+          "DAY",
+          "OFF",
+          "OFF",
+          "EVENING",
+          "EVENING",
+          "EVENING",
+          "EVENING",
+          "EVENING",
+          "EVENING",
+          "EVENING",
+          "OFF",
+          "OFF",
+          "NIGHT",
+          "NIGHT",
+          "NIGHT",
+          "NIGHT",
+          "NIGHT"
+        ],
+        [
+          "DAY",
+          "DAY",
+          "DAY",
+          "DAY",
+          "DAY",
+          "OFF",
+          "OFF",
+          "EVENING",
+          "EVENING",
+          "EVENING",
+          "EVENING",
+          "EVENING",
+          "EVENING",
+          "EVENING",
+          "OFF",
+          "OFF",
+          "NIGHT",
+          "NIGHT",
+          "NIGHT",
+          "NIGHT",
+          "NIGHT",
+          "NIGHT",
+          "NIGHT",
+          "OFF",
+          "OFF",
+          "OFF",
+          "DAY",
+          "DAY"
+        ]
+      ]
+    },
+    {
       "name": "LG에너지솔루션",
       "sector": "배터리",
       "category": "반도체·전자·디스플레이",
@@ -1275,20 +1196,6 @@
       "category": "반도체·전자·디스플레이",
       "patternId": "r4-2222",
       "keywords": "LG엔솔,오창,청주,원통형"
-    },
-    {
-      "name": "LG이노텍",
-      "sector": "부품",
-      "category": "반도체·전자·디스플레이",
-      "patternId": "r4-2222",
-      "keywords": "이노텍,카메라모듈,구미,파주"
-    },
-    {
-      "name": "LG전자",
-      "sector": "전자",
-      "category": "반도체·전자·디스플레이",
-      "patternId": "r4-2222",
-      "keywords": "LG전자,창원,평택,청주,가전"
     },
     {
       "name": "SK온",
@@ -1320,11 +1227,74 @@
       "teamCount": 4
     },
     {
-      "name": "삼성디스플레이",
-      "sector": "디스플레이",
+      "name": "삼성SDI(변형3조3교대)",
+      "sector": "배터리",
       "category": "반도체·전자·디스플레이",
-      "patternId": "r4-2222",
-      "keywords": "SDC,디스플레이,아산,천안,탕정"
+      "patternId": "sdi-modified-3shift",
+      "keywords": "SDI,삼성SDI,변형3조3교대,변형,배터리,A조,B조,C조",
+      "anchorDate": "2026-12-16",
+      "teamCount": 3,
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조"
+      ],
+      "teamCycles": [
+        [
+          "NIGHT",
+          "NIGHT",
+          "NIGHT",
+          "NIGHT",
+          "DAY",
+          "OFF",
+          "DAY",
+          "DAY",
+          "DAY",
+          "DAY",
+          "DAY",
+          "DAY",
+          "OFF",
+          "DAY",
+          "NIGHT",
+          "NIGHT"
+        ],
+        [
+          "DAY",
+          "DAY",
+          "DAY",
+          "DAY",
+          "DAY",
+          "DAY",
+          "OFF",
+          "DAY",
+          "NIGHT",
+          "NIGHT",
+          "NIGHT",
+          "NIGHT",
+          "NIGHT",
+          "NIGHT",
+          "OFF",
+          "DAY"
+        ],
+        [
+          "OFF",
+          "DAY",
+          "DAY",
+          "DAY",
+          "NIGHT",
+          "NIGHT",
+          "NIGHT",
+          "NIGHT",
+          "OFF",
+          "DAY",
+          "DAY",
+          "DAY",
+          "DAY",
+          "DAY",
+          "DAY",
+          "DAY"
+        ]
+      ]
     },
     {
       "name": "삼성디스플레이 기흥캠퍼스",
@@ -1341,13 +1311,6 @@
       "keywords": "SDC,아산,탕정,OLED,A4"
     },
     {
-      "name": "삼성전기",
-      "sector": "부품",
-      "category": "반도체·전자·디스플레이",
-      "patternId": "r4-2222",
-      "keywords": "전기,기판,MLCC,수원,부산"
-    },
-    {
       "name": "삼성전기 부산사업장",
       "sector": "부품",
       "category": "반도체·전자·디스플레이",
@@ -1360,13 +1323,6 @@
       "category": "반도체·전자·디스플레이",
       "patternId": "r4-2222",
       "keywords": "삼성전기,수원,MLCC,기판"
-    },
-    {
-      "name": "삼성전자",
-      "sector": "반도체·전자",
-      "category": "반도체·전자·디스플레이",
-      "patternId": "r4-2222",
-      "keywords": "삼전,반도체,기흥,화성,평택,온양,천안,파운드리"
     },
     {
       "name": "삼성전자 광주캠퍼스",
@@ -1651,14 +1607,6 @@
       "verified": true
     },
     {
-      "name": "GS칼텍스 여수공장",
-      "sector": "정유",
-      "category": "석유화학·정유·제철",
-      "patternId": "r4-2222",
-      "keywords": "GS칼텍스,여수,정제,윤활유",
-      "verified": true
-    },
-    {
       "name": "GS칼텍스(군산)",
       "sector": "정유",
       "category": "석유화학·정유·제철",
@@ -1754,14 +1702,6 @@
         "C조",
         "D조"
       ],
-      "verified": true
-    },
-    {
-      "name": "HD현대오일뱅크 대산공장",
-      "sector": "정유",
-      "category": "석유화학·정유·제철",
-      "patternId": "r4-2222",
-      "keywords": "오일뱅크,대산,서산,정제",
       "verified": true
     },
     {
@@ -2003,46 +1943,6 @@
       "verified": true
     },
     {
-      "name": "LG화학(익산)",
-      "sector": "석유화학",
-      "category": "석유화학·정유·제철",
-      "patternId": "lg-21-e7m7n7",
-      "keywords": "LG화학,익산,3조3교대,21일,E·M·N,A조,B조,C조",
-      "anchorDate": "2026-11-29",
-      "teamCount": 3,
-      "teamOffsets": [
-        0,
-        7,
-        14
-      ],
-      "teamLabels": [
-        "A조",
-        "B조",
-        "C조"
-      ],
-      "verified": true
-    },
-    {
-      "name": "LG화학(익산전지재료)",
-      "sector": "석유화학",
-      "category": "석유화학·정유·제철",
-      "patternId": "lg-21-jungchojuhuya",
-      "keywords": "LG화학,익산,전지재료,3조,21일,중·초·주·후·야·휴,A조,B조,C조",
-      "anchorDate": "2026-11-30",
-      "teamCount": 3,
-      "teamOffsets": [
-        0,
-        7,
-        14
-      ],
-      "teamLabels": [
-        "A조",
-        "B조",
-        "C조"
-      ],
-      "verified": true
-    },
-    {
       "name": "LG화학(주야비)",
       "sector": "석유화학",
       "category": "석유화학·정유·제철",
@@ -2060,22 +1960,6 @@
         "B조",
         "C조"
       ],
-      "verified": true
-    },
-    {
-      "name": "S-OIL",
-      "sector": "정유",
-      "category": "석유화학·정유·제철",
-      "patternId": "r4-2222",
-      "keywords": "에쓰오일,S오일,울산,온산",
-      "verified": true
-    },
-    {
-      "name": "S-OIL 울산공장",
-      "sector": "정유",
-      "category": "석유화학·정유·제철",
-      "patternId": "r4-2222",
-      "keywords": "S-OIL,울산,온산,정제",
       "verified": true
     },
     {
@@ -2587,14 +2471,6 @@
       "verified": true
     },
     {
-      "name": "SK이노베이션",
-      "sector": "에너지",
-      "category": "석유화학·정유·제철",
-      "patternId": "r4-2222",
-      "keywords": "SK,이노베이션,울산,인천",
-      "verified": true
-    },
-    {
       "name": "SK이노베이션(4조2교대)",
       "sector": "에너지",
       "category": "석유화학·정유·제철",
@@ -2939,26 +2815,6 @@
         "B조",
         "C조",
         "D조"
-      ],
-      "verified": true
-    },
-    {
-      "name": "롯데첨단소재(여수3조)",
-      "sector": "화학",
-      "category": "석유화학·정유·제철",
-      "patternId": "lotte-12-emn",
-      "keywords": "롯데첨단소재,롯데,여수,3조,3조3교대,E4,M4,N4,12일,A조,B조,C조",
-      "anchorDate": "2026-12-12",
-      "teamCount": 3,
-      "teamOffsets": [
-        0,
-        8,
-        4
-      ],
-      "teamLabels": [
-        "A조",
-        "B조",
-        "C조"
       ],
       "verified": true
     },
@@ -3948,26 +3804,6 @@
       "verified": true
     },
     {
-      "name": "한화컴파운드",
-      "sector": "화학",
-      "category": "석유화학·정유·제철",
-      "patternId": "hanwha-3-hu-ju-ya",
-      "keywords": "한화컴파운드,한화컴파운드_1근,후주야,3교대,3일,1근,2근,3근",
-      "anchorDate": "2026-12-01",
-      "teamCount": 3,
-      "teamOffsets": [
-        0,
-        1,
-        2
-      ],
-      "teamLabels": [
-        "1근",
-        "2근",
-        "3근"
-      ],
-      "verified": true
-    },
-    {
       "name": "한화케미칼(4조2교대)",
       "sector": "화학",
       "category": "석유화학·정유·제철",
@@ -4374,138 +4210,6 @@
       "verified": true
     },
     {
-      "name": "현대ISC(1,3근)",
-      "sector": "철강",
-      "category": "석유화학·정유·제철",
-      "patternId": "hy-isc-13",
-      "keywords": "현대ISC,현대아이에스씨,ISC,인천,철강,1·3근,1,3근,4조,26일,27일,A조,B조,C조,D조",
-      "anchorDate": "2026-12-01",
-      "teamCount": 4,
-      "teamLabels": [
-        "A조",
-        "B조",
-        "C조",
-        "D조"
-      ],
-      "teamCycles": [
-        [
-          "DAY",
-          "DAY",
-          "DAY",
-          "DAY",
-          "OFF",
-          "NIGHT",
-          "NIGHT",
-          "NIGHT",
-          "NIGHT",
-          "NIGHT",
-          "OFF",
-          "OFF",
-          "DAY",
-          "DAY",
-          "DAY",
-          "DAY",
-          "DAY",
-          "OFF",
-          "OFF",
-          "NIGHT",
-          "NIGHT",
-          "NIGHT",
-          "NIGHT",
-          "NIGHT",
-          "OFF",
-          "DAY"
-        ],
-        [
-          "NIGHT",
-          "NIGHT",
-          "NIGHT",
-          "OFF",
-          "DAY",
-          "DAY",
-          "DAY",
-          "DAY",
-          "DAY",
-          "OFF",
-          "NIGHT",
-          "NIGHT",
-          "NIGHT",
-          "NIGHT",
-          "NIGHT",
-          "OFF",
-          "OFF",
-          "DAY",
-          "DAY",
-          "DAY",
-          "DAY",
-          "DAY",
-          "OFF",
-          "OFF",
-          "NIGHT",
-          "NIGHT"
-        ],
-        [
-          "OFF",
-          "OFF",
-          "DAY",
-          "DAY",
-          "DAY",
-          "DAY",
-          "DAY",
-          "OFF",
-          "OFF",
-          "NIGHT",
-          "NIGHT",
-          "NIGHT",
-          "NIGHT",
-          "NIGHT",
-          "OFF",
-          "DAY",
-          "DAY",
-          "DAY",
-          "DAY",
-          "DAY",
-          "OFF",
-          "OFF",
-          "NIGHT",
-          "NIGHT",
-          "NIGHT",
-          "NIGHT",
-          "NIGHT"
-        ],
-        [
-          "NIGHT",
-          "NIGHT",
-          "NIGHT",
-          "NIGHT",
-          "NIGHT",
-          "OFF",
-          "OFF",
-          "DAY",
-          "DAY",
-          "DAY",
-          "DAY",
-          "DAY",
-          "OFF",
-          "OFF",
-          "NIGHT",
-          "NIGHT",
-          "NIGHT",
-          "NIGHT",
-          "NIGHT",
-          "OFF",
-          "DAY",
-          "DAY",
-          "DAY",
-          "DAY",
-          "DAY",
-          "OFF",
-          "OFF"
-        ]
-      ],
-      "verified": true
-    },
-    {
       "name": "현대ITC",
       "sector": "철강",
       "category": "석유화학·정유·제철",
@@ -4695,30 +4399,6 @@
         "B조",
         "C조"
       ],
-      "verified": true
-    },
-    {
-      "name": "현대제철",
-      "sector": "철강",
-      "category": "석유화학·정유·제철",
-      "patternId": "r4-2222",
-      "keywords": "제철,당진,포항,인천,순천",
-      "verified": true
-    },
-    {
-      "name": "현대제철 당진제철소",
-      "sector": "철강",
-      "category": "석유화학·정유·제철",
-      "patternId": "r4-2222",
-      "keywords": "현대제철,당진,고로",
-      "verified": true
-    },
-    {
-      "name": "현대제철 포항공장",
-      "sector": "철강",
-      "category": "석유화학·정유·제철",
-      "patternId": "r4-2222",
-      "keywords": "현대제철,포항,특수강",
       "verified": true
     },
     {
@@ -5065,6 +4745,20 @@
       "verified": true
     },
     {
+      "name": "GS칼텍스 여수공장",
+      "sector": "정유",
+      "category": "석유화학·정유·제철",
+      "patternId": "r4-2222",
+      "keywords": "GS칼텍스,여수,정제,윤활유"
+    },
+    {
+      "name": "HD현대오일뱅크 대산공장",
+      "sector": "정유",
+      "category": "석유화학·정유·제철",
+      "patternId": "r4-2222",
+      "keywords": "오일뱅크,대산,서산,정제"
+    },
+    {
       "name": "LG생활건강",
       "sector": "생활용품",
       "category": "석유화학·정유·제철",
@@ -5072,11 +4766,56 @@
       "keywords": "생건,청주,울산"
     },
     {
+      "name": "LG화학(익산)",
+      "sector": "석유화학",
+      "category": "석유화학·정유·제철",
+      "patternId": "lg-21-e7m7n7",
+      "keywords": "LG화학,익산,3조3교대,21일,E·M·N,A조,B조,C조",
+      "anchorDate": "2026-11-29",
+      "teamCount": 3,
+      "teamOffsets": [
+        0,
+        7,
+        14
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조"
+      ]
+    },
+    {
+      "name": "LG화학(익산전지재료)",
+      "sector": "석유화학",
+      "category": "석유화학·정유·제철",
+      "patternId": "lg-21-jungchojuhuya",
+      "keywords": "LG화학,익산,전지재료,3조,21일,중·초·주·후·야·휴,A조,B조,C조",
+      "anchorDate": "2026-11-30",
+      "teamCount": 3,
+      "teamOffsets": [
+        0,
+        7,
+        14
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조"
+      ]
+    },
+    {
       "name": "OCI",
       "sector": "화학",
       "category": "석유화학·정유·제철",
       "patternId": "r4-2222",
       "keywords": "OCI,인천,군산,광양,폴리실리콘"
+    },
+    {
+      "name": "S-OIL 울산공장",
+      "sector": "정유",
+      "category": "석유화학·정유·제철",
+      "patternId": "r4-2222",
+      "keywords": "S-OIL,울산,온산,정제"
     },
     {
       "name": "금호석유화학",
@@ -5121,6 +4860,25 @@
       "keywords": "동국제강,인천,당진,포항"
     },
     {
+      "name": "롯데첨단소재(여수3조)",
+      "sector": "화학",
+      "category": "석유화학·정유·제철",
+      "patternId": "lotte-12-emn",
+      "keywords": "롯데첨단소재,롯데,여수,3조,3조3교대,E4,M4,N4,12일,A조,B조,C조",
+      "anchorDate": "2026-12-12",
+      "teamCount": 3,
+      "teamOffsets": [
+        0,
+        8,
+        4
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조"
+      ]
+    },
+    {
       "name": "삼성엔지니어링",
       "sector": "엔지니어링",
       "category": "석유화학·정유·제철",
@@ -5154,6 +4912,170 @@
       "category": "석유화학·정유·제철",
       "patternId": "r4-2222",
       "keywords": "태광,울산,아크릴"
+    },
+    {
+      "name": "한화컴파운드",
+      "sector": "화학",
+      "category": "석유화학·정유·제철",
+      "patternId": "hanwha-3-hu-ju-ya",
+      "keywords": "한화컴파운드,한화컴파운드_1근,후주야,3교대,3일,1근,2근,3근",
+      "anchorDate": "2026-12-01",
+      "teamCount": 3,
+      "teamOffsets": [
+        0,
+        1,
+        2
+      ],
+      "teamLabels": [
+        "1근",
+        "2근",
+        "3근"
+      ]
+    },
+    {
+      "name": "현대ISC(1,3근)",
+      "sector": "철강",
+      "category": "석유화학·정유·제철",
+      "patternId": "hy-isc-13",
+      "keywords": "현대ISC,현대아이에스씨,ISC,인천,철강,1·3근,1,3근,4조,26일,27일,A조,B조,C조,D조",
+      "anchorDate": "2026-12-01",
+      "teamCount": 4,
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조",
+        "D조"
+      ],
+      "teamCycles": [
+        [
+          "DAY",
+          "DAY",
+          "DAY",
+          "DAY",
+          "OFF",
+          "NIGHT",
+          "NIGHT",
+          "NIGHT",
+          "NIGHT",
+          "NIGHT",
+          "OFF",
+          "OFF",
+          "DAY",
+          "DAY",
+          "DAY",
+          "DAY",
+          "DAY",
+          "OFF",
+          "OFF",
+          "NIGHT",
+          "NIGHT",
+          "NIGHT",
+          "NIGHT",
+          "NIGHT",
+          "OFF",
+          "DAY"
+        ],
+        [
+          "NIGHT",
+          "NIGHT",
+          "NIGHT",
+          "OFF",
+          "DAY",
+          "DAY",
+          "DAY",
+          "DAY",
+          "DAY",
+          "OFF",
+          "NIGHT",
+          "NIGHT",
+          "NIGHT",
+          "NIGHT",
+          "NIGHT",
+          "OFF",
+          "OFF",
+          "DAY",
+          "DAY",
+          "DAY",
+          "DAY",
+          "DAY",
+          "OFF",
+          "OFF",
+          "NIGHT",
+          "NIGHT"
+        ],
+        [
+          "OFF",
+          "OFF",
+          "DAY",
+          "DAY",
+          "DAY",
+          "DAY",
+          "DAY",
+          "OFF",
+          "OFF",
+          "NIGHT",
+          "NIGHT",
+          "NIGHT",
+          "NIGHT",
+          "NIGHT",
+          "OFF",
+          "DAY",
+          "DAY",
+          "DAY",
+          "DAY",
+          "DAY",
+          "OFF",
+          "OFF",
+          "NIGHT",
+          "NIGHT",
+          "NIGHT",
+          "NIGHT",
+          "NIGHT"
+        ],
+        [
+          "NIGHT",
+          "NIGHT",
+          "NIGHT",
+          "NIGHT",
+          "NIGHT",
+          "OFF",
+          "OFF",
+          "DAY",
+          "DAY",
+          "DAY",
+          "DAY",
+          "DAY",
+          "OFF",
+          "OFF",
+          "NIGHT",
+          "NIGHT",
+          "NIGHT",
+          "NIGHT",
+          "NIGHT",
+          "OFF",
+          "DAY",
+          "DAY",
+          "DAY",
+          "DAY",
+          "DAY",
+          "OFF",
+          "OFF"
+        ]
+      ]
+    },
+    {
+      "name": "현대제철 당진제철소",
+      "sector": "철강",
+      "category": "석유화학·정유·제철",
+      "patternId": "r4-2222",
+      "keywords": "현대제철,당진,고로"
+    },
+    {
+      "name": "현대제철 포항공장",
+      "sector": "철강",
+      "category": "석유화학·정유·제철",
+      "patternId": "r4-2222",
+      "keywords": "현대제철,포항,특수강"
     },
     {
       "name": "효성티앤씨",
@@ -5340,28 +5262,6 @@
         "갑반",
         "을반",
         "병반"
-      ],
-      "verified": true
-    },
-    {
-      "name": "서울생활사박물관",
-      "sector": "공공시설",
-      "category": "공기업·발전·철도·공항",
-      "patternId": "n1222-30",
-      "keywords": "서울생활사박물관,생활사박물관,박물관,N,H,D,4일,A,B,C,D",
-      "anchorDate": "2026-12-01",
-      "teamCount": 4,
-      "teamOffsets": [
-        0,
-        1,
-        2,
-        3
-      ],
-      "teamLabels": [
-        "A",
-        "B",
-        "C",
-        "D"
       ],
       "verified": true
     },
@@ -5574,30 +5474,6 @@
       "verified": true
     },
     {
-      "name": "한국가스공사(인천)",
-      "sector": "가스",
-      "category": "공기업·발전·철도·공항",
-      "patternId": "n1222-34",
-      "keywords": "한국가스공사,인천,A,D,N,휴,10일,1조,2조,3조,4조,순환조",
-      "anchorDate": "2026-12-01",
-      "teamCount": 5,
-      "teamOffsets": [
-        0,
-        4,
-        6,
-        8,
-        0
-      ],
-      "teamLabels": [
-        "1조",
-        "2조",
-        "3조",
-        "4조",
-        "순환조"
-      ],
-      "verified": true
-    },
-    {
       "name": "한국가스공사(통제)",
       "sector": "가스",
       "category": "공기업·발전·철도·공항",
@@ -5737,30 +5613,6 @@
       "category": "공기업·발전·철도·공항",
       "patternId": "n1222-37",
       "keywords": "한국남동발전,남동발전,여수,5조2교대,D,A,N,휴,5일,A,B,C,D,E",
-      "anchorDate": "2026-12-01",
-      "teamCount": 5,
-      "teamOffsets": [
-        0,
-        4,
-        3,
-        2,
-        1
-      ],
-      "teamLabels": [
-        "A",
-        "B",
-        "C",
-        "D",
-        "E"
-      ],
-      "verified": true
-    },
-    {
-      "name": "한국남동발전 여수(5조3교대)",
-      "sector": "발전",
-      "category": "공기업·발전·철도·공항",
-      "patternId": "n1222-37",
-      "keywords": "한국남동발전,남동발전,여수,5조3교대,D,A,N,휴,5일,A,B,C,D,E",
       "anchorDate": "2026-12-01",
       "teamCount": 5,
       "teamOffsets": [
@@ -6189,6 +6041,27 @@
       "keywords": "부산항,항만공사,BPA"
     },
     {
+      "name": "서울생활사박물관",
+      "sector": "공공시설",
+      "category": "공기업·발전·철도·공항",
+      "patternId": "n1222-30",
+      "keywords": "서울생활사박물관,생활사박물관,박물관,N,H,D,4일,A,B,C,D",
+      "anchorDate": "2026-12-01",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "teamLabels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
       "name": "서울시메트로9호선",
       "sector": "도시철도",
       "category": "공기업·발전·철도·공항",
@@ -6238,13 +6111,6 @@
       "keywords": "코레일테크,철도정비,차량"
     },
     {
-      "name": "한국가스공사",
-      "sector": "가스",
-      "category": "공기업·발전·철도·공항",
-      "patternId": "r4-2222",
-      "keywords": "가스공사,LNG,평택,인천,통영"
-    },
-    {
       "name": "한국가스공사 평택기지",
       "sector": "가스",
       "category": "공기업·발전·철도·공항",
@@ -6252,11 +6118,57 @@
       "keywords": "가스공사,평택,LNG,기지"
     },
     {
+      "name": "한국가스공사(인천)",
+      "sector": "가스",
+      "category": "공기업·발전·철도·공항",
+      "patternId": "n1222-34",
+      "keywords": "한국가스공사,인천,A,D,N,휴,10일,1조,2조,3조,4조,순환조",
+      "anchorDate": "2026-12-01",
+      "teamCount": 5,
+      "teamOffsets": [
+        0,
+        4,
+        6,
+        8,
+        0
+      ],
+      "teamLabels": [
+        "1조",
+        "2조",
+        "3조",
+        "4조",
+        "순환조"
+      ]
+    },
+    {
       "name": "한국광해광업공단",
       "sector": "광업",
       "category": "공기업·발전·철도·공항",
       "patternId": "r4-2222",
       "keywords": "광해,광업,원주,탄광"
+    },
+    {
+      "name": "한국남동발전 여수(5조3교대)",
+      "sector": "발전",
+      "category": "공기업·발전·철도·공항",
+      "patternId": "n1222-37",
+      "keywords": "한국남동발전,남동발전,여수,5조3교대,D,A,N,휴,5일,A,B,C,D,E",
+      "anchorDate": "2026-12-01",
+      "teamCount": 5,
+      "teamOffsets": [
+        0,
+        4,
+        3,
+        2,
+        1
+      ],
+      "teamLabels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
     },
     {
       "name": "한국남부발전",
@@ -6517,28 +6429,6 @@
         "3팀",
         "4팀",
         "5팀"
-      ],
-      "verified": true
-    },
-    {
-      "name": "119종합상황실",
-      "sector": "소방관제",
-      "category": "소방·경찰·해경·교정·관제",
-      "patternId": "fire-4-jubibiya",
-      "keywords": "119,상황실,소방관제,구급상황,119종합상황실(소방 관제),주비비야,1팀,2팀,3팀,4팀",
-      "anchorDate": "2026-12-02",
-      "teamCount": 4,
-      "teamOffsets": [
-        0,
-        3,
-        2,
-        1
-      ],
-      "teamLabels": [
-        "1팀",
-        "2팀",
-        "3팀",
-        "4팀"
       ],
       "verified": true
     },
@@ -6915,26 +6805,6 @@
       "verified": true
     },
     {
-      "name": "경찰(공항)",
-      "sector": "경찰",
-      "category": "소방·경찰·해경·교정·관제",
-      "patternId": "n1222-04",
-      "keywords": "경찰(공항),비,야,주,3일",
-      "anchorDate": "2026-12-01",
-      "teamCount": 3,
-      "teamOffsets": [
-        0,
-        1,
-        2
-      ],
-      "teamLabels": [
-        "1팀",
-        "2팀",
-        "3팀"
-      ],
-      "verified": true
-    },
-    {
       "name": "경찰(교통사고조사)",
       "sector": "경찰",
       "category": "소방·경찰·해경·교정·관제",
@@ -6952,7 +6822,7 @@
         "1",
         "2",
         "3",
-        "5"
+        "4"
       ],
       "verified": true
     },
@@ -7251,48 +7121,6 @@
       "verified": true
     },
     {
-      "name": "경찰(주야비일)",
-      "sector": "경찰",
-      "category": "소방·경찰·해경·교정·관제",
-      "patternId": "n1222-43",
-      "keywords": "경찰,주야비일,야,휴,주,비,4일,1팀,2팀,3팀,4팀",
-      "anchorDate": "2026-12-01",
-      "teamCount": 4,
-      "teamLabels": [
-        "1팀",
-        "2팀",
-        "3팀",
-        "4팀"
-      ],
-      "teamCycles": [
-        [
-          "NIGHT",
-          "OFF",
-          "DAY",
-          "STANDBY"
-        ],
-        [
-          "STANDBY",
-          "DAY",
-          "NIGHT",
-          "OFF"
-        ],
-        [
-          "OFF",
-          "NIGHT",
-          "STANDBY",
-          "DAY"
-        ],
-        [
-          "DAY",
-          "STANDBY",
-          "OFF",
-          "NIGHT"
-        ]
-      ],
-      "verified": true
-    },
-    {
       "name": "경찰(주야휴일)",
       "sector": "경찰",
       "category": "소방·경찰·해경·교정·관제",
@@ -7495,65 +7323,6 @@
         "2팀",
         "3팀",
         "4팀"
-      ],
-      "verified": true
-    },
-    {
-      "name": "경찰5교대(주야심비휴주야비비휴)",
-      "sector": "경찰",
-      "category": "소방·경찰·해경·교정·관제",
-      "patternId": "n1222-44",
-      "keywords": "경찰5교대,주야심비휴,주,야,심,S,비,휴,10일,1팀,2팀,3팀,4팀,5팀",
-      "anchorDate": "2026-12-01",
-      "teamCount": 5,
-      "teamLabels": [
-        "1팀",
-        "2팀",
-        "3팀",
-        "4팀",
-        "5팀"
-      ],
-      "teamCycles": [
-        [
-          "STANDBY",
-          "OFF",
-          "DAY",
-          "NIGHT",
-          "SHIFT",
-          "STANDBY",
-          "OFF",
-          "DAY",
-          "NIGHT",
-          "STANDBY"
-        ],
-        [
-          "SHIFT",
-          "STANDBY",
-          "OFF",
-          "DAY",
-          "NIGHT"
-        ],
-        [
-          "NIGHT",
-          "SHIFT",
-          "STANDBY",
-          "OFF",
-          "DAY"
-        ],
-        [
-          "DAY",
-          "NIGHT",
-          "SHIFT",
-          "STANDBY",
-          "OFF"
-        ],
-        [
-          "OFF",
-          "DAY",
-          "NIGHT",
-          "SHIFT",
-          "STANDBY"
-        ]
       ],
       "verified": true
     },
@@ -8623,6 +8392,27 @@
       "keywords": "112,상황실,경찰관제,신고접수"
     },
     {
+      "name": "119종합상황실",
+      "sector": "소방관제",
+      "category": "소방·경찰·해경·교정·관제",
+      "patternId": "fire-4-jubibiya",
+      "keywords": "119,상황실,소방관제,구급상황,119종합상황실(소방 관제),주비비야,1팀,2팀,3팀,4팀",
+      "anchorDate": "2026-12-02",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        3,
+        2,
+        1
+      ],
+      "teamLabels": [
+        "1팀",
+        "2팀",
+        "3팀",
+        "4팀"
+      ]
+    },
+    {
       "name": "119특수구조대",
       "sector": "소방",
       "category": "소방·경찰·해경·교정·관제",
@@ -8635,6 +8425,124 @@
       "category": "소방·경찰·해경·교정·관제",
       "patternId": "r32-juyabi",
       "keywords": "검역,검역소,공항,항만"
+    },
+    {
+      "name": "경찰(공항)",
+      "sector": "경찰",
+      "category": "소방·경찰·해경·교정·관제",
+      "patternId": "n1222-04",
+      "keywords": "경찰(공항),비,야,주,3일",
+      "anchorDate": "2026-12-01",
+      "teamCount": 3,
+      "teamOffsets": [
+        0,
+        1,
+        2
+      ],
+      "teamLabels": [
+        "1팀",
+        "2팀",
+        "3팀"
+      ]
+    },
+    {
+      "name": "경찰(주야비일)",
+      "sector": "경찰",
+      "category": "소방·경찰·해경·교정·관제",
+      "patternId": "n1222-43",
+      "keywords": "경찰,주야비일,야,휴,주,비,4일,1팀,2팀,3팀,4팀",
+      "anchorDate": "2026-12-01",
+      "teamCount": 4,
+      "teamLabels": [
+        "1팀",
+        "2팀",
+        "3팀",
+        "4팀"
+      ],
+      "teamCycles": [
+        [
+          "NIGHT",
+          "OFF",
+          "DAY",
+          "STANDBY"
+        ],
+        [
+          "STANDBY",
+          "DAY",
+          "NIGHT",
+          "OFF"
+        ],
+        [
+          "OFF",
+          "NIGHT",
+          "STANDBY",
+          "DAY"
+        ],
+        [
+          "DAY",
+          "STANDBY",
+          "OFF",
+          "NIGHT"
+        ]
+      ]
+    },
+    {
+      "name": "경찰5교대(주야심비휴주야비비휴)",
+      "sector": "경찰",
+      "category": "소방·경찰·해경·교정·관제",
+      "patternId": "n1222-44",
+      "keywords": "경찰5교대,주야심비휴,주,야,심,S,비,휴,10일,1팀,2팀,3팀,4팀,5팀",
+      "anchorDate": "2026-12-01",
+      "teamCount": 5,
+      "teamLabels": [
+        "1팀",
+        "2팀",
+        "3팀",
+        "4팀",
+        "5팀"
+      ],
+      "teamCycles": [
+        [
+          "STANDBY",
+          "OFF",
+          "DAY",
+          "NIGHT",
+          "SHIFT",
+          "STANDBY",
+          "OFF",
+          "DAY",
+          "NIGHT",
+          "STANDBY"
+        ],
+        [
+          "SHIFT",
+          "STANDBY",
+          "OFF",
+          "DAY",
+          "NIGHT"
+        ],
+        [
+          "NIGHT",
+          "SHIFT",
+          "STANDBY",
+          "OFF",
+          "DAY"
+        ],
+        [
+          "DAY",
+          "NIGHT",
+          "SHIFT",
+          "STANDBY",
+          "OFF"
+        ],
+        [
+          "OFF",
+          "DAY",
+          "NIGHT",
+          "SHIFT",
+          "STANDBY"
+        ]
+      ]
     },
     {
       "name": "경찰공무원",
@@ -8764,91 +8672,6 @@
       "verified": true
     },
     {
-      "name": "서울9호선운영(역운영처)",
-      "sector": "도시철도",
-      "category": "보안·물류·교통",
-      "patternId": "n1222-27",
-      "keywords": "서울9호선,역운영처,9호선,E,M,휴,21일,1과,2과,3과",
-      "anchorDate": "2026-12-01",
-      "teamCount": 3,
-      "teamLabels": [
-        "1과",
-        "2과",
-        "3과"
-      ],
-      "teamCycles": [
-        [
-          "OFF",
-          "OFF",
-          "EVENING",
-          "EVENING",
-          "EVENING",
-          "EVENING",
-          "OFF",
-          "DAY",
-          "DAY",
-          "DAY",
-          "OFF",
-          "OFF",
-          "OFF",
-          "EVENING",
-          "EVENING",
-          "EVENING",
-          "OFF",
-          "DAY",
-          "DAY",
-          "DAY"
-        ],
-        [
-          "DAY",
-          "DAY",
-          "DAY",
-          "OFF",
-          "OFF",
-          "OFF",
-          "EVENING",
-          "EVENING",
-          "EVENING",
-          "OFF",
-          "DAY",
-          "DAY",
-          "DAY",
-          "DAY",
-          "OFF",
-          "OFF",
-          "EVENING",
-          "EVENING",
-          "EVENING",
-          "EVENING",
-          "OFF"
-        ],
-        [
-          "EVENING",
-          "EVENING",
-          "OFF",
-          "DAY",
-          "DAY",
-          "DAY",
-          "DAY",
-          "OFF",
-          "OFF",
-          "EVENING",
-          "EVENING",
-          "EVENING",
-          "EVENING",
-          "OFF",
-          "DAY",
-          "DAY",
-          "DAY",
-          "OFF",
-          "OFF",
-          "OFF",
-          "EVENING"
-        ]
-      ],
-      "verified": true
-    },
-    {
       "name": "서울교통공사 4조2교대",
       "sector": "보안",
       "category": "보안·물류·교통",
@@ -8910,28 +8733,6 @@
         2
       ],
       "teamLabels": [
-        "B",
-        "C",
-        "D"
-      ],
-      "verified": true
-    },
-    {
-      "name": "서울교통공사(주휴비야)",
-      "sector": "보안",
-      "category": "보안·물류·교통",
-      "patternId": "n1222-15",
-      "keywords": "서울교통공사(주휴비야),비,야,주,휴,4일",
-      "anchorDate": "2026-12-02",
-      "teamCount": 4,
-      "teamOffsets": [
-        0,
-        3,
-        2,
-        1
-      ],
-      "teamLabels": [
-        "A",
         "B",
         "C",
         "D"
@@ -9102,6 +8903,111 @@
       "category": "보안·물류·교통",
       "patternId": "r4-2222",
       "keywords": "컨테이너,부산항,신항,하역"
+    },
+    {
+      "name": "서울9호선운영(역운영처)",
+      "sector": "도시철도",
+      "category": "보안·물류·교통",
+      "patternId": "n1222-27",
+      "keywords": "서울9호선,역운영처,9호선,E,M,휴,21일,1과,2과,3과",
+      "anchorDate": "2026-12-01",
+      "teamCount": 3,
+      "teamLabels": [
+        "1과",
+        "2과",
+        "3과"
+      ],
+      "teamCycles": [
+        [
+          "OFF",
+          "OFF",
+          "EVENING",
+          "EVENING",
+          "EVENING",
+          "EVENING",
+          "OFF",
+          "DAY",
+          "DAY",
+          "DAY",
+          "OFF",
+          "OFF",
+          "OFF",
+          "EVENING",
+          "EVENING",
+          "EVENING",
+          "OFF",
+          "DAY",
+          "DAY",
+          "DAY"
+        ],
+        [
+          "DAY",
+          "DAY",
+          "DAY",
+          "OFF",
+          "OFF",
+          "OFF",
+          "EVENING",
+          "EVENING",
+          "EVENING",
+          "OFF",
+          "DAY",
+          "DAY",
+          "DAY",
+          "DAY",
+          "OFF",
+          "OFF",
+          "EVENING",
+          "EVENING",
+          "EVENING",
+          "EVENING",
+          "OFF"
+        ],
+        [
+          "EVENING",
+          "EVENING",
+          "OFF",
+          "DAY",
+          "DAY",
+          "DAY",
+          "DAY",
+          "OFF",
+          "OFF",
+          "EVENING",
+          "EVENING",
+          "EVENING",
+          "EVENING",
+          "OFF",
+          "DAY",
+          "DAY",
+          "DAY",
+          "OFF",
+          "OFF",
+          "OFF",
+          "EVENING"
+        ]
+      ]
+    },
+    {
+      "name": "서울교통공사(주휴비야)",
+      "sector": "보안",
+      "category": "보안·물류·교통",
+      "patternId": "n1222-15",
+      "keywords": "서울교통공사(주휴비야),비,야,주,휴,4일",
+      "anchorDate": "2026-12-02",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        3,
+        2,
+        1
+      ],
+      "teamLabels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
     },
     {
       "name": "시설경비·경비원",
