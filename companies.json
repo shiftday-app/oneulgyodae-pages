@@ -1,8 +1,8 @@
 {
   "format": "gyodae-companies",
   "version": 2,
-  "updatedAt": "2026-12-22T09:58:48+09:00",
-  "source": "교대근무 built-in seed v1.4.2 (실측 근무표 회사·조 명칭·오프셋 반영 496곳)",
+  "updatedAt": "2026-12-22T10:30:41+09:00",
+  "source": "교대근무 built-in seed v1.4.2 (실측 근무표 회사·조 명칭·오프셋 반영 611곳)",
   "categories": [
     {
       "name": "반도체·전자·디스플레이",
@@ -3017,6 +3017,28 @@
       "verified": true
     },
     {
+      "name": "이수화학(4조2교대)2027후반기",
+      "sector": "화학",
+      "category": "석유화학·정유·제철",
+      "patternId": "r4-3333",
+      "keywords": "이수화학(4조2교대)2027후반기,야,주,휴,12일",
+      "anchorDate": "2026-12-05",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        6,
+        9,
+        3
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조",
+        "D조"
+      ],
+      "verified": true
+    },
+    {
       "name": "포스코",
       "sector": "철강",
       "category": "석유화학·정유·제철",
@@ -5177,6 +5199,198 @@
       "verified": true
     },
     {
+      "name": "서울도시철도공사(4조2교대)",
+      "sector": "공기업",
+      "category": "공기업·발전·철도·공항",
+      "patternId": "r4-juyabihyu-field",
+      "keywords": "서울도시철도공사(4조2교대),비,야,주,휴,4일",
+      "anchorDate": "2026-12-04",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "teamLabels": [
+        "1파트",
+        "2파트",
+        "3파트",
+        "4파트"
+      ],
+      "verified": true
+    },
+    {
+      "name": "인천공항BHS",
+      "sector": "공기업",
+      "category": "공기업·발전·철도·공항",
+      "patternId": "r32-ju2ya2bihyu",
+      "keywords": "인천공항BHS,야,주,휴,6일",
+      "anchorDate": "2026-12-04",
+      "teamCount": 3,
+      "teamOffsets": [
+        0,
+        2,
+        4
+      ],
+      "teamLabels": [
+        "1조",
+        "2조",
+        "3조"
+      ],
+      "verified": true
+    },
+    {
+      "name": "인천공항시설관리",
+      "sector": "공기업",
+      "category": "공기업·발전·철도·공항",
+      "patternId": "lotte-6-juyabi",
+      "keywords": "인천공항시설관리,비,야,주,6일",
+      "anchorDate": "2026-12-06",
+      "teamCount": 3,
+      "teamOffsets": [
+        0,
+        2,
+        4
+      ],
+      "teamLabels": [
+        "1팀",
+        "2팀",
+        "3팀"
+      ],
+      "verified": true
+    },
+    {
+      "name": "인천공항시설관리T2건축시설",
+      "sector": "공기업",
+      "category": "공기업·발전·철도·공항",
+      "patternId": "std-3jo2gyodae-jjyybh",
+      "keywords": "인천공항시설관리T2건축시설,비번,야간,주간,휴무,6일",
+      "anchorDate": "2026-12-01",
+      "teamCount": 3,
+      "teamOffsets": [
+        0,
+        2,
+        4
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조"
+      ],
+      "verified": true
+    },
+    {
+      "name": "인천공항에너지",
+      "sector": "공기업",
+      "category": "공기업·발전·철도·공항",
+      "patternId": "r4-2222",
+      "keywords": "인천공항에너지,D,N,휴,8일",
+      "anchorDate": "2026-12-02",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        6,
+        4,
+        2
+      ],
+      "teamLabels": [
+        "1과",
+        "2과",
+        "3과",
+        "4과"
+      ],
+      "verified": true
+    },
+    {
+      "name": "인천공항운영서비스",
+      "sector": "공기업",
+      "category": "공기업·발전·철도·공항",
+      "patternId": "std-3jo2gyodae-jjyybh",
+      "keywords": "인천공항운영서비스,비,야,주,휴,6일",
+      "anchorDate": "2026-12-03",
+      "teamCount": 3,
+      "teamOffsets": [
+        0,
+        2,
+        4
+      ],
+      "teamLabels": [
+        "A",
+        "B",
+        "C"
+      ],
+      "verified": true
+    },
+    {
+      "name": "한국남동발전(분당)",
+      "sector": "공기업",
+      "category": "공기업·발전·철도·공항",
+      "patternId": "r4-2222",
+      "keywords": "한국남동발전(분당),D,N,휴,8일",
+      "anchorDate": "2026-12-04",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        6,
+        4,
+        2
+      ],
+      "teamLabels": [
+        "A과",
+        "B과",
+        "C과",
+        "D과"
+      ],
+      "verified": true
+    },
+    {
+      "name": "한국남동발전(여수)5조2교대",
+      "sector": "공기업",
+      "category": "공기업·발전·철도·공항",
+      "patternId": "n1222-19",
+      "keywords": "한국남동발전(여수)5조2교대,야,주,휴,5일",
+      "anchorDate": "2026-12-02",
+      "teamCount": 5,
+      "teamOffsets": [
+        0,
+        3,
+        1,
+        4,
+        2
+      ],
+      "teamLabels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "verified": true
+    },
+    {
+      "name": "한국남동발전(인산)",
+      "sector": "공기업",
+      "category": "공기업·발전·철도·공항",
+      "patternId": "r4-2123",
+      "keywords": "한국남동발전(인산),D,N,휴,8일",
+      "anchorDate": "2026-12-03",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        6,
+        4,
+        2
+      ],
+      "teamLabels": [
+        "A과",
+        "B과",
+        "C과",
+        "D과"
+      ],
+      "verified": true
+    },
+    {
       "name": "광주교통공사",
       "sector": "도시철도",
       "category": "공기업·발전·철도·공항",
@@ -5662,6 +5876,1684 @@
       "verified": true
     },
     {
+      "name": "경찰 당휴일일일",
+      "sector": "경찰",
+      "category": "소방·경찰·해경·교정·관제",
+      "patternId": "n1222-01",
+      "keywords": "경찰 당휴일일일,당,비,주,5일",
+      "anchorDate": "2026-12-03",
+      "teamCount": 5,
+      "teamOffsets": [
+        0,
+        4,
+        3,
+        2,
+        1
+      ],
+      "teamLabels": [
+        "1조",
+        "2조",
+        "3조",
+        "4조",
+        "5조"
+      ],
+      "verified": true
+    },
+    {
+      "name": "경찰(3조 2교대)",
+      "sector": "경찰",
+      "category": "소방·경찰·해경·교정·관제",
+      "patternId": "std-3jo2gyodae-jjjydhy",
+      "keywords": "경찰(3조 2교대),야,주,휴,9일",
+      "anchorDate": "2026-12-06",
+      "teamCount": 3,
+      "teamOffsets": [
+        0,
+        5,
+        3
+      ],
+      "teamLabels": [
+        "1팀",
+        "2팀",
+        "3팀"
+      ],
+      "verified": true
+    },
+    {
+      "name": "경찰(4교대-주야휴비)",
+      "sector": "경찰",
+      "category": "소방·경찰·해경·교정·관제",
+      "patternId": "r4-juyahyubi",
+      "keywords": "경찰(4교대-주야휴비),비,야,주,휴,4일",
+      "anchorDate": "2026-12-02",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "teamLabels": [
+        "1팀",
+        "2팀",
+        "3팀",
+        "4팀"
+      ],
+      "verified": true
+    },
+    {
+      "name": "경찰(4조2교대)",
+      "sector": "경찰",
+      "category": "소방·경찰·해경·교정·관제",
+      "patternId": "r4-juyabibi",
+      "keywords": "경찰(4조2교대),비,야,주,4일",
+      "anchorDate": "2026-12-02",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        3,
+        2,
+        1
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조",
+        "D조"
+      ],
+      "verified": true
+    },
+    {
+      "name": "경찰(갑마지구대)",
+      "sector": "경찰",
+      "category": "소방·경찰·해경·교정·관제",
+      "patternId": "r4-juyahyubi",
+      "keywords": "경찰(갑마지구대),비,야,주,휴,4일",
+      "anchorDate": "2026-12-02",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        3,
+        2,
+        1
+      ],
+      "teamLabels": [
+        "1팀",
+        "2팀",
+        "3팀",
+        "4팀"
+      ],
+      "verified": true
+    },
+    {
+      "name": "경찰(강원 고성)",
+      "sector": "경찰",
+      "category": "소방·경찰·해경·교정·관제",
+      "patternId": "n1222-02",
+      "keywords": "경찰(강원 고성),비,야,주,9일",
+      "anchorDate": "2026-12-04",
+      "teamCount": 3,
+      "teamOffsets": [
+        0,
+        6,
+        3
+      ],
+      "teamLabels": [
+        "1팀",
+        "2팀",
+        "3팀"
+      ],
+      "verified": true
+    },
+    {
+      "name": "경찰(강진)",
+      "sector": "경찰",
+      "category": "소방·경찰·해경·교정·관제",
+      "patternId": "std-3jo2gyodae-jjjydhy",
+      "keywords": "경찰(강진),야,주,휴,9일",
+      "anchorDate": "2026-12-01",
+      "teamCount": 3,
+      "teamOffsets": [
+        0,
+        3,
+        6
+      ],
+      "teamLabels": [
+        "1팀",
+        "2팀",
+        "3팀"
+      ],
+      "verified": true
+    },
+    {
+      "name": "경찰(경기남부 4교대)",
+      "sector": "경찰",
+      "category": "소방·경찰·해경·교정·관제",
+      "patternId": "r4-juyahyubi",
+      "keywords": "경찰(경기남부 4교대),비,야,주,휴,4일",
+      "anchorDate": "2026-12-04",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        3,
+        2,
+        1
+      ],
+      "teamLabels": [
+        "1팀",
+        "2팀",
+        "3팀",
+        "4팀"
+      ],
+      "verified": true
+    },
+    {
+      "name": "경찰(경기남부 5조3교대)",
+      "sector": "경찰",
+      "category": "소방·경찰·해경·교정·관제",
+      "patternId": "n1222-03",
+      "keywords": "경찰(경기남부 5조3교대),S,비,야,주,휴,10일",
+      "anchorDate": "2026-12-10",
+      "teamCount": 5,
+      "teamOffsets": [
+        0,
+        9,
+        8,
+        7,
+        6
+      ],
+      "teamLabels": [
+        "1팀",
+        "2팀",
+        "3팀",
+        "4팀",
+        "5팀"
+      ],
+      "verified": true
+    },
+    {
+      "name": "경찰(경기남부 평택 5조3교대)",
+      "sector": "경찰",
+      "category": "소방·경찰·해경·교정·관제",
+      "patternId": "n1222-03",
+      "keywords": "경찰(경기남부 평택 5조3교대),S,비,야,주,휴,10일",
+      "anchorDate": "2026-12-10",
+      "teamCount": 5,
+      "teamOffsets": [
+        0,
+        9,
+        8,
+        7,
+        6
+      ],
+      "teamLabels": [
+        "1팀",
+        "2팀",
+        "3팀",
+        "4팀",
+        "5팀"
+      ],
+      "verified": true
+    },
+    {
+      "name": "경찰(경기지역)",
+      "sector": "경찰",
+      "category": "소방·경찰·해경·교정·관제",
+      "patternId": "std-3jo2gyodae-jjjydhy",
+      "keywords": "경찰(경기지역),야,주,휴,9일",
+      "anchorDate": "2026-12-02",
+      "teamCount": 3,
+      "teamOffsets": [
+        0,
+        6,
+        3
+      ],
+      "teamLabels": [
+        "1팀",
+        "2팀",
+        "3팀"
+      ],
+      "verified": true
+    },
+    {
+      "name": "경찰(경북 경주)",
+      "sector": "경찰",
+      "category": "소방·경찰·해경·교정·관제",
+      "patternId": "r4-juyahyubi",
+      "keywords": "경찰(경북 경주),비,야,주,휴,4일",
+      "anchorDate": "2026-12-01",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        3,
+        2,
+        1
+      ],
+      "teamLabels": [
+        "1팀",
+        "2팀",
+        "3팀",
+        "4팀"
+      ],
+      "verified": true
+    },
+    {
+      "name": "경찰(공항)",
+      "sector": "경찰",
+      "category": "소방·경찰·해경·교정·관제",
+      "patternId": "n1222-04",
+      "keywords": "경찰(공항),비,야,주,3일",
+      "anchorDate": "2026-12-01",
+      "teamCount": 3,
+      "teamOffsets": [
+        0,
+        1,
+        2
+      ],
+      "teamLabels": [
+        "1팀",
+        "2팀",
+        "3팀"
+      ],
+      "verified": true
+    },
+    {
+      "name": "경찰(교통사고조사)",
+      "sector": "경찰",
+      "category": "소방·경찰·해경·교정·관제",
+      "patternId": "std-4jo2gyodae-jjudangbi",
+      "keywords": "경찰(교통사고조사),당,비,주,4일",
+      "anchorDate": "2026-12-01",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "teamLabels": [
+        "1",
+        "2",
+        "3",
+        "5"
+      ],
+      "verified": true
+    },
+    {
+      "name": "경찰(남양주)",
+      "sector": "경찰",
+      "category": "소방·경찰·해경·교정·관제",
+      "patternId": "std-3jo2gyodae-jjjydhy",
+      "keywords": "경찰(남양주),야,주,휴,9일",
+      "anchorDate": "2026-12-03",
+      "teamCount": 3,
+      "teamOffsets": [
+        0,
+        3,
+        6
+      ],
+      "teamLabels": [
+        "1팀",
+        "2팀",
+        "3팀"
+      ],
+      "verified": true
+    },
+    {
+      "name": "경찰(논산3조2교대)",
+      "sector": "경찰",
+      "category": "소방·경찰·해경·교정·관제",
+      "patternId": "std-3jo2gyodae-jjjydhy",
+      "keywords": "경찰(논산3조2교대),야,주,휴,9일",
+      "anchorDate": "2026-12-04",
+      "teamCount": 3,
+      "teamOffsets": [
+        0,
+        3,
+        6
+      ],
+      "teamLabels": [
+        "1팀",
+        "2팀",
+        "3팀"
+      ],
+      "verified": true
+    },
+    {
+      "name": "경찰(달성)",
+      "sector": "경찰",
+      "category": "소방·경찰·해경·교정·관제",
+      "patternId": "n1222-02",
+      "keywords": "경찰(달성),비,야,주,9일",
+      "anchorDate": "2026-12-01",
+      "teamCount": 3,
+      "teamOffsets": [
+        0,
+        6,
+        3
+      ],
+      "teamLabels": [
+        "1팀",
+        "2팀",
+        "3팀"
+      ],
+      "verified": true
+    },
+    {
+      "name": "경찰(당비반)",
+      "sector": "경찰",
+      "category": "소방·경찰·해경·교정·관제",
+      "patternId": "n1222-05",
+      "keywords": "경찰(당비반),당,비,주,3일",
+      "anchorDate": "2026-12-02",
+      "teamCount": 3,
+      "teamOffsets": [
+        0,
+        1,
+        2
+      ],
+      "teamLabels": [
+        "A",
+        "B",
+        "C"
+      ],
+      "verified": true
+    },
+    {
+      "name": "경찰(당비휴)",
+      "sector": "경찰",
+      "category": "소방·경찰·해경·교정·관제",
+      "patternId": "r32-dangbi-off",
+      "keywords": "경찰(당비휴),당,비,휴,3일",
+      "anchorDate": "2026-12-01",
+      "teamCount": 3,
+      "teamOffsets": [
+        0,
+        2,
+        1
+      ],
+      "teamLabels": [
+        "1팀",
+        "2팀",
+        "3팀"
+      ],
+      "verified": true
+    },
+    {
+      "name": "경찰(당휴비)",
+      "sector": "경찰",
+      "category": "소방·경찰·해경·교정·관제",
+      "patternId": "n1222-06",
+      "keywords": "경찰(당휴비),당,비,휴,3일",
+      "anchorDate": "2026-12-01",
+      "teamCount": 3,
+      "teamOffsets": [
+        0,
+        2,
+        1
+      ],
+      "teamLabels": [
+        "1팀",
+        "2팀",
+        "3팀"
+      ],
+      "verified": true
+    },
+    {
+      "name": "경찰(대구)",
+      "sector": "경찰",
+      "category": "소방·경찰·해경·교정·관제",
+      "patternId": "r4-juyahyubi",
+      "keywords": "경찰(대구),비,야,주,휴,4일",
+      "anchorDate": "2026-12-04",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        3,
+        2,
+        1
+      ],
+      "teamLabels": [
+        "1팀",
+        "2팀",
+        "3팀",
+        "4팀"
+      ],
+      "verified": true
+    },
+    {
+      "name": "경찰(대전 대덕상황실)",
+      "sector": "경찰",
+      "category": "소방·경찰·해경·교정·관제",
+      "patternId": "r4-juyahyubi",
+      "keywords": "경찰(대전 대덕상황실),비,야,주,휴,4일",
+      "anchorDate": "2026-12-04",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "teamLabels": [
+        "1팀",
+        "2팀",
+        "3팀",
+        "4팀"
+      ],
+      "verified": true
+    },
+    {
+      "name": "경찰(동탄1지구대)",
+      "sector": "경찰",
+      "category": "소방·경찰·해경·교정·관제",
+      "patternId": "r4-juyahyubi",
+      "keywords": "경찰(동탄1지구대),비,야,주,휴,4일",
+      "anchorDate": "2026-12-01",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        1,
+        3,
+        2
+      ],
+      "teamLabels": [
+        "1팀",
+        "2팀",
+        "3팀",
+        "4팀"
+      ],
+      "verified": true
+    },
+    {
+      "name": "경찰(서울 주야휴비)",
+      "sector": "경찰",
+      "category": "소방·경찰·해경·교정·관제",
+      "patternId": "r4-juyahyubi",
+      "keywords": "경찰(서울 주야휴비),비,야,주,휴,4일",
+      "anchorDate": "2026-12-04",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "teamLabels": [
+        "1팀",
+        "2팀",
+        "3팀",
+        "4팀"
+      ],
+      "verified": true
+    },
+    {
+      "name": "경찰(서울3조2교대)",
+      "sector": "경찰",
+      "category": "소방·경찰·해경·교정·관제",
+      "patternId": "std-3jo2gyodae-jjjydhy",
+      "keywords": "경찰(서울3조2교대),야,주,휴,9일",
+      "anchorDate": "2026-12-05",
+      "teamCount": 3,
+      "teamOffsets": [
+        0,
+        3,
+        6
+      ],
+      "teamLabels": [
+        "1팀",
+        "2팀",
+        "3팀"
+      ],
+      "verified": true
+    },
+    {
+      "name": "경찰(싸이카)",
+      "sector": "경찰",
+      "category": "소방·경찰·해경·교정·관제",
+      "patternId": "n1222-07",
+      "keywords": "경찰(싸이카),당,주,휴,3일",
+      "anchorDate": "2026-12-03",
+      "teamCount": 3,
+      "teamOffsets": [
+        0,
+        2,
+        1
+      ],
+      "teamLabels": [
+        "1팀",
+        "2팀",
+        "3팀"
+      ],
+      "verified": true
+    },
+    {
+      "name": "경찰(안동 3조2교대)",
+      "sector": "경찰",
+      "category": "소방·경찰·해경·교정·관제",
+      "patternId": "n1222-02",
+      "keywords": "경찰(안동 3조2교대),비,야,주,9일",
+      "anchorDate": "2026-12-01",
+      "teamCount": 3,
+      "teamOffsets": [
+        0,
+        6,
+        3
+      ],
+      "teamLabels": [
+        "1팀",
+        "2팀",
+        "3팀"
+      ],
+      "verified": true
+    },
+    {
+      "name": "경찰(중동파출소)",
+      "sector": "경찰",
+      "category": "소방·경찰·해경·교정·관제",
+      "patternId": "n1222-06",
+      "keywords": "경찰(중동파출소),당,비,휴,3일",
+      "anchorDate": "2026-12-03",
+      "teamCount": 3,
+      "teamOffsets": [
+        0,
+        1,
+        2
+      ],
+      "teamLabels": [
+        "1팀",
+        "2팀",
+        "3팀"
+      ],
+      "verified": true
+    },
+    {
+      "name": "경찰(중부지구대)",
+      "sector": "경찰",
+      "category": "소방·경찰·해경·교정·관제",
+      "patternId": "std-3jo2gyodae-jjjydhy",
+      "keywords": "경찰(중부지구대),야,주,휴,9일",
+      "anchorDate": "2026-12-08",
+      "teamCount": 3,
+      "teamOffsets": [
+        0,
+        6,
+        1
+      ],
+      "teamLabels": [
+        "1팀",
+        "2팀",
+        "3팀"
+      ],
+      "verified": true
+    },
+    {
+      "name": "경찰(창녕)",
+      "sector": "경찰",
+      "category": "소방·경찰·해경·교정·관제",
+      "patternId": "std-3jo2gyodae-jjjydhy",
+      "keywords": "경찰(창녕),야,주,휴,9일",
+      "anchorDate": "2026-12-03",
+      "teamCount": 3,
+      "teamOffsets": [
+        0,
+        6,
+        3
+      ],
+      "teamLabels": [
+        "1팀",
+        "2팀",
+        "3팀"
+      ],
+      "verified": true
+    },
+    {
+      "name": "경찰(칠곡)",
+      "sector": "경찰",
+      "category": "소방·경찰·해경·교정·관제",
+      "patternId": "std-3jo2gyodae-jjjydhy",
+      "keywords": "경찰(칠곡),야,주,휴,9일",
+      "anchorDate": "2026-12-01",
+      "teamCount": 3,
+      "teamOffsets": [
+        0,
+        3,
+        6
+      ],
+      "teamLabels": [
+        "1팀",
+        "2팀",
+        "3팀"
+      ],
+      "verified": true
+    },
+    {
+      "name": "경찰(포천)",
+      "sector": "경찰",
+      "category": "소방·경찰·해경·교정·관제",
+      "patternId": "n1222-02",
+      "keywords": "경찰(포천),비,야,주,9일",
+      "anchorDate": "2026-12-02",
+      "teamCount": 3,
+      "teamOffsets": [
+        0,
+        3,
+        6
+      ],
+      "teamLabels": [
+        "1팀",
+        "2팀",
+        "3팀"
+      ],
+      "verified": true
+    },
+    {
+      "name": "경찰(화성서부 상황실)",
+      "sector": "경찰",
+      "category": "소방·경찰·해경·교정·관제",
+      "patternId": "r4-juyabihyu",
+      "keywords": "경찰(화성서부 상황실),야,주,휴,4일",
+      "anchorDate": "2026-12-01",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "teamLabels": [
+        "1팀",
+        "2팀",
+        "3팀",
+        "4팀"
+      ],
+      "verified": true
+    },
+    {
+      "name": "경찰3교대",
+      "sector": "경찰",
+      "category": "소방·경찰·해경·교정·관제",
+      "patternId": "n1222-06",
+      "keywords": "경찰3교대,당,비,휴,3일",
+      "anchorDate": "2026-12-01",
+      "teamCount": 3,
+      "teamOffsets": [
+        0,
+        2,
+        1
+      ],
+      "teamLabels": [
+        "1팀",
+        "2팀",
+        "3팀"
+      ],
+      "verified": true
+    },
+    {
+      "name": "경찰3조2교대(경기이천)",
+      "sector": "경찰",
+      "category": "소방·경찰·해경·교정·관제",
+      "patternId": "std-3jo2gyodae-jjjydhy",
+      "keywords": "경찰3조2교대(경기이천),야,주,휴,9일",
+      "anchorDate": "2026-12-05",
+      "teamCount": 3,
+      "teamOffsets": [
+        0,
+        3,
+        6
+      ],
+      "teamLabels": [
+        "1",
+        "2",
+        "3"
+      ],
+      "verified": true
+    },
+    {
+      "name": "경찰4교대(주야휴비)",
+      "sector": "경찰",
+      "category": "소방·경찰·해경·교정·관제",
+      "patternId": "r4-juyahyubi",
+      "keywords": "경찰4교대(주야휴비),비,야,주,휴,4일",
+      "anchorDate": "2026-12-02",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "teamLabels": [
+        "1팀",
+        "2팀",
+        "3팀",
+        "4팀"
+      ],
+      "verified": true
+    },
+    {
+      "name": "경찰6교대",
+      "sector": "경찰",
+      "category": "소방·경찰·해경·교정·관제",
+      "patternId": "n1222-08",
+      "keywords": "경찰6교대,야,주,휴,6일",
+      "anchorDate": "2026-12-03",
+      "teamCount": 6,
+      "teamOffsets": [
+        0,
+        5,
+        4,
+        3,
+        2,
+        1
+      ],
+      "teamLabels": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "verified": true
+    },
+    {
+      "name": "서산CCTV관제센터",
+      "sector": "관제",
+      "category": "소방·경찰·해경·교정·관제",
+      "patternId": "hanwha-16-e4-o-m4-o-n4-oo",
+      "keywords": "서산CCTV관제센터,E,M,N,휴,16일",
+      "anchorDate": "2026-12-01",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        4,
+        8,
+        12
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조",
+        "D조"
+      ],
+      "verified": true
+    },
+    {
+      "name": "서산경찰서",
+      "sector": "경찰",
+      "category": "소방·경찰·해경·교정·관제",
+      "patternId": "std-3jo2gyodae-jjjydhy",
+      "keywords": "서산경찰서,야,주,휴,9일",
+      "anchorDate": "2026-12-02",
+      "teamCount": 3,
+      "teamOffsets": [
+        0,
+        6,
+        3
+      ],
+      "teamLabels": [
+        "1팀",
+        "2팀",
+        "3팀"
+      ],
+      "verified": true
+    },
+    {
+      "name": "서울경찰 202경비단",
+      "sector": "경찰",
+      "category": "소방·경찰·해경·교정·관제",
+      "patternId": "n1222-07",
+      "keywords": "서울경찰 202경비단,당,일,휴,3일",
+      "anchorDate": "2026-12-01",
+      "teamCount": 3,
+      "teamOffsets": [
+        0,
+        2,
+        1
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조"
+      ],
+      "verified": true
+    },
+    {
+      "name": "서울중부경찰서 교통안전계",
+      "sector": "경찰",
+      "category": "소방·경찰·해경·교정·관제",
+      "patternId": "r4-juyahyubi",
+      "keywords": "서울중부경찰서 교통안전계,비,야,주,휴,4일",
+      "anchorDate": "2026-12-01",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "teamLabels": [
+        "1팀",
+        "2팀",
+        "3팀",
+        "4팀"
+      ],
+      "verified": true
+    },
+    {
+      "name": "소방(전남섬지역)",
+      "sector": "소방",
+      "category": "소방·경찰·해경·교정·관제",
+      "patternId": "r33-dangdangbibibi",
+      "keywords": "소방(전남섬지역),당,비,6일",
+      "anchorDate": "2026-12-01",
+      "teamCount": 3,
+      "teamOffsets": [
+        0,
+        4,
+        2
+      ],
+      "teamLabels": [
+        "1팀",
+        "2팀",
+        "3팀"
+      ],
+      "verified": true
+    },
+    {
+      "name": "소방본부 (서울 당비비)",
+      "sector": "소방",
+      "category": "소방·경찰·해경·교정·관제",
+      "patternId": "r31-dangbibi",
+      "keywords": "소방본부 (서울 당비비),당,비,3일",
+      "anchorDate": "2026-12-03",
+      "teamCount": 3,
+      "teamOffsets": [
+        0,
+        2,
+        1
+      ],
+      "teamLabels": [
+        "1팀",
+        "2팀",
+        "3팀"
+      ],
+      "verified": true
+    },
+    {
+      "name": "소방본부 인천",
+      "sector": "소방",
+      "category": "소방·경찰·해경·교정·관제",
+      "patternId": "n1222-09",
+      "keywords": "소방본부 인천,당,비,야,주,21일",
+      "anchorDate": "2026-12-09",
+      "teamCount": 3,
+      "teamOffsets": [
+        0,
+        15,
+        10
+      ],
+      "teamLabels": [
+        "1팀",
+        "2팀",
+        "3팀"
+      ],
+      "verified": true
+    },
+    {
+      "name": "소방본부(강원 당비비)",
+      "sector": "소방",
+      "category": "소방·경찰·해경·교정·관제",
+      "patternId": "r31-dangbibi",
+      "keywords": "소방본부(강원 당비비),당,비,3일",
+      "anchorDate": "2026-12-01",
+      "teamCount": 3,
+      "teamOffsets": [
+        0,
+        1,
+        2
+      ],
+      "teamLabels": [
+        "1팀",
+        "2팀",
+        "3팀"
+      ],
+      "verified": true
+    },
+    {
+      "name": "소방본부(강원)",
+      "sector": "소방",
+      "category": "소방·경찰·해경·교정·관제",
+      "patternId": "n1222-09",
+      "keywords": "소방본부(강원),당,비,야,주,21일",
+      "anchorDate": "2026-12-07",
+      "teamCount": 3,
+      "teamOffsets": [
+        0,
+        7,
+        14
+      ],
+      "teamLabels": [
+        "1팀",
+        "2팀",
+        "3팀"
+      ],
+      "verified": true
+    },
+    {
+      "name": "소방본부(강원본부상황)",
+      "sector": "소방",
+      "category": "소방·경찰·해경·교정·관제",
+      "patternId": "n1222-10",
+      "keywords": "소방본부(강원본부상황),당,비,휴,9일",
+      "anchorDate": "2026-12-09",
+      "teamCount": 3,
+      "teamOffsets": [
+        0,
+        6,
+        3
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조"
+      ],
+      "verified": true
+    },
+    {
+      "name": "소방본부(경기 당비휴)",
+      "sector": "소방",
+      "category": "소방·경찰·해경·교정·관제",
+      "patternId": "r32-dangbi-off",
+      "keywords": "소방본부(경기 당비휴),당,비,휴,3일",
+      "anchorDate": "2026-12-03",
+      "teamCount": 3,
+      "teamOffsets": [
+        0,
+        2,
+        1
+      ],
+      "teamLabels": [
+        "1팀",
+        "2팀",
+        "3팀"
+      ],
+      "verified": true
+    },
+    {
+      "name": "소방본부(경기)",
+      "sector": "소방",
+      "category": "소방·경찰·해경·교정·관제",
+      "patternId": "n1222-09",
+      "keywords": "소방본부(경기),당,비,야,주,21일",
+      "anchorDate": "2026-12-21",
+      "teamCount": 3,
+      "teamOffsets": [
+        0,
+        7,
+        14
+      ],
+      "teamLabels": [
+        "1팀",
+        "2팀",
+        "3팀"
+      ],
+      "verified": true
+    },
+    {
+      "name": "소방본부(경남 당비비)",
+      "sector": "소방",
+      "category": "소방·경찰·해경·교정·관제",
+      "patternId": "r31-dangbibi",
+      "keywords": "소방본부(경남 당비비),당,비,3일",
+      "anchorDate": "2026-12-02",
+      "teamCount": 3,
+      "teamOffsets": [
+        0,
+        1,
+        2
+      ],
+      "teamLabels": [
+        "1팀",
+        "2팀",
+        "3팀"
+      ],
+      "verified": true
+    },
+    {
+      "name": "소방본부(경남)",
+      "sector": "소방",
+      "category": "소방·경찰·해경·교정·관제",
+      "patternId": "n1222-09",
+      "keywords": "소방본부(경남),당,비,야,주,21일",
+      "anchorDate": "2026-12-07",
+      "teamCount": 3,
+      "teamOffsets": [
+        0,
+        7,
+        14
+      ],
+      "teamLabels": [
+        "1팀",
+        "2팀",
+        "3팀"
+      ],
+      "verified": true
+    },
+    {
+      "name": "소방본부(경남4조2교대)",
+      "sector": "소방",
+      "category": "소방·경찰·해경·교정·관제",
+      "patternId": "r4-juyabihyu-field",
+      "keywords": "소방본부(경남4조2교대),비,야,주,휴,4일",
+      "anchorDate": "2026-12-01",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        3,
+        2,
+        1
+      ],
+      "teamLabels": [
+        "1팀",
+        "2팀",
+        "3팀",
+        "4팀"
+      ],
+      "verified": true
+    },
+    {
+      "name": "소방본부(경북 당비비)",
+      "sector": "소방",
+      "category": "소방·경찰·해경·교정·관제",
+      "patternId": "r31-dangbibi",
+      "keywords": "소방본부(경북 당비비),당,비,3일",
+      "anchorDate": "2026-12-03",
+      "teamCount": 3,
+      "teamOffsets": [
+        0,
+        1,
+        2
+      ],
+      "teamLabels": [
+        "1팀",
+        "2팀",
+        "3팀"
+      ],
+      "verified": true
+    },
+    {
+      "name": "소방본부(경북)",
+      "sector": "소방",
+      "category": "소방·경찰·해경·교정·관제",
+      "patternId": "n1222-09",
+      "keywords": "소방본부(경북),당,비,야,주,21일",
+      "anchorDate": "2026-12-07",
+      "teamCount": 3,
+      "teamOffsets": [
+        0,
+        7,
+        14
+      ],
+      "teamLabels": [
+        "1팀",
+        "2팀",
+        "3팀"
+      ],
+      "verified": true
+    },
+    {
+      "name": "소방본부(경북21주기)",
+      "sector": "소방",
+      "category": "소방·경찰·해경·교정·관제",
+      "patternId": "n1222-09",
+      "keywords": "소방본부(경북21주기),당,비,야,주,21일",
+      "anchorDate": "2026-12-07",
+      "teamCount": 3,
+      "teamOffsets": [
+        0,
+        7,
+        14
+      ],
+      "teamLabels": [
+        "1팀",
+        "2팀",
+        "3팀"
+      ],
+      "verified": true
+    },
+    {
+      "name": "소방본부(광주)",
+      "sector": "소방",
+      "category": "소방·경찰·해경·교정·관제",
+      "patternId": "n1222-09",
+      "keywords": "소방본부(광주),당,비,야,주,21일",
+      "anchorDate": "2026-12-07",
+      "teamCount": 3,
+      "teamOffsets": [
+        0,
+        7,
+        14
+      ],
+      "teamLabels": [
+        "1팀",
+        "2팀",
+        "3팀"
+      ],
+      "verified": true
+    },
+    {
+      "name": "소방본부(대구4조2교대)",
+      "sector": "소방",
+      "category": "소방·경찰·해경·교정·관제",
+      "patternId": "r4-juyabihyu-field",
+      "keywords": "소방본부(대구4조2교대),비,야,주,휴,4일",
+      "anchorDate": "2026-12-02",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        3,
+        2,
+        1
+      ],
+      "teamLabels": [
+        "1팀",
+        "2팀",
+        "3팀",
+        "4팀"
+      ],
+      "verified": true
+    },
+    {
+      "name": "소방본부(대구6주기)",
+      "sector": "소방",
+      "category": "소방·경찰·해경·교정·관제",
+      "patternId": "lotte-6-juyabi",
+      "keywords": "소방본부(대구6주기),비,야,주,6일",
+      "anchorDate": "2026-12-05",
+      "teamCount": 3,
+      "teamOffsets": [
+        0,
+        2,
+        4
+      ],
+      "teamLabels": [
+        "1팀",
+        "2팀",
+        "3팀"
+      ],
+      "verified": true
+    },
+    {
+      "name": "소방본부(대전)",
+      "sector": "소방",
+      "category": "소방·경찰·해경·교정·관제",
+      "patternId": "lotte-6-juyabi",
+      "keywords": "소방본부(대전),비,야,주,6일",
+      "anchorDate": "2026-12-02",
+      "teamCount": 3,
+      "teamOffsets": [
+        0,
+        2,
+        4
+      ],
+      "teamLabels": [
+        "1팀",
+        "2팀",
+        "3팀"
+      ],
+      "verified": true
+    },
+    {
+      "name": "소방본부(대전21주기)",
+      "sector": "소방",
+      "category": "소방·경찰·해경·교정·관제",
+      "patternId": "n1222-09",
+      "keywords": "소방본부(대전21주기),당,비,야,주,21일",
+      "anchorDate": "2026-12-07",
+      "teamCount": 3,
+      "teamOffsets": [
+        0,
+        14,
+        7
+      ],
+      "teamLabels": [
+        "1팀",
+        "2팀",
+        "3팀"
+      ],
+      "verified": true
+    },
+    {
+      "name": "소방본부(서울21주기)",
+      "sector": "소방",
+      "category": "소방·경찰·해경·교정·관제",
+      "patternId": "n1222-09",
+      "keywords": "소방본부(서울21주기),당,비,야,주,21일",
+      "anchorDate": "2026-12-14",
+      "teamCount": 3,
+      "teamOffsets": [
+        0,
+        14,
+        7
+      ],
+      "teamLabels": [
+        "1팀",
+        "2팀",
+        "3팀"
+      ],
+      "verified": true
+    },
+    {
+      "name": "소방본부(서울9주기)",
+      "sector": "소방",
+      "category": "소방·경찰·해경·교정·관제",
+      "patternId": "n1222-02",
+      "keywords": "소방본부(서울9주기),비,야,주,9일",
+      "anchorDate": "2026-12-05",
+      "teamCount": 3,
+      "teamOffsets": [
+        0,
+        3,
+        6
+      ],
+      "teamLabels": [
+        "1반",
+        "2반",
+        "3반"
+      ],
+      "verified": true
+    },
+    {
+      "name": "소방본부(세종)",
+      "sector": "소방",
+      "category": "소방·경찰·해경·교정·관제",
+      "patternId": "n1222-09",
+      "keywords": "소방본부(세종),당,비,야,주,21일",
+      "anchorDate": "2026-12-07",
+      "teamCount": 3,
+      "teamOffsets": [
+        0,
+        7,
+        14
+      ],
+      "teamLabels": [
+        "1팀",
+        "2팀",
+        "3팀"
+      ],
+      "verified": true
+    },
+    {
+      "name": "소방본부(신 당비비)",
+      "sector": "소방",
+      "category": "소방·경찰·해경·교정·관제",
+      "patternId": "r31-dangbibi",
+      "keywords": "소방본부(신 당비비),당,비,3일",
+      "anchorDate": "2026-12-03",
+      "teamCount": 3,
+      "teamOffsets": [
+        0,
+        1,
+        2
+      ],
+      "teamLabels": [
+        "1팀",
+        "2팀",
+        "3팀"
+      ],
+      "verified": true
+    },
+    {
+      "name": "소방본부(인천 당비비)",
+      "sector": "소방",
+      "category": "소방·경찰·해경·교정·관제",
+      "patternId": "r31-dangbibi",
+      "keywords": "소방본부(인천 당비비),당,비,3일",
+      "anchorDate": "2026-12-03",
+      "teamCount": 3,
+      "teamOffsets": [
+        0,
+        1,
+        2
+      ],
+      "teamLabels": [
+        "1팀",
+        "2팀",
+        "3팀"
+      ],
+      "verified": true
+    },
+    {
+      "name": "소방본부(인천)",
+      "sector": "소방",
+      "category": "소방·경찰·해경·교정·관제",
+      "patternId": "n1222-09",
+      "keywords": "소방본부(인천),당,비,야,주,21일",
+      "anchorDate": "2026-12-07",
+      "teamCount": 3,
+      "teamOffsets": [
+        0,
+        14,
+        7
+      ],
+      "teamLabels": [
+        "1팀",
+        "2팀",
+        "3팀"
+      ],
+      "verified": true
+    },
+    {
+      "name": "소방본부(전남 당당비비휴휴)",
+      "sector": "소방",
+      "category": "소방·경찰·해경·교정·관제",
+      "patternId": "n1222-11",
+      "keywords": "소방본부(전남 당당비비휴휴),당,비,휴,6일",
+      "anchorDate": "2026-12-02",
+      "teamCount": 3,
+      "teamOffsets": [
+        0,
+        4,
+        2
+      ],
+      "teamLabels": [
+        "1팀",
+        "2팀",
+        "3팀"
+      ],
+      "verified": true
+    },
+    {
+      "name": "소방본부(전남 당비비)",
+      "sector": "소방",
+      "category": "소방·경찰·해경·교정·관제",
+      "patternId": "r31-dangbibi",
+      "keywords": "소방본부(전남 당비비),당,비,3일",
+      "anchorDate": "2026-12-01",
+      "teamCount": 3,
+      "teamOffsets": [
+        0,
+        2,
+        1
+      ],
+      "teamLabels": [
+        "1팀",
+        "2팀",
+        "3팀"
+      ],
+      "verified": true
+    },
+    {
+      "name": "소방본부(전북)",
+      "sector": "소방",
+      "category": "소방·경찰·해경·교정·관제",
+      "patternId": "n1222-02",
+      "keywords": "소방본부(전북),비,야,주,9일",
+      "anchorDate": "2026-12-09",
+      "teamCount": 3,
+      "teamOffsets": [
+        0,
+        6,
+        3
+      ],
+      "teamLabels": [
+        "1팀",
+        "2팀",
+        "3팀"
+      ],
+      "verified": true
+    },
+    {
+      "name": "소방본부(제주)",
+      "sector": "소방",
+      "category": "소방·경찰·해경·교정·관제",
+      "patternId": "n1222-09",
+      "keywords": "소방본부(제주),당,비,야,주,21일",
+      "anchorDate": "2026-12-14",
+      "teamCount": 3,
+      "teamOffsets": [
+        0,
+        7,
+        14
+      ],
+      "teamLabels": [
+        "1팀",
+        "2팀",
+        "3팀"
+      ],
+      "verified": true
+    },
+    {
+      "name": "소방본부(중앙119)",
+      "sector": "소방",
+      "category": "소방·경찰·해경·교정·관제",
+      "patternId": "n1222-09",
+      "keywords": "소방본부(중앙119),당,비,야,주,21일",
+      "anchorDate": "2026-12-07",
+      "teamCount": 3,
+      "teamOffsets": [
+        0,
+        14,
+        7
+      ],
+      "teamLabels": [
+        "1팀",
+        "2팀",
+        "3팀"
+      ],
+      "verified": true
+    },
+    {
+      "name": "소방본부(창원)",
+      "sector": "소방",
+      "category": "소방·경찰·해경·교정·관제",
+      "patternId": "lotte-6-juyabi",
+      "keywords": "소방본부(창원),비,야,주,6일",
+      "anchorDate": "2026-12-03",
+      "teamCount": 3,
+      "teamOffsets": [
+        0,
+        2,
+        4
+      ],
+      "teamLabels": [
+        "1팀",
+        "2팀",
+        "3팀"
+      ],
+      "verified": true
+    },
+    {
+      "name": "소방본부(충남 당비비)",
+      "sector": "소방",
+      "category": "소방·경찰·해경·교정·관제",
+      "patternId": "r31-dangbibi",
+      "keywords": "소방본부(충남 당비비),당,비,3일",
+      "anchorDate": "2026-12-02",
+      "teamCount": 3,
+      "teamOffsets": [
+        0,
+        2,
+        1
+      ],
+      "teamLabels": [
+        "1팀",
+        "2팀",
+        "3팀"
+      ],
+      "verified": true
+    },
+    {
+      "name": "소방본부(충남)",
+      "sector": "소방",
+      "category": "소방·경찰·해경·교정·관제",
+      "patternId": "r4-juyabihyu-field",
+      "keywords": "소방본부(충남),비,야,주,휴,4일",
+      "anchorDate": "2026-12-01",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        3,
+        2,
+        1
+      ],
+      "teamLabels": [
+        "1팀",
+        "2팀",
+        "3팀",
+        "4팀"
+      ],
+      "verified": true
+    },
+    {
+      "name": "소방본부(충북 21주기)",
+      "sector": "소방",
+      "category": "소방·경찰·해경·교정·관제",
+      "patternId": "n1222-09",
+      "keywords": "소방본부(충북 21주기),당,비,야,주,21일",
+      "anchorDate": "2026-12-21",
+      "teamCount": 3,
+      "teamOffsets": [
+        0,
+        14,
+        7
+      ],
+      "teamLabels": [
+        "1팀",
+        "2팀",
+        "3팀"
+      ],
+      "verified": true
+    },
+    {
+      "name": "소방본부(충북 당비비)",
+      "sector": "소방",
+      "category": "소방·경찰·해경·교정·관제",
+      "patternId": "r31-dangbibi",
+      "keywords": "소방본부(충북 당비비),당,비,3일",
+      "anchorDate": "2026-12-01",
+      "teamCount": 3,
+      "teamOffsets": [
+        0,
+        1,
+        2
+      ],
+      "teamLabels": [
+        "1팀",
+        "2팀",
+        "3팀"
+      ],
+      "verified": true
+    },
+    {
+      "name": "소방설",
+      "sector": "소방",
+      "category": "소방·경찰·해경·교정·관제",
+      "patternId": "r33-dangdangbibibi",
+      "keywords": "소방설,당,비,6일",
+      "anchorDate": "2026-12-01",
+      "teamCount": 3,
+      "teamOffsets": [
+        0,
+        4,
+        2
+      ],
+      "teamLabels": [
+        "1팀",
+        "2팀",
+        "3팀"
+      ],
+      "verified": true
+    },
+    {
+      "name": "수원남부소방서 119구급대",
+      "sector": "소방",
+      "category": "소방·경찰·해경·교정·관제",
+      "patternId": "r4-juyabibi",
+      "keywords": "수원남부소방서 119구급대,비,야,주,4일",
+      "anchorDate": "2026-12-04",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        3,
+        2,
+        1
+      ],
+      "teamLabels": [
+        "1팀",
+        "2팀",
+        "3팀",
+        "4팀"
+      ],
+      "verified": true
+    },
+    {
+      "name": "인천공항 소방대",
+      "sector": "소방",
+      "category": "소방·경찰·해경·교정·관제",
+      "patternId": "lotte-6-juyabi",
+      "keywords": "인천공항 소방대,비,야,주,6일",
+      "anchorDate": "2026-12-03",
+      "teamCount": 3,
+      "teamOffsets": [
+        0,
+        4,
+        2
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조"
+      ],
+      "verified": true
+    },
+    {
+      "name": "인천소방(종합상황실)",
+      "sector": "소방",
+      "category": "소방·경찰·해경·교정·관제",
+      "patternId": "r4-juyabihyu-field",
+      "keywords": "인천소방(종합상황실),비,야,주,휴,4일",
+      "anchorDate": "2026-12-02",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        3,
+        2,
+        1
+      ],
+      "teamLabels": [
+        "1팀",
+        "2팀",
+        "3팀",
+        "4팀"
+      ],
+      "verified": true
+    },
+    {
+      "name": "전남소방 119종합상황실",
+      "sector": "소방",
+      "category": "소방·경찰·해경·교정·관제",
+      "patternId": "r4-juyabihyu-field",
+      "keywords": "전남소방 119종합상황실,비,야,주,휴,4일",
+      "anchorDate": "2026-12-01",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        3,
+        2,
+        1
+      ],
+      "teamLabels": [
+        "1팀",
+        "2팀",
+        "3팀",
+        "4팀"
+      ],
+      "verified": true
+    },
+    {
       "name": "112치안종합상황실(경찰 관제)",
       "sector": "경찰관제",
       "category": "소방·경찰·해경·교정·관제",
@@ -6084,6 +7976,114 @@
       "verified": true
     },
     {
+      "name": "서울교통공사 4조2교대",
+      "sector": "보안",
+      "category": "보안·물류·교통",
+      "patternId": "r4-juyabihyu-field",
+      "keywords": "서울교통공사 4조2교대,비,야,주,휴,4일",
+      "anchorDate": "2026-12-02",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        3,
+        2,
+        1
+      ],
+      "teamLabels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "verified": true
+    },
+    {
+      "name": "서울교통공사(안전전담B)",
+      "sector": "보안",
+      "category": "보안·물류·교통",
+      "patternId": "n1222-16",
+      "keywords": "서울교통공사(안전전담B),비,야,휴,3일",
+      "anchorDate": "2026-12-03",
+      "teamCount": 3,
+      "teamOffsets": [
+        0,
+        1,
+        2
+      ],
+      "teamLabels": [
+        "B",
+        "C",
+        "D"
+      ],
+      "verified": true
+    },
+    {
+      "name": "서울교통공사(주휴비야)",
+      "sector": "보안",
+      "category": "보안·물류·교통",
+      "patternId": "n1222-15",
+      "keywords": "서울교통공사(주휴비야),비,야,주,휴,4일",
+      "anchorDate": "2026-12-02",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        3,
+        2,
+        1
+      ],
+      "teamLabels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "verified": true
+    },
+    {
+      "name": "서울교통공사9호선(역운영)",
+      "sector": "보안",
+      "category": "보안·물류·교통",
+      "patternId": "std-3jo2gyodae-jjyybh",
+      "keywords": "서울교통공사9호선(역운영),비,야,주,휴,6일",
+      "anchorDate": "2026-12-05",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "teamLabels": [
+        "1A",
+        "1B",
+        "2A",
+        "2B"
+      ],
+      "verified": true
+    },
+    {
+      "name": "인천대교(보안)",
+      "sector": "보안",
+      "category": "보안·물류·교통",
+      "patternId": "n1222-14",
+      "keywords": "인천대교(보안),1,2,3,휴,8일",
+      "anchorDate": "2026-12-01",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        6,
+        4,
+        2
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조",
+        "D조"
+      ],
+      "verified": true
+    },
+    {
       "name": "현대시엔알",
       "sector": "시설관리",
       "category": "보안·물류·교통",
@@ -6288,6 +8288,52 @@
       "keywords": "화물차,용달,화물운송,지입"
     },
     {
+      "name": "119산불특수대응단",
+      "sector": "제조",
+      "category": "자동차·조선·식품·바이오",
+      "patternId": "fire-5-jujudangbi",
+      "keywords": "119산불특수대응단,당,비,주,5일",
+      "anchorDate": "2026-12-02",
+      "teamCount": 5,
+      "teamOffsets": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "teamLabels": [
+        "1팀",
+        "2팀",
+        "3팀",
+        "4팀",
+        "5팀"
+      ],
+      "verified": true
+    },
+    {
+      "name": "119종합상황실(당비휴휴)",
+      "sector": "제조",
+      "category": "자동차·조선·식품·바이오",
+      "patternId": "n1222-13",
+      "keywords": "119종합상황실(당비휴휴),당,비,휴,4일",
+      "anchorDate": "2026-12-02",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        3,
+        2,
+        1
+      ],
+      "teamLabels": [
+        "1팀",
+        "2팀",
+        "3팀",
+        "4팀"
+      ],
+      "verified": true
+    },
+    {
       "name": "CJ제일제당",
       "sector": "식품",
       "category": "자동차·조선·식품·바이오",
@@ -6316,6 +8362,68 @@
         12,
         8,
         4
+      ],
+      "verified": true
+    },
+    {
+      "name": "KG동부제철(칼라)",
+      "sector": "제조",
+      "category": "자동차·조선·식품·바이오",
+      "patternId": "r32-4242",
+      "keywords": "KG동부제철(칼라),야,주,휴,12일",
+      "anchorDate": "2026-12-12",
+      "teamCount": 3,
+      "teamOffsets": [
+        0,
+        8,
+        4
+      ],
+      "teamLabels": [
+        "A",
+        "B",
+        "C"
+      ],
+      "verified": true
+    },
+    {
+      "name": "KG스틸(4조2교대)",
+      "sector": "제조",
+      "category": "자동차·조선·식품·바이오",
+      "patternId": "r4-2222",
+      "keywords": "KG스틸(4조2교대),야,주,휴,8일",
+      "anchorDate": "2026-12-01",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        4,
+        6,
+        2
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조",
+        "D조"
+      ],
+      "verified": true
+    },
+    {
+      "name": "기아차(2주야)",
+      "sector": "제조",
+      "category": "자동차·조선·식품·바이오",
+      "patternId": "n1222-12",
+      "keywords": "기아차(2주야),야,주,휴,21일",
+      "anchorDate": "2026-12-07",
+      "teamCount": 3,
+      "teamOffsets": [
+        0,
+        14,
+        7
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조"
       ],
       "verified": true
     },
@@ -6376,6 +8484,26 @@
       "verified": true
     },
     {
+      "name": "만도",
+      "sector": "제조",
+      "category": "자동차·조선·식품·바이오",
+      "patternId": "r32-ju2ya2bihyu",
+      "keywords": "만도,야,주,휴,6일",
+      "anchorDate": "2026-12-03",
+      "teamCount": 3,
+      "teamOffsets": [
+        0,
+        4,
+        2
+      ],
+      "teamLabels": [
+        "A",
+        "B",
+        "C"
+      ],
+      "verified": true
+    },
+    {
       "name": "삼성산업",
       "sector": "제조",
       "category": "자동차·조선·식품·바이오",
@@ -6387,6 +8515,284 @@
         0,
         8,
         4
+      ],
+      "verified": true
+    },
+    {
+      "name": "서울119항공대",
+      "sector": "제조",
+      "category": "자동차·조선·식품·바이오",
+      "patternId": "hy-4-dangbijuhyu",
+      "keywords": "서울119항공대,당,비,주,휴,4일",
+      "anchorDate": "2026-12-04",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        3,
+        2,
+        1
+      ],
+      "teamLabels": [
+        "1팀",
+        "2팀",
+        "3팀",
+        "4팀"
+      ],
+      "verified": true
+    },
+    {
+      "name": "서울9호선운영(승무처)",
+      "sector": "제조",
+      "category": "자동차·조선·식품·바이오",
+      "patternId": "lg-6-meeoo",
+      "keywords": "서울9호선운영(승무처),E,M,휴,6일",
+      "anchorDate": "2026-12-05",
+      "teamCount": 3,
+      "teamOffsets": [
+        0,
+        2,
+        4
+      ],
+      "teamLabels": [
+        "1팀",
+        "2팀",
+        "3팀"
+      ],
+      "verified": true
+    },
+    {
+      "name": "서울대방원",
+      "sector": "제조",
+      "category": "자동차·조선·식품·바이오",
+      "patternId": "n1222-17",
+      "keywords": "서울대방원,D,E,N,비,휴,8일",
+      "anchorDate": "2026-12-06",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        2,
+        4,
+        6
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조",
+        "D조"
+      ],
+      "verified": true
+    },
+    {
+      "name": "서울시립대학교",
+      "sector": "제조",
+      "category": "자동차·조선·식품·바이오",
+      "patternId": "lotte-6-juyabi",
+      "keywords": "서울시립대학교,비,야,주,6일",
+      "anchorDate": "2026-12-03",
+      "teamCount": 3,
+      "teamOffsets": [
+        0,
+        4,
+        2
+      ],
+      "teamLabels": [
+        "A반",
+        "B반",
+        "C반"
+      ],
+      "verified": true
+    },
+    {
+      "name": "서울종합방재센터",
+      "sector": "제조",
+      "category": "자동차·조선·식품·바이오",
+      "patternId": "r4-juyabihyu-field",
+      "keywords": "서울종합방재센터,비,야,주,휴,4일",
+      "anchorDate": "2026-12-02",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        3,
+        2,
+        1
+      ],
+      "teamLabels": [
+        "1팀",
+        "2팀",
+        "3팀",
+        "4팀"
+      ],
+      "verified": true
+    },
+    {
+      "name": "서울청",
+      "sector": "제조",
+      "category": "자동차·조선·식품·바이오",
+      "patternId": "r4-juyabihyu-field",
+      "keywords": "서울청,비,야,주,휴,4일",
+      "anchorDate": "2026-12-04",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "teamLabels": [
+        "1팀",
+        "2팀",
+        "3팀",
+        "4팀"
+      ],
+      "verified": true
+    },
+    {
+      "name": "서울항공대",
+      "sector": "제조",
+      "category": "자동차·조선·식품·바이오",
+      "patternId": "n1222-18",
+      "keywords": "서울항공대,당,비,주,3일",
+      "anchorDate": "2026-12-01",
+      "teamCount": 3,
+      "teamOffsets": [
+        0,
+        2,
+        1
+      ],
+      "teamLabels": [
+        "1",
+        "2",
+        "3"
+      ],
+      "verified": true
+    },
+    {
+      "name": "인천 재난안전상황실",
+      "sector": "제조",
+      "category": "자동차·조선·식품·바이오",
+      "patternId": "r4-juyabihyu-field",
+      "keywords": "인천 재난안전상황실,비,야,주,휴,4일",
+      "anchorDate": "2026-12-01",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        3,
+        2,
+        1
+      ],
+      "teamLabels": [
+        "1팀",
+        "2팀",
+        "3팀",
+        "4팀"
+      ],
+      "verified": true
+    },
+    {
+      "name": "인천광역시 재난안전상황실",
+      "sector": "제조",
+      "category": "자동차·조선·식품·바이오",
+      "patternId": "r4-juyabihyu-field",
+      "keywords": "인천광역시 재난안전상황실,비,야,주,휴,4일",
+      "anchorDate": "2026-12-01",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        3,
+        2,
+        1
+      ],
+      "teamLabels": [
+        "1팀",
+        "2팀",
+        "3팀",
+        "4팀"
+      ],
+      "verified": true
+    },
+    {
+      "name": "인천항공공단",
+      "sector": "제조",
+      "category": "자동차·조선·식품·바이오",
+      "patternId": "r4-2222",
+      "keywords": "인천항공공단,야,주,휴,8일",
+      "anchorDate": "2026-12-02",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        2,
+        4,
+        6
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조",
+        "D조"
+      ],
+      "verified": true
+    },
+    {
+      "name": "한국C&T",
+      "sector": "제조",
+      "category": "자동차·조선·식품·바이오",
+      "patternId": "r4-3333",
+      "keywords": "한국C&T,야,주,휴,12일",
+      "anchorDate": "2026-12-05",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        6,
+        9,
+        3
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조",
+        "D조"
+      ],
+      "verified": true
+    },
+    {
+      "name": "한국경보",
+      "sector": "제조",
+      "category": "자동차·조선·식품·바이오",
+      "patternId": "r32-ju2ya2bihyu",
+      "keywords": "한국경보,야,주,휴,6일",
+      "anchorDate": "2026-12-02",
+      "teamCount": 3,
+      "teamOffsets": [
+        0,
+        2,
+        4
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조"
+      ],
+      "verified": true
+    },
+    {
+      "name": "한미프렌트",
+      "sector": "제조",
+      "category": "자동차·조선·식품·바이오",
+      "patternId": "hanwha-16-1o3o2o",
+      "keywords": "한미프렌트,E,M,N,휴,16일",
+      "anchorDate": "2026-12-01",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        4,
+        8,
+        12
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조",
+        "D조"
       ],
       "verified": true
     },
