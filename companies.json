@@ -1,8 +1,8 @@
 {
   "format": "gyodae-companies",
   "version": 2,
-  "updatedAt": "2026-12-24T19:02:16+09:00",
-  "source": "교대근무 built-in seed v1.4.2 (실측 근무표 회사·조 명칭·오프셋 반영 581곳) + 2026-12-24 외부자료 고신뢰 검증 반영(불일치 7곳 교정, 신규 승격 85곳, 보류 21곳)",
+  "updatedAt": "2026-12-24T19:21:06+09:00",
+  "source": "교대근무 built-in seed v1.4.2 (실측 근무표 회사·조 명칭·오프셋 반영 581곳) + 2026-12-24 외부자료 고신뢰 검증 반영(불일치 7곳 교정, 신규 승격 85곳, 보류 21곳) + 2026-12-24 2차 후속검증 반영(신규 high 불일치 4곳 교정: SKC에보닉(울산)·롯데베르살리스엘라스토머·현대오씨아이·GS바이오)",
   "categories": [
     {
       "name": "반도체·전자·디스플레이",
@@ -2268,21 +2268,23 @@
       "name": "SKC에보닉(울산)",
       "sector": "화학",
       "category": "석유화학·정유·제철",
-      "patternId": "lotte-16-emnh",
-      "keywords": "SKC에보닉,SKC,에보닉,울산,4조3교대,E4,M4,N4,16일,A조,B조,C조,D조",
+      "patternId": "r53-323232",
+      "keywords": "SKC에보닉,SKC,에보닉,울산,5조3교대,323232,A조,B조,C조,D조,E조",
       "anchorDate": "2026-12-01",
-      "teamCount": 4,
+      "teamCount": 5,
       "teamOffsets": [
         0,
-        4,
-        8,
+        3,
+        6,
+        9,
         12
       ],
       "teamLabels": [
         "A조",
         "B조",
         "C조",
-        "D조"
+        "D조",
+        "E조"
       ],
       "verified": true
     },
@@ -2724,15 +2726,15 @@
       "name": "롯데베르살리스엘라스토머",
       "sector": "화학",
       "category": "석유화학·정유·제철",
-      "patternId": "lotte-16-emnh",
-      "keywords": "롯데베르살리스,베르살리스,엘라스토머,롯데,여수,4조3교대,E4,M4,N4,16일,A조,B조,C조,D조",
+      "patternId": "r4-2222",
+      "keywords": "롯데베르살리스,베르살리스,엘라스토머,롯데,여수,4조2교대,주2휴2야2휴2,A조,B조,C조,D조",
       "anchorDate": "2026-12-11",
       "teamCount": 4,
       "teamOffsets": [
         0,
+        2,
         4,
-        8,
-        12
+        6
       ],
       "teamLabels": [
         "A조",
@@ -4395,15 +4397,15 @@
       "name": "현대오씨아이",
       "sector": "석유화학",
       "category": "석유화학·정유·제철",
-      "patternId": "hy-16-msnbi",
-      "keywords": "현대오씨아이,현대OCI,OCI,4조3교대,16일,M,S,N,비,A조,B조,C조,D조",
+      "patternId": "r4-2222",
+      "keywords": "현대오씨아이,현대OCI,OCI,4조2교대,주2휴2야2휴2,A조,B조,C조,D조",
       "anchorDate": "2026-11-16",
       "teamCount": 4,
       "teamOffsets": [
         0,
-        12,
-        8,
-        4
+        2,
+        4,
+        6
       ],
       "teamLabels": [
         "A조",
@@ -9849,15 +9851,21 @@
       "name": "GS바이오",
       "sector": "바이오",
       "category": "자동차·조선·식품·바이오",
-      "patternId": "gs-16-m4n4s4",
-      "keywords": "GS바이오,바이오,발효,군산,주4야4석4,A조,B조,C조,D조",
+      "patternId": "r4-2222",
+      "keywords": "GS바이오,바이오,발효,군산,4조2교대,주2휴2야2휴2,A조,B조,C조,D조",
       "anchorDate": "2026-12-03",
       "teamCount": 4,
       "teamOffsets": [
         0,
-        12,
-        8,
-        4
+        2,
+        4,
+        6
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조",
+        "D조"
       ],
       "verified": true
     },
