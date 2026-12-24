@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1f6feb">
+<title>모두의 교대 계정 삭제 안내</title>
+<style>
+  :root {
+    --bg: #f6f8fb;
+    --card: #ffffff;
+    --ink: #1b2330;
+    --muted: #5b6675;
+    --line: #e3e8ef;
+    --accent: #1f6feb;
+    --accent-soft: #eaf2ff;
+    --warn-soft: #fff6e6;
+    --warn-ink: #7a4a00;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    -webkit-text-size-adjust: 100%;
+    word-break: keep-all;
+  }
+  .wrap {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 0 16px 48px;
+  }
+  header.hero {
+    background: linear-gradient(160deg, #1f6feb 0%, #174ea6 100%);
+    color: #fff;
+    padding: 36px 20px 28px;
+    border-radius: 0 0 22px 22px;
+    margin: 0 -16px 20px;
+  }
+  header.hero .app {
+    display: inline-block;
+    font-size: 13px;
+    font-weight: 600;
+    background: rgba(255, 255, 255, 0.18);
+    padding: 4px 10px;
+    border-radius: 999px;
+    margin-bottom: 10px;
+  }
+  header.hero h1 {
+    font-size: 26px;
+    line-height: 1.3;
+    margin: 0 0 8px;
+    letter-spacing: -0.02em;
+  }
+  header.hero p {
+    margin: 0;
+    font-size: 14px;
+    opacity: 0.92;
+  }
+  .meta {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 14px 16px;
+    margin-bottom: 18px;
+    font-size: 14px;
+    color: var(--muted);
+  }
+  .meta dl {
+    margin: 0;
+    display: grid;
+    grid-template-columns: 92px 1fr;
+    row-gap: 6px;
+    column-gap: 10px;
+  }
+  .meta dt { font-weight: 600; color: var(--ink); }
+  .meta dd { margin: 0; }
+  .meta a { color: var(--accent); text-decoration: none; }
+  .toc {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 14px 16px;
+    margin-bottom: 20px;
+  }
+  .toc strong { display: block; font-size: 14px; margin-bottom: 6px; }
+  .toc ol {
+    margin: 0;
+    padding-left: 20px;
+    font-size: 14px;
+    color: var(--muted);
+  }
+  .toc a { color: var(--accent); text-decoration: none; }
+  .toc li { margin: 2px 0; }
+  section.card {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 18px 18px 14px;
+    margin-bottom: 14px;
+  }
+  section.card h2 {
+    font-size: 18px;
+    margin: 0 0 10px;
+    letter-spacing: -0.01em;
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+  }
+  section.card h2 .num {
+    color: var(--accent);
+    font-size: 14px;
+    font-weight: 700;
+  }
+  section.card h3 {
+    font-size: 15.5px;
+    margin: 16px 0 6px;
+    padding-left: 10px;
+    border-left: 3px solid var(--accent);
+  }
+  section.card p { margin: 8px 0; }
+  section.card ul { margin: 6px 0 10px; padding-left: 20px; }
+  section.card li { margin: 4px 0; }
+  ol.steps { margin: 6px 0 10px; padding-left: 22px; }
+  ol.steps li { margin: 4px 0; }
+  .sub { color: var(--muted); font-size: 14px; }
+  .note {
+    background: var(--accent-soft);
+    border-radius: 10px;
+    padding: 10px 12px;
+    font-size: 14px;
+    margin: 10px 0;
+  }
+  .warn {
+    background: var(--warn-soft);
+    color: var(--warn-ink);
+    border-radius: 10px;
+    padding: 10px 12px;
+    font-size: 14px;
+    margin: 10px 0;
+  }
+  code {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: 0.88em;
+    background: #f0f3f8;
+    padding: 1px 5px;
+    border-radius: 5px;
+    word-break: break-all;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 8px 0 12px;
+    font-size: 14px;
+  }
+  th, td {
+    text-align: left;
+    padding: 9px 10px;
+    border: 1px solid var(--line);
+    vertical-align: top;
+  }
+  th { background: #f3f6fa; font-weight: 600; white-space: nowrap; }
+  .table-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  .links a { color: var(--accent); text-decoration: none; }
+  footer {
+    margin-top: 22px;
+    text-align: center;
+    font-size: 13px;
+    color: var(--muted);
+  }
+  footer a { color: var(--accent); text-decoration: none; }
+  @media (max-width: 420px) {
+    header.hero h1 { font-size: 23px; }
+    .meta dl { grid-template-columns: 80px 1fr; }
+    section.card { padding: 16px 14px 12px; }
+    th { white-space: normal; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="hero">
+    <span class="app">모두의 교대 · com.jin.shiftalarm.store</span>
+    <h1>계정 삭제 안내</h1>
+    <p>시행일 2026년 12월 24일</p>
+  </header>
+
+  <div class="meta">
+    <dl>
+      <dt>서비스명</dt>
+      <dd>모두의 교대 (교대근무자용 알람·근무표 앱)</dd>
+      <dt>패키지명</dt>
+      <dd><code>com.jin.shiftalarm.store</code></dd>
+      <dt>운영자</dt>
+      <dd>모두의 교대 팀</dd>
+      <dt>문의처</dt>
+      <dd><a href="mailto:shiftday.app@gmail.com">shiftday.app@gmail.com</a></dd>
+      <dt>최신 버전</dt>
+      <dd>v2.7.14 (versionCode 65)</dd>
+      <dt>시행일</dt>
+      <dd>2026년 12월 24일</dd>
+    </dl>
+  </div>
+
+  <nav class="toc" aria-label="목차">
+    <strong>목차</strong>
+    <ol>
+      <li><a href="#s1">한눈에 보기</a></li>
+      <li><a href="#s2">방법 1 — 앱에서 삭제하기</a></li>
+      <li><a href="#s3">방법 2 — 이메일로 계정 삭제 요청</a></li>
+      <li><a href="#s4">삭제되는 항목</a></li>
+      <li><a href="#s5">계정과 분리되어 보관되는 항목</a></li>
+      <li><a href="#s6">처리 기간</a></li>
+      <li><a href="#s7">삭제 후 복구 불가 안내</a></li>
+      <li><a href="#s8">문의</a></li>
+    </ol>
+  </nav>
+
+  <section class="card" id="s1">
+    <h2><span class="num">01</span>한눈에 보기</h2>
+    <p><strong>모두의 교대</strong>(패키지명 <code>com.jin.shiftalarm.store</code>)는 로그인 없이(게스트 모드) 모든 기능을 이용할 수 있고, 카카오 또는 Google 로그인은 클라우드 자동 백업을 선택적으로 사용할 때만 이용합니다.</p>
+    <p>계정과 관련해 서버에 저장되는 정보는 <strong>① Supabase Auth 로그인 계정</strong>(계정 식별자 <code>user_id</code>, 이메일 주소, 로그인 제공자 연결 정보)과 <strong>② <code>shift_alarms_backups</code> 테이블의 클라우드 백업 데이터 1건</strong>입니다.</p>
+    <ul>
+      <li><strong>앱에서 삭제:</strong> [설정 → 백업 관리 → 계정·클라우드 데이터 삭제]로 클라우드 백업을 지우고 로그아웃할 수 있습니다. 기기의 모든 데이터까지 지우려면 [설정 → 앱 정보 → 앱 데이터 초기화]를 사용합니다.</li>
+      <li><strong>계정 자체의 삭제:</strong> 앱 안의 [계정·클라우드 데이터 삭제]는 클라우드 백업과 로그인 세션을 삭제하며, Supabase Auth에 등록된 로그인 계정 기록은 남습니다. 계정 기록까지 완전히 지우려면 <a href="mailto:shiftday.app@gmail.com">shiftday.app@gmail.com</a>으로 계정 삭제를 요청해 주세요. 카카오 계정에서 앱 연결을 해제하는 경우에도 같은 삭제가 진행됩니다.</li>
+    </ul>
+  </section>
+
+  <section class="card" id="s2">
+    <h2><span class="num">02</span>방법 1 — 앱에서 삭제하기</h2>
+
+    <h3>A. 클라우드 백업·로그인 삭제</h3>
+    <ol class="steps">
+      <li>앱의 <strong>[설정]</strong> 탭을 엽니다.</li>
+      <li><strong>[백업 관리]</strong> 카드에서 <strong>[계정·클라우드 데이터 삭제]</strong>를 누릅니다.</li>
+      <li>확인 창에서 <strong>[삭제하고 로그아웃]</strong>을 누릅니다.</li>
+    </ol>
+    <ul>
+      <li>이 계정의 클라우드 백업 데이터를 서버에서 삭제하고 로그아웃합니다. 이 기기의 근무표·알람·메모는 그대로 남습니다.</li>
+      <li>인터넷 연결 문제 등으로 삭제가 실패하면 로그인이 유지되고 실패 사유가 표시되며, <strong>[계정·클라우드 데이터 삭제]</strong>를 다시 눌러 재시도할 수 있습니다.</li>
+    </ul>
+
+    <h3>B. 기기의 모든 데이터까지 삭제</h3>
+    <ol class="steps">
+      <li><strong>[설정]</strong> 탭 → <strong>[앱 정보]</strong> → <strong>[앱 데이터 초기화]</strong> → <strong>[초기화]</strong></li>
+    </ol>
+    <ul>
+      <li>근무표·알람·메모·급여 설정·배지 꾸미기·기기 백업 파일·로그인 정보가 모두 지워지고 첫 설치 상태로 돌아갑니다.</li>
+      <li>로그인한 계정의 클라우드 백업도 함께 삭제됩니다. 이 동작은 되돌릴 수 없습니다.</li>
+    </ul>
+
+    <h3>C. 카카오 연결 해제</h3>
+    <p>카카오 로그인을 이용한 경우, 카카오계정의 <strong>[연결된 서비스 관리]</strong>에서 이 앱의 연결을 해제하면 카카오의 연결 해제 알림을 받아 Supabase 인증 계정과 클라우드 백업을 함께 삭제합니다.</p>
+  </section>
+
+  <section class="card" id="s3">
+    <h2><span class="num">03</span>방법 2 — 이메일로 계정 삭제 요청</h2>
+    <p>앱 안에서 지워지지 않는 로그인 계정 기록까지 완전히 삭제하려면 아래 주소로 요청해 주세요.</p>
+    <ul>
+      <li><strong>받는 곳:</strong> <a href="mailto:shiftday.app@gmail.com">shiftday.app@gmail.com</a></li>
+      <li><strong>제목 예:</strong> [모두의 교대] 계정 삭제 요청</li>
+      <li><strong>적어 주실 내용:</strong> 앱에 로그인한 카카오 또는 Google 계정의 이메일 주소, 로그인 방식(카카오/Google). 앱에서 쓰는 이름은 확인에 도움이 되는 경우에만 적어 주세요.</li>
+    </ul>
+    <p>운영자가 로그인 계정과 대조해 본인 확인 후 삭제를 진행하며, 추가 확인이 필요하면 회신으로 안내합니다. 처리 결과는 이메일로 회신합니다.</p>
+    <div class="note">본인 확인을 위해 앱에 로그인한 계정의 이메일 주소로 요청해 주세요.</div>
+  </section>
+
+  <section class="card" id="s4">
+    <h2><span class="num">04</span>삭제되는 항목</h2>
+    <div class="table-scroll">
+      <table>
+        <thead>
+          <tr><th>구분</th><th>삭제되는 항목</th><th>앱 내 [계정·클라우드 데이터 삭제]</th><th>이메일 요청</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>인증 계정<br>(Supabase Auth)</td>
+            <td>계정 식별자(<code>user_id</code>), 로그인 이메일 주소, 카카오/Google 로그인 제공자 연결 정보</td>
+            <td>계정 기록은 남고 로그인 세션만 로그아웃</td>
+            <td>삭제</td>
+          </tr>
+          <tr>
+            <td>클라우드 백업<br>(<code>shift_alarms_backups</code>)</td>
+            <td>근무표 설정, 알람, 메모·일정, 급여 설정, 배지 꾸미기, 함께보기 모임 정보, 백업 갱신 시각·앱 버전</td>
+            <td>삭제</td>
+            <td>삭제</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="sub">카카오 계정의 [연결된 서비스 관리]에서 앱 연결을 해제해도 이메일 요청과 같이 인증 계정과 클라우드 백업이 함께 삭제됩니다. 기기에 저장된 로그인 토큰·세션은 [계정·클라우드 데이터 삭제] 또는 [앱 데이터 초기화] 시 지워집니다.</p>
+  </section>
+
+  <section class="card" id="s5">
+    <h2><span class="num">05</span>계정과 분리되어 보관되는 항목</h2>
+    <ul>
+      <li><strong>기기 내부 데이터:</strong> 근무표·알람·메모·메모 사진·기기 백업 파일(Documents/교대근무)은 서버가 아닌 이용자 기기에만 저장되어 계정 삭제로 지워지지 않습니다. 기기에서 지우려면 [설정 → 앱 정보 → 앱 데이터 초기화]를 실행하거나 앱을 삭제해 주세요.</li>
+      <li><strong>익명으로 접수된 회사 등록 요청·문의·불편사항:</strong> <code>company_requests</code>·<code>error_reports</code> 테이블과 첨부 파일(<code>company-request-images</code>·<code>report-attachments</code>)은 로그인 계정과 연결되지 않는 익명 접수로, 이름·이메일·계정 식별자를 저장하지 않습니다. 따라서 특정 계정의 삭제 대상에 포함되지 않으며, 접수일로부터 30일이 지나면 파기됩니다. 본인이 보낸 접수의 삭제를 원하시면 접수 일시와 내용을 적어 <a href="mailto:shiftday.app@gmail.com">shiftday.app@gmail.com</a>으로 요청해 주세요 — 확인 후 지체 없이 파기합니다.</li>
+      <li><strong>함께보기 초대 링크:</strong> 초대 링크에 담긴 정보는 서버에 저장되지 않아 삭제할 서버 데이터가 없습니다.</li>
+      <li><strong>카카오·Google 계정 자체:</strong> 앱의 계정을 삭제해도 카카오·Google 계정은 그대로 유지됩니다. 앱에 연결된 로그인 연결 정보만 삭제됩니다.</li>
+    </ul>
+  </section>
+
+  <section class="card" id="s6">
+    <h2><span class="num">06</span>처리 기간</h2>
+    <ul>
+      <li><strong>앱 내 [계정·클라우드 데이터 삭제]:</strong> 즉시 처리됩니다(서버 응답 확인 후 완료 안내).</li>
+      <li><strong>앱 내 [앱 데이터 초기화]:</strong> 즉시 처리됩니다.</li>
+      <li><strong>이메일 요청:</strong> 접수 확인 후 지체 없이, 늦어도 접수일로부터 10일 이내에 삭제하고 결과를 회신합니다.</li>
+      <li><strong>카카오 연결 해제:</strong> 카카오의 연결 해제 알림을 받은 시점에 자동으로 처리됩니다.</li>
+    </ul>
+  </section>
+
+  <section class="card" id="s7">
+    <h2><span class="num">07</span>삭제 후 복구 불가 안내</h2>
+    <div class="warn">클라우드 백업 삭제·앱 데이터 초기화·계정 삭제는 되돌릴 수 없습니다. 새 기기로 옮기기 전에 필요하면 먼저 백업·내보내기를 해 두세요. 계정을 삭제한 뒤 같은 카카오·Google 계정으로 다시 로그인하면 새 계정으로 처음부터 시작되며, 이전 백업과 데이터는 복구되지 않습니다.</div>
+  </section>
+
+  <section class="card" id="s8">
+    <h2><span class="num">08</span>문의</h2>
+    <ul class="links">
+      <li><strong>운영자:</strong> 모두의 교대 팀</li>
+      <li><strong>이메일:</strong> <a href="mailto:shiftday.app@gmail.com">shiftday.app@gmail.com</a></li>
+      <li><strong>개인정보처리방침:</strong> <a href="./privacy-policy.html">privacy-policy.html</a></li>
+      <li><strong>시행일:</strong> 2026년 12월 24일</li>
+    </ul>
+  </section>
+
+  <footer>
+    <p>© 2026 모두의 교대 팀 · <a href="./index.html">앱 소개 페이지로 돌아가기</a> · <a href="./privacy-policy.html">개인정보처리방침</a></p>
+  </footer>
+</div>
+</body>
+</html>
