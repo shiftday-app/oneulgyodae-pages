@@ -1,8 +1,8 @@
 {
   "format": "gyodae-companies",
   "version": 2,
-  "updatedAt": "2026-12-23T04:54:15+09:00",
-  "source": "교대근무 built-in seed v1.4.2 (실측 근무표 회사·조 명칭·오프셋 반영 581곳)",
+  "updatedAt": "2026-12-24T19:02:16+09:00",
+  "source": "교대근무 built-in seed v1.4.2 (실측 근무표 회사·조 명칭·오프셋 반영 581곳) + 2026-12-24 외부자료 고신뢰 검증 반영(불일치 7곳 교정, 신규 승격 85곳, 보류 21곳)",
   "categories": [
     {
       "name": "반도체·전자·디스플레이",
@@ -34,15 +34,15 @@
       "name": "DB하이텍(4조2교대)",
       "sector": "반도체",
       "category": "반도체·전자·디스플레이",
-      "patternId": "r4-4444",
-      "keywords": "DB하이텍,dbhitek,하이텍,파운드리,4조2교대,주4휴4야4휴4,1조,2조,3조,4조",
+      "patternId": "r43-20b",
+      "keywords": "DB하이텍,dbhitek,하이텍,파운드리,4조2교대,주4휴4야4휴4,1조,2조,3조,4조,4조3교대,주5휴2야5휴2석5휴1",
       "anchorDate": "2026-12-07",
       "teamCount": 4,
       "teamOffsets": [
         0,
-        12,
-        8,
-        4
+        15,
+        10,
+        5
       ],
       "teamLabels": [
         "1조",
@@ -855,19 +855,21 @@
       "name": "삼성전기(세종사업장)",
       "sector": "전자부품",
       "category": "반도체·전자·디스플레이",
-      "patternId": "r32-4242",
-      "keywords": "삼성전기,세종,세종사업장,3조2교대,주4휴2야4휴2,12일,A,B,C",
+      "patternId": "std-4jo3gyodae-515252",
+      "keywords": "삼성전기,세종,세종사업장,3조2교대,주4휴2야4휴2,12일,A,B,C,4조3교대,전5휴1후5휴2야5휴2",
       "anchorDate": "2026-12-07",
-      "teamCount": 3,
+      "teamCount": 4,
       "teamOffsets": [
         0,
-        8,
-        4
+        5,
+        10,
+        15
       ],
       "teamLabels": [
-        "A",
-        "B",
-        "C"
+        "A조",
+        "B조",
+        "C조",
+        "D조"
       ],
       "verified": true
     },
@@ -1037,151 +1039,65 @@
       "name": "LG디스플레이 구미사업장",
       "sector": "디스플레이",
       "category": "반도체·전자·디스플레이",
-      "patternId": "r4-2222",
-      "keywords": "LGD,구미,OLED,모바일"
+      "patternId": "r4-3333",
+      "keywords": "LGD,구미,OLED,모바일,4조2교대,주3휴3야3휴3",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        3,
+        9,
+        6
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조",
+        "D조"
+      ],
+      "verified": true
     },
     {
       "name": "LG디스플레이 파주사업장",
       "sector": "디스플레이",
       "category": "반도체·전자·디스플레이",
-      "patternId": "r4-2222",
-      "keywords": "LGD,파주,OLED,패널"
+      "patternId": "r4-3333",
+      "keywords": "LGD,파주,OLED,패널,4조2교대,주3휴3야3휴3",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        3,
+        9,
+        6
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조",
+        "D조"
+      ],
+      "verified": true
     },
     {
       "name": "LG디스플레이(4조3교대 신형)",
       "sector": "디스플레이",
       "category": "반도체·전자·디스플레이",
-      "patternId": "lgd-28-777",
-      "keywords": "LG디스플레이,LGD,LGDisplay,4조3교대,신형,28일,전·후·야·휴,A,B,C,D",
+      "patternId": "r4-3333",
+      "keywords": "LG디스플레이,LGD,LGDisplay,4조3교대,신형,28일,전·후·야·휴,A,B,C,D,4조2교대,주3휴3야3휴3",
       "anchorDate": "2026-11-04",
       "teamCount": 4,
+      "teamOffsets": [
+        0,
+        3,
+        9,
+        6
+      ],
       "teamLabels": [
         "A",
         "B",
         "C",
         "D"
       ],
-      "teamCycles": [
-        [
-          "EVENING",
-          "EVENING",
-          "EVENING",
-          "EVENING",
-          "EVENING",
-          "EVENING",
-          "EVENING",
-          "OFF",
-          "OFF",
-          "NIGHT",
-          "NIGHT",
-          "NIGHT",
-          "NIGHT",
-          "NIGHT",
-          "NIGHT",
-          "NIGHT",
-          "OFF",
-          "OFF",
-          "DAY",
-          "DAY",
-          "DAY",
-          "DAY",
-          "DAY",
-          "DAY",
-          "DAY",
-          "OFF",
-          "OFF"
-        ],
-        [
-          "OFF",
-          "OFF",
-          "NIGHT",
-          "NIGHT",
-          "NIGHT",
-          "NIGHT",
-          "NIGHT",
-          "NIGHT",
-          "NIGHT",
-          "OFF",
-          "OFF",
-          "OFF",
-          "DAY",
-          "DAY",
-          "DAY",
-          "DAY",
-          "DAY",
-          "DAY",
-          "DAY",
-          "OFF",
-          "OFF",
-          "EVENING",
-          "EVENING",
-          "EVENING",
-          "EVENING",
-          "EVENING",
-          "EVENING",
-          "EVENING"
-        ],
-        [
-          "NIGHT",
-          "NIGHT",
-          "OFF",
-          "OFF",
-          "OFF",
-          "DAY",
-          "DAY",
-          "DAY",
-          "DAY",
-          "DAY",
-          "DAY",
-          "DAY",
-          "OFF",
-          "OFF",
-          "EVENING",
-          "EVENING",
-          "EVENING",
-          "EVENING",
-          "EVENING",
-          "EVENING",
-          "EVENING",
-          "OFF",
-          "OFF",
-          "NIGHT",
-          "NIGHT",
-          "NIGHT",
-          "NIGHT",
-          "NIGHT"
-        ],
-        [
-          "DAY",
-          "DAY",
-          "DAY",
-          "DAY",
-          "DAY",
-          "OFF",
-          "OFF",
-          "EVENING",
-          "EVENING",
-          "EVENING",
-          "EVENING",
-          "EVENING",
-          "EVENING",
-          "EVENING",
-          "OFF",
-          "OFF",
-          "NIGHT",
-          "NIGHT",
-          "NIGHT",
-          "NIGHT",
-          "NIGHT",
-          "NIGHT",
-          "NIGHT",
-          "OFF",
-          "OFF",
-          "OFF",
-          "DAY",
-          "DAY"
-        ]
-      ]
+      "verified": true
     },
     {
       "name": "LG에너지솔루션",
@@ -1208,15 +1124,43 @@
       "name": "네패스",
       "sector": "반도체",
       "category": "반도체·전자·디스플레이",
-      "patternId": "r4-2222",
-      "keywords": "네패스,후공정,오창,청주"
+      "patternId": "std-4jo3gyodae-515252",
+      "keywords": "네패스,후공정,오창,청주,4조3교대,전5휴1후5휴2야5휴2",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        5,
+        10,
+        15
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조",
+        "D조"
+      ],
+      "verified": true
     },
     {
       "name": "동진쎄미켐",
       "sector": "반도체소재",
       "category": "반도체·전자·디스플레이",
       "patternId": "r4-2222",
-      "keywords": "동진,쎄미켐,시화,포토레지스트"
+      "keywords": "동진,쎄미켐,시화,포토레지스트",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        2,
+        4,
+        6
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조",
+        "D조"
+      ],
+      "verified": true
     },
     {
       "name": "머크(Versum Materials)",
@@ -1314,15 +1258,43 @@
       "name": "삼성전기 부산사업장",
       "sector": "부품",
       "category": "반도체·전자·디스플레이",
-      "patternId": "r4-2222",
-      "keywords": "삼성전기,부산,패키지기판"
+      "patternId": "std-4jo3gyodae-515252",
+      "keywords": "삼성전기,부산,패키지기판,4조3교대,전5휴1후5휴2야5휴2",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        5,
+        10,
+        15
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조",
+        "D조"
+      ],
+      "verified": true
     },
     {
       "name": "삼성전기 수원사업장",
       "sector": "부품",
       "category": "반도체·전자·디스플레이",
-      "patternId": "r4-2222",
-      "keywords": "삼성전기,수원,MLCC,기판"
+      "patternId": "std-4jo3gyodae-515252",
+      "keywords": "삼성전기,수원,MLCC,기판,4조3교대,전5휴1후5휴2야5휴2",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        5,
+        10,
+        15
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조",
+        "D조"
+      ],
+      "verified": true
     },
     {
       "name": "삼성전자 광주캠퍼스",
@@ -1335,22 +1307,62 @@
       "name": "삼성전자 온양캠퍼스",
       "sector": "반도체",
       "category": "반도체·전자·디스플레이",
-      "patternId": "r4-2222",
-      "keywords": "삼전,온양,아산,패키지,후공정"
+      "patternId": "samsung-20-d5e5n5",
+      "keywords": "삼전,온양,아산,패키지,후공정,4조3교대,20일",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        5,
+        10,
+        15
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조",
+        "D조"
+      ],
+      "verified": true
     },
     {
       "name": "삼성전자 천안캠퍼스",
       "sector": "반도체",
       "category": "반도체·전자·디스플레이",
-      "patternId": "r4-2222",
-      "keywords": "삼전,천안,패키지,검사"
+      "patternId": "samsung-20-d5e5n5",
+      "keywords": "삼전,천안,패키지,검사,4조3교대,20일",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        5,
+        10,
+        15
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조",
+        "D조"
+      ],
+      "verified": true
     },
     {
       "name": "솔브레인",
       "sector": "반도체소재",
       "category": "반도체·전자·디스플레이",
-      "patternId": "r4-2222",
-      "keywords": "솔브레인,소재,공주,식각액"
+      "patternId": "std-3jo2gyodae-jjyyhh",
+      "keywords": "솔브레인,소재,공주,식각액,3조2교대,주주야야휴휴",
+      "teamCount": 3,
+      "teamOffsets": [
+        0,
+        2,
+        4
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조"
+      ],
+      "verified": true
     },
     {
       "name": "에스에프에이",
@@ -1363,8 +1375,20 @@
       "name": "엘비세미콘",
       "sector": "반도체",
       "category": "반도체·전자·디스플레이",
-      "patternId": "r4-2222",
-      "keywords": "LB,세미콘,안성,디스플레이구동칩"
+      "patternId": "r32-4242",
+      "keywords": "LB,세미콘,안성,디스플레이구동칩,3조2교대,4근2휴",
+      "teamCount": 3,
+      "teamOffsets": [
+        0,
+        4,
+        8
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조"
+      ],
+      "verified": true
     },
     {
       "name": "온세미컨덕터코리아",
@@ -1385,8 +1409,22 @@
       "name": "원익머트리얼즈",
       "sector": "가스",
       "category": "반도체·전자·디스플레이",
-      "patternId": "r4-2222",
-      "keywords": "원익,특수가스,청주,암모니아"
+      "patternId": "r4-3333",
+      "keywords": "원익,특수가스,청주,암모니아,4조2교대,주3휴3야3휴3",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        3,
+        6,
+        9
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조",
+        "D조"
+      ],
+      "verified": true
     },
     {
       "name": "이오테크닉스",
@@ -1406,8 +1444,20 @@
       "name": "케이씨텍",
       "sector": "장비",
       "category": "반도체·전자·디스플레이",
-      "patternId": "r4-2222",
-      "keywords": "KC텍,장비,안성,세정"
+      "patternId": "std-3jo2gyodae-jjyyhh",
+      "keywords": "KC텍,장비,안성,세정,3조2교대,주주야야휴휴",
+      "teamCount": 3,
+      "teamOffsets": [
+        0,
+        2,
+        4
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조"
+      ],
+      "verified": true
     },
     {
       "name": "코미코",
@@ -1427,8 +1477,20 @@
       "name": "하나마이크론",
       "sector": "반도체",
       "category": "반도체·전자·디스플레이",
-      "patternId": "r4-2222",
-      "keywords": "하나마이크론,패키징,아산,청주"
+      "patternId": "std-3jo2gyodae-jjyyhh",
+      "keywords": "하나마이크론,패키징,아산,청주,3조2교대,주주야야휴휴",
+      "teamCount": 3,
+      "teamOffsets": [
+        0,
+        2,
+        4
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조"
+      ],
+      "verified": true
     },
     {
       "name": "한미반도체",
@@ -1442,7 +1504,21 @@
       "sector": "화학소재",
       "category": "반도체·전자·디스플레이",
       "patternId": "r4-2222",
-      "keywords": "한솔,과산화수소,울산,청주"
+      "keywords": "한솔,과산화수소,울산,청주",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        2,
+        4,
+        6
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조",
+        "D조"
+      ],
+      "verified": true
     },
     {
       "name": "희성전자",
@@ -1686,15 +1762,15 @@
       "name": "HD현대오일뱅크",
       "sector": "정유",
       "category": "석유화학·정유·제철",
-      "patternId": "hy-16-oilbank",
-      "keywords": "오일뱅크,현대오일뱅크,HD현대오일뱅크,서산,대산,4조3교대,16일,N4휴2S4휴1M4휴1,M,S,N,A조,B조,C조,D조",
+      "patternId": "r4-2222",
+      "keywords": "오일뱅크,현대오일뱅크,HD현대오일뱅크,서산,대산,4조3교대,16일,N4휴2S4휴1M4휴1,M,S,N,A조,B조,C조,D조,4조2교대,주2휴2야2휴2",
       "anchorDate": "2026-11-16",
       "teamCount": 4,
       "teamOffsets": [
         0,
-        12,
-        8,
-        4
+        2,
+        4,
+        6
       ],
       "teamLabels": [
         "A조",
@@ -2256,15 +2332,15 @@
       "name": "SKGC",
       "sector": "화학",
       "category": "석유화학·정유·제철",
-      "patternId": "skpic-16-n4-s4-m4",
-      "keywords": "SKGC,SK,4조3교대,M·N·S,16일,1조,2조,3조,4조",
+      "patternId": "r4-2222",
+      "keywords": "SKGC,SK,4조3교대,M·N·S,16일,1조,2조,3조,4조,4조2교대,주2휴2야2휴2",
       "anchorDate": "2026-12-07",
       "teamCount": 4,
       "teamOffsets": [
         0,
-        8,
-        1,
-        4
+        2,
+        4,
+        6
       ],
       "teamLabels": [
         "1조",
@@ -2452,15 +2528,15 @@
       "name": "SK에너지(울산)",
       "sector": "에너지",
       "category": "석유화학·정유·제철",
-      "patternId": "skpic-16-n4-s4-m4",
-      "keywords": "SK에너지,SK,울산,정유,4조3교대,N4S4M4,16일,1조,2조,3조,4조",
+      "patternId": "r4-2222",
+      "keywords": "SK에너지,SK,울산,정유,4조3교대,N4S4M4,16일,1조,2조,3조,4조,4조2교대,주2휴2야2휴2",
       "anchorDate": "2026-12-06",
       "teamCount": 4,
       "teamOffsets": [
         0,
-        8,
-        12,
-        4
+        2,
+        4,
+        6
       ],
       "teamLabels": [
         "1조",
@@ -3117,15 +3193,15 @@
       "name": "포스코(4조3교대)",
       "sector": "철강",
       "category": "석유화학·정유·제철",
-      "patternId": "samsung-var-20",
-      "keywords": "포스코,POSCO,4조3교대,1·2·3,20일,A조,B조,C조,D조",
+      "patternId": "r4-2222",
+      "keywords": "포스코,POSCO,4조3교대,1·2·3,20일,A조,B조,C조,D조,4조2교대,주2휴2야2휴2",
       "anchorDate": "2026-12-03",
       "teamCount": 4,
       "teamOffsets": [
         0,
-        15,
-        10,
-        5
+        2,
+        4,
+        6
       ],
       "teamLabels": [
         "A조",
@@ -4469,15 +4545,15 @@
       "name": "현대제철(4조3교대)",
       "sector": "철강",
       "category": "석유화학·정유·제철",
-      "patternId": "hy-20-1-3-2",
-      "keywords": "현대제철,4조3교대,20일,1·3·2,A조,B조,C조,D조",
+      "patternId": "r4-2222",
+      "keywords": "현대제철,4조3교대,20일,1·3·2,A조,B조,C조,D조,4조2교대,주2휴2야2휴2",
       "anchorDate": "2026-11-17",
       "teamCount": 4,
       "teamOffsets": [
         0,
-        15,
-        10,
-        5
+        2,
+        4,
+        6
       ],
       "teamLabels": [
         "A조",
@@ -4749,14 +4825,42 @@
       "sector": "정유",
       "category": "석유화학·정유·제철",
       "patternId": "r4-2222",
-      "keywords": "GS칼텍스,여수,정제,윤활유"
+      "keywords": "GS칼텍스,여수,정제,윤활유",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        4,
+        6,
+        2
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조",
+        "D조"
+      ],
+      "verified": true
     },
     {
       "name": "HD현대오일뱅크 대산공장",
       "sector": "정유",
       "category": "석유화학·정유·제철",
       "patternId": "r4-2222",
-      "keywords": "오일뱅크,대산,서산,정제"
+      "keywords": "오일뱅크,대산,서산,정제",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        2,
+        4,
+        6
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조",
+        "D조"
+      ],
+      "verified": true
     },
     {
       "name": "LG생활건강",
@@ -4807,76 +4911,191 @@
       "name": "OCI",
       "sector": "화학",
       "category": "석유화학·정유·제철",
-      "patternId": "r4-2222",
-      "keywords": "OCI,인천,군산,광양,폴리실리콘"
+      "patternId": "std-4jo3gyodae-515252",
+      "keywords": "OCI,인천,군산,광양,폴리실리콘,4조3교대,전5휴1후5휴2야5휴2",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        5,
+        10,
+        15
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조",
+        "D조"
+      ],
+      "verified": true
     },
     {
       "name": "S-OIL 울산공장",
       "sector": "정유",
       "category": "석유화학·정유·제철",
       "patternId": "r4-2222",
-      "keywords": "S-OIL,울산,온산,정제"
+      "keywords": "S-OIL,울산,온산,정제",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        2,
+        4,
+        6
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조",
+        "D조"
+      ],
+      "verified": true
     },
     {
       "name": "금호석유화학",
       "sector": "화학",
       "category": "석유화학·정유·제철",
-      "patternId": "r4-2222",
-      "keywords": "금호석유,여수,울산"
+      "patternId": "std-4jo3gyodae-515252",
+      "keywords": "금호석유,여수,울산,4조3교대,전5휴1후5휴2야5휴2",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        5,
+        10,
+        15
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조",
+        "D조"
+      ],
+      "verified": true
     },
     {
       "name": "금호석유화학 여수공장",
       "sector": "화학",
       "category": "석유화학·정유·제철",
-      "patternId": "r4-2222",
-      "keywords": "금호석유,여수,합성고무"
+      "patternId": "std-4jo3gyodae-515252",
+      "keywords": "금호석유,여수,합성고무,4조3교대,전5휴1후5휴2야5휴2",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        5,
+        10,
+        15
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조",
+        "D조"
+      ],
+      "verified": true
     },
     {
       "name": "남해화학",
       "sector": "비료",
       "category": "석유화학·정유·제철",
-      "patternId": "r4-2222",
-      "keywords": "남해화학,여수,비료"
+      "patternId": "std-4jo3gyodae-515252",
+      "keywords": "남해화학,여수,비료,4조3교대,전5휴1후5휴2야5휴2",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        5,
+        10,
+        15
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조",
+        "D조"
+      ],
+      "verified": true
     },
     {
       "name": "대한유화",
       "sector": "석유화학",
       "category": "석유화학·정유·제철",
-      "patternId": "r4-2222",
-      "keywords": "대한유화,울산,PP"
+      "patternId": "hs-16-jeonyahusok",
+      "keywords": "대한유화,울산,PP,4조3교대,16일",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        8,
+        4,
+        12
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조",
+        "D조"
+      ],
+      "verified": true
     },
     {
       "name": "대한제강",
       "sector": "철강",
       "category": "석유화학·정유·제철",
       "patternId": "r4-2222",
-      "keywords": "대한제강,부산,봉강"
+      "keywords": "대한제강,부산,봉강",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        2,
+        4,
+        6
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조",
+        "D조"
+      ],
+      "verified": true
     },
     {
       "name": "동국제강",
       "sector": "철강",
       "category": "석유화학·정유·제철",
-      "patternId": "r4-2222",
-      "keywords": "동국제강,인천,당진,포항"
+      "patternId": "std-4jo3gyodae-515252",
+      "keywords": "동국제강,인천,당진,포항,4조3교대,전5휴1후5휴2야5휴2",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        5,
+        10,
+        15
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조",
+        "D조"
+      ],
+      "verified": true
     },
     {
       "name": "롯데첨단소재(여수3조)",
       "sector": "화학",
       "category": "석유화학·정유·제철",
-      "patternId": "lotte-12-emn",
-      "keywords": "롯데첨단소재,롯데,여수,3조,3조3교대,E4,M4,N4,12일,A조,B조,C조",
+      "patternId": "r4-2222",
+      "keywords": "롯데첨단소재,롯데,여수,3조,3조3교대,E4,M4,N4,12일,A조,B조,C조,4조2교대,주2휴2야2휴2",
       "anchorDate": "2026-12-12",
-      "teamCount": 3,
+      "teamCount": 4,
       "teamOffsets": [
         0,
-        8,
-        4
+        2,
+        4,
+        6
       ],
       "teamLabels": [
         "A조",
         "B조",
-        "C조"
-      ]
+        "C조",
+        "D조"
+      ],
+      "verified": true
     },
     {
       "name": "삼성엔지니어링",
@@ -4890,7 +5109,21 @@
       "sector": "화학",
       "category": "석유화학·정유·제철",
       "patternId": "r4-2222",
-      "keywords": "애경,울산,가소제"
+      "keywords": "애경,울산,가소제",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        2,
+        4,
+        6
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조",
+        "D조"
+      ],
+      "verified": true
     },
     {
       "name": "여천NCC",
@@ -4910,8 +5143,22 @@
       "name": "태광산업",
       "sector": "화학섬유",
       "category": "석유화학·정유·제철",
-      "patternId": "r4-2222",
-      "keywords": "태광,울산,아크릴"
+      "patternId": "std-4jo3gyodae-515252",
+      "keywords": "태광,울산,아크릴,4조3교대,전5휴1후5휴2야5휴2",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        5,
+        10,
+        15
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조",
+        "D조"
+      ],
+      "verified": true
     },
     {
       "name": "한화컴파운드",
@@ -5068,14 +5315,38 @@
       "sector": "철강",
       "category": "석유화학·정유·제철",
       "patternId": "r4-2222",
-      "keywords": "현대제철,당진,고로"
+      "keywords": "현대제철,당진,고로",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        2,
+        4,
+        6
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조",
+        "D조"
+      ],
+      "verified": true
     },
     {
       "name": "현대제철 포항공장",
       "sector": "철강",
       "category": "석유화학·정유·제철",
-      "patternId": "r4-2222",
-      "keywords": "현대제철,포항,특수강"
+      "patternId": "r22-5252",
+      "keywords": "현대제철,포항,특수강,2조2교대,주5휴2야5휴2",
+      "teamCount": 2,
+      "teamOffsets": [
+        0,
+        7
+      ],
+      "teamLabels": [
+        "A조",
+        "C조"
+      ],
+      "verified": true
     },
     {
       "name": "효성티앤씨",
@@ -6030,8 +6301,22 @@
       "name": "부산교통공사",
       "sector": "도시철도",
       "category": "공기업·발전·철도·공항",
-      "patternId": "r4-2222",
-      "keywords": "부산지하철"
+      "patternId": "r4-juyabihyu-field",
+      "keywords": "부산지하철,4조2교대,주야비휴",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "teamLabels": [
+        "1팀",
+        "2팀",
+        "3팀",
+        "4팀"
+      ],
+      "verified": true
     },
     {
       "name": "부산항만공사",
@@ -6079,8 +6364,22 @@
       "name": "에스알(SR)",
       "sector": "철도",
       "category": "공기업·발전·철도·공항",
-      "patternId": "r4-2222",
-      "keywords": "SR,SRT,수서,기관사"
+      "patternId": "r4-juyabihyu-field",
+      "keywords": "SR,SRT,수서,기관사,4조2교대,주야비휴",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "teamLabels": [
+        "1팀",
+        "2팀",
+        "3팀",
+        "4팀"
+      ],
+      "verified": true
     },
     {
       "name": "여수광양항만공사",
@@ -6094,7 +6393,21 @@
       "sector": "공항",
       "category": "공기업·발전·철도·공항",
       "patternId": "r4-2222",
-      "keywords": "인천공항,공항"
+      "keywords": "인천공항,공항",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        2,
+        4,
+        6
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조",
+        "D조"
+      ],
+      "verified": true
     },
     {
       "name": "인천항만공사",
@@ -6114,8 +6427,24 @@
       "name": "한국가스공사 평택기지",
       "sector": "가스",
       "category": "공기업·발전·철도·공항",
-      "patternId": "r4-2222",
-      "keywords": "가스공사,평택,LNG,기지"
+      "patternId": "n1222-34",
+      "keywords": "가스공사,평택,LNG,기지,5조3교대,2242",
+      "teamCount": 5,
+      "teamOffsets": [
+        0,
+        2,
+        4,
+        6,
+        8
+      ],
+      "teamLabels": [
+        "1조",
+        "2조",
+        "3조",
+        "4조",
+        "순환조"
+      ],
+      "verified": true
     },
     {
       "name": "한국가스공사(인천)",
@@ -6127,10 +6456,10 @@
       "teamCount": 5,
       "teamOffsets": [
         0,
+        2,
         4,
         6,
-        8,
-        0
+        8
       ],
       "teamLabels": [
         "1조",
@@ -6138,7 +6467,8 @@
         "3조",
         "4조",
         "순환조"
-      ]
+      ],
+      "verified": true
     },
     {
       "name": "한국광해광업공단",
@@ -6151,16 +6481,16 @@
       "name": "한국남동발전 여수(5조3교대)",
       "sector": "발전",
       "category": "공기업·발전·철도·공항",
-      "patternId": "n1222-37",
-      "keywords": "한국남동발전,남동발전,여수,5조3교대,D,A,N,휴,5일,A,B,C,D,E",
+      "patternId": "r53-323232",
+      "keywords": "한국남동발전,남동발전,여수,5조3교대,D,A,N,휴,5일,A,B,C,D,E,323232",
       "anchorDate": "2026-12-01",
       "teamCount": 5,
       "teamOffsets": [
         0,
-        4,
         3,
-        2,
-        1
+        6,
+        9,
+        12
       ],
       "teamLabels": [
         "A",
@@ -6168,21 +6498,54 @@
         "C",
         "D",
         "E"
-      ]
+      ],
+      "verified": true
     },
     {
       "name": "한국남부발전",
       "sector": "발전",
       "category": "공기업·발전·철도·공항",
-      "patternId": "r4-2222",
-      "keywords": "남부발전,하동,신인천"
+      "patternId": "r53-323232",
+      "keywords": "남부발전,하동,신인천,5조3교대,323232",
+      "teamCount": 5,
+      "teamOffsets": [
+        0,
+        3,
+        6,
+        9,
+        12
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조",
+        "D조",
+        "E조"
+      ],
+      "verified": true
     },
     {
       "name": "한국남부발전 하동발전본부",
       "sector": "발전",
       "category": "공기업·발전·철도·공항",
-      "patternId": "r4-2222",
-      "keywords": "남부발전,하동,화력"
+      "patternId": "r53-323232",
+      "keywords": "남부발전,하동,화력,5조3교대,323232",
+      "teamCount": 5,
+      "teamOffsets": [
+        0,
+        3,
+        6,
+        9,
+        12
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조",
+        "D조",
+        "E조"
+      ],
+      "verified": true
     },
     {
       "name": "한국농어촌공사",
@@ -6202,43 +6565,139 @@
       "name": "한국동서발전",
       "sector": "발전",
       "category": "공기업·발전·철도·공항",
-      "patternId": "r4-2222",
-      "keywords": "동서발전,당진,울산,호남"
+      "patternId": "r53-323232",
+      "keywords": "동서발전,당진,울산,호남,5조3교대,323232",
+      "teamCount": 5,
+      "teamOffsets": [
+        0,
+        3,
+        6,
+        9,
+        12
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조",
+        "D조",
+        "E조"
+      ],
+      "verified": true
     },
     {
       "name": "한국동서발전 당진발전본부",
       "sector": "발전",
       "category": "공기업·발전·철도·공항",
-      "patternId": "r4-2222",
-      "keywords": "동서발전,당진,화력"
+      "patternId": "r53-323232",
+      "keywords": "동서발전,당진,화력,5조3교대,323232",
+      "teamCount": 5,
+      "teamOffsets": [
+        0,
+        3,
+        6,
+        9,
+        12
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조",
+        "D조",
+        "E조"
+      ],
+      "verified": true
     },
     {
       "name": "한국동서발전 울산발전본부",
       "sector": "발전",
       "category": "공기업·발전·철도·공항",
-      "patternId": "r4-2222",
-      "keywords": "동서발전,울산,복합화력"
+      "patternId": "r53-323232",
+      "keywords": "동서발전,울산,복합화력,5조3교대,323232",
+      "teamCount": 5,
+      "teamOffsets": [
+        0,
+        3,
+        6,
+        9,
+        12
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조",
+        "D조",
+        "E조"
+      ],
+      "verified": true
     },
     {
       "name": "한국서부발전",
       "sector": "발전",
       "category": "공기업·발전·철도·공항",
-      "patternId": "r4-2222",
-      "keywords": "서부발전,태안,평택"
+      "patternId": "r53-323232",
+      "keywords": "서부발전,태안,평택,5조3교대,323232",
+      "teamCount": 5,
+      "teamOffsets": [
+        0,
+        3,
+        6,
+        9,
+        12
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조",
+        "D조",
+        "E조"
+      ],
+      "verified": true
     },
     {
       "name": "한국서부발전 태안발전본부",
       "sector": "발전",
       "category": "공기업·발전·철도·공항",
-      "patternId": "r4-2222",
-      "keywords": "서부발전,태안,화력"
+      "patternId": "r53-323232",
+      "keywords": "서부발전,태안,화력,5조3교대,323232",
+      "teamCount": 5,
+      "teamOffsets": [
+        0,
+        3,
+        6,
+        9,
+        12
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조",
+        "D조",
+        "E조"
+      ],
+      "verified": true
     },
     {
       "name": "한국서부발전 평택발전본부",
       "sector": "발전",
       "category": "공기업·발전·철도·공항",
-      "patternId": "r4-2222",
-      "keywords": "서부발전,평택,복합화력"
+      "patternId": "r53-323232",
+      "keywords": "서부발전,평택,복합화력,5조3교대,323232",
+      "teamCount": 5,
+      "teamOffsets": [
+        0,
+        3,
+        6,
+        9,
+        12
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조",
+        "D조",
+        "E조"
+      ],
+      "verified": true
     },
     {
       "name": "한국석유공사",
@@ -6251,36 +6710,116 @@
       "name": "한국수력원자력",
       "sector": "원자력",
       "category": "공기업·발전·철도·공항",
-      "patternId": "r4-2222",
-      "keywords": "한수원,원전,월성,고리,한빛,한울"
+      "patternId": "r53-323232",
+      "keywords": "한수원,원전,월성,고리,한빛,한울,5조3교대,323232",
+      "teamCount": 5,
+      "teamOffsets": [
+        0,
+        3,
+        6,
+        9,
+        12
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조",
+        "D조",
+        "E조"
+      ],
+      "verified": true
     },
     {
       "name": "한국수력원자력 고리원자력본부",
       "sector": "원자력",
       "category": "공기업·발전·철도·공항",
-      "patternId": "r4-2222",
-      "keywords": "한수원,고리,부산,원전"
+      "patternId": "r53-323232",
+      "keywords": "한수원,고리,부산,원전,5조3교대,323232",
+      "teamCount": 5,
+      "teamOffsets": [
+        0,
+        3,
+        6,
+        9,
+        12
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조",
+        "D조",
+        "E조"
+      ],
+      "verified": true
     },
     {
       "name": "한국수력원자력 월성원자력본부",
       "sector": "원자력",
       "category": "공기업·발전·철도·공항",
-      "patternId": "r4-2222",
-      "keywords": "한수원,월성,경주,원전"
+      "patternId": "r53-323232",
+      "keywords": "한수원,월성,경주,원전,5조3교대,323232",
+      "teamCount": 5,
+      "teamOffsets": [
+        0,
+        3,
+        6,
+        9,
+        12
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조",
+        "D조",
+        "E조"
+      ],
+      "verified": true
     },
     {
       "name": "한국수력원자력 한빛원자력본부",
       "sector": "원자력",
       "category": "공기업·발전·철도·공항",
-      "patternId": "r4-2222",
-      "keywords": "한수원,한빛,영광,원전"
+      "patternId": "r53-323232",
+      "keywords": "한수원,한빛,영광,원전,5조3교대,323232",
+      "teamCount": 5,
+      "teamOffsets": [
+        0,
+        3,
+        6,
+        9,
+        12
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조",
+        "D조",
+        "E조"
+      ],
+      "verified": true
     },
     {
       "name": "한국수력원자력 한울원자력본부",
       "sector": "원자력",
       "category": "공기업·발전·철도·공항",
-      "patternId": "r4-2222",
-      "keywords": "한수원,한울,울진,원전"
+      "patternId": "r53-323232",
+      "keywords": "한수원,한울,울진,원전,5조3교대,323232",
+      "teamCount": 5,
+      "teamOffsets": [
+        0,
+        3,
+        6,
+        9,
+        12
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조",
+        "D조",
+        "E조"
+      ],
+      "verified": true
     },
     {
       "name": "한국수자원공사",
@@ -6307,15 +6846,47 @@
       "name": "한국중부발전",
       "sector": "발전",
       "category": "공기업·발전·철도·공항",
-      "patternId": "r4-2222",
-      "keywords": "중부발전,보령,서천,신보령"
+      "patternId": "r53-323232",
+      "keywords": "중부발전,보령,서천,신보령,5조3교대,323232",
+      "teamCount": 5,
+      "teamOffsets": [
+        0,
+        3,
+        6,
+        9,
+        12
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조",
+        "D조",
+        "E조"
+      ],
+      "verified": true
     },
     {
       "name": "한국중부발전 보령발전본부",
       "sector": "발전",
       "category": "공기업·발전·철도·공항",
-      "patternId": "r4-2222",
-      "keywords": "중부발전,보령,화력"
+      "patternId": "r53-323232",
+      "keywords": "중부발전,보령,화력,5조3교대,323232",
+      "teamCount": 5,
+      "teamOffsets": [
+        0,
+        3,
+        6,
+        9,
+        12
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조",
+        "D조",
+        "E조"
+      ],
+      "verified": true
     },
     {
       "name": "한국지역난방공사",
@@ -6328,8 +6899,22 @@
       "name": "한국철도공사(코레일)",
       "sector": "철도",
       "category": "공기업·발전·철도·공항",
-      "patternId": "r4-2222",
-      "keywords": "코레일,철도,KTX,기관사,철도원"
+      "patternId": "r4-juyabihyu-field",
+      "keywords": "코레일,철도,KTX,기관사,철도원,4조2교대,주야비휴",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "teamLabels": [
+        "1팀",
+        "2팀",
+        "3팀",
+        "4팀"
+      ],
+      "verified": true
     },
     {
       "name": "한국환경공단",
@@ -8388,8 +8973,22 @@
       "name": "112치안종합상황실(경찰 관제)",
       "sector": "경찰관제",
       "category": "소방·경찰·해경·교정·관제",
-      "patternId": "r32-juyabi",
-      "keywords": "112,상황실,경찰관제,신고접수"
+      "patternId": "r4-juyabihyu-field",
+      "keywords": "112,상황실,경찰관제,신고접수,4조2교대,주야비휴",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "teamLabels": [
+        "1팀",
+        "2팀",
+        "3팀",
+        "4팀"
+      ],
+      "verified": true
     },
     {
       "name": "119종합상황실",
@@ -8410,14 +9009,27 @@
         "2팀",
         "3팀",
         "4팀"
-      ]
+      ],
+      "verified": true
     },
     {
       "name": "119특수구조대",
       "sector": "소방",
       "category": "소방·경찰·해경·교정·관제",
-      "patternId": "r32-juyabi",
-      "keywords": "특수구조,119,구조대,소방"
+      "patternId": "std-3jo2gyodae-jjyybb",
+      "keywords": "특수구조,119,구조대,소방,3조2교대,주주야야비비",
+      "teamCount": 3,
+      "teamOffsets": [
+        0,
+        2,
+        4
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조"
+      ],
+      "verified": true
     },
     {
       "name": "검역관(국립검역소)",
@@ -8484,7 +9096,8 @@
           "OFF",
           "NIGHT"
         ]
-      ]
+      ],
+      "verified": true
     },
     {
       "name": "경찰5교대(주야심비휴주야비비휴)",
@@ -8542,28 +9155,69 @@
           "SHIFT",
           "STANDBY"
         ]
-      ]
+      ],
+      "verified": true
     },
     {
       "name": "경찰공무원",
       "sector": "공무원",
       "category": "소방·경찰·해경·교정·관제",
-      "patternId": "r32-juyabi",
-      "keywords": "경찰,지구대,파출소"
+      "patternId": "r4-juyabihyu-field",
+      "keywords": "경찰,지구대,파출소,4조2교대,주야비휴",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "teamLabels": [
+        "1팀",
+        "2팀",
+        "3팀",
+        "4팀"
+      ],
+      "verified": true
     },
     {
       "name": "관세공무원(세관)",
       "sector": "공무원",
       "category": "소방·경찰·해경·교정·관제",
-      "patternId": "r32-juyabi",
-      "keywords": "세관,관세,통관,인천공항"
+      "patternId": "std-3jo2gyodae-juyahyu",
+      "keywords": "세관,관세,통관,인천공항,3조2교대,주야휴",
+      "teamCount": 3,
+      "teamOffsets": [
+        0,
+        1,
+        2
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조"
+      ],
+      "verified": true
     },
     {
       "name": "교정공무원",
       "sector": "공무원",
       "category": "소방·경찰·해경·교정·관제",
-      "patternId": "r32-juyabi",
-      "keywords": "교도관,교정직"
+      "patternId": "r4-juyabihyu-field",
+      "keywords": "교도관,교정직,4조2교대,주야비휴",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "teamLabels": [
+        "1팀",
+        "2팀",
+        "3팀",
+        "4팀"
+      ],
+      "verified": true
     },
     {
       "name": "산불재난특수진화대",
@@ -8597,8 +9251,22 @@
       "name": "청원경찰",
       "sector": "경비공무",
       "category": "소방·경찰·해경·교정·관제",
-      "patternId": "r32-juyabi",
-      "keywords": "청원경찰,경비,시설,기관"
+      "patternId": "r4-2222",
+      "keywords": "청원경찰,경비,시설,기관,4조2교대,주2휴2야2휴2",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        2,
+        4,
+        6
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조",
+        "D조"
+      ],
+      "verified": true
     },
     {
       "name": "출입국관리공무원",
@@ -8611,8 +9279,20 @@
       "name": "코레일 철도관제센터",
       "sector": "철도관제",
       "category": "소방·경찰·해경·교정·관제",
-      "patternId": "r4-2222",
-      "keywords": "철도관제,코레일,관제사,열차"
+      "patternId": "std-3jo2gyodae-jjyyhh",
+      "keywords": "철도관제,코레일,관제사,열차,3조2교대,주주야야휴휴",
+      "teamCount": 3,
+      "teamOffsets": [
+        0,
+        2,
+        4
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조"
+      ],
+      "verified": true
     },
     {
       "name": "항공교통관제사(항공교통본부)",
@@ -8838,15 +9518,37 @@
       "name": "DHL코리아",
       "sector": "물류",
       "category": "보안·물류·교통",
-      "patternId": "r4-2222",
-      "keywords": "DHL,국제물류,인천공항"
+      "patternId": "day-cont-2shift",
+      "keywords": "DHL,국제물류,인천공항,2조2교대,주간연속2교대,2교대",
+      "teamCount": 2,
+      "teamOffsets": [
+        0,
+        7
+      ],
+      "teamLabels": [
+        "A조",
+        "B조"
+      ],
+      "verified": true
     },
     {
       "name": "KT텔레캅",
       "sector": "보안",
       "category": "보안·물류·교통",
-      "patternId": "r4-2222",
-      "keywords": "텔레캅,보안,관제,출동"
+      "patternId": "std-3jo2gyodae-jjyyhh",
+      "keywords": "텔레캅,보안,관제,출동,3조2교대,주주야야휴휴",
+      "teamCount": 3,
+      "teamOffsets": [
+        0,
+        2,
+        4
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조"
+      ],
+      "verified": true
     },
     {
       "name": "SK쉴더스",
@@ -9007,7 +9709,8 @@
         "B",
         "C",
         "D"
-      ]
+      ],
+      "verified": true
     },
     {
       "name": "시설경비·경비원",
@@ -9034,8 +9737,20 @@
       "name": "인천공항 보안검색",
       "sector": "보안",
       "category": "보안·물류·교통",
-      "patternId": "r4-2222",
-      "keywords": "보안검색,인천공항,항공보안"
+      "patternId": "std-3jo2gyodae-jjyyhh",
+      "keywords": "보안검색,인천공항,항공보안,3조2교대,주주야야휴휴",
+      "teamCount": 3,
+      "teamOffsets": [
+        0,
+        2,
+        4
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조"
+      ],
+      "verified": true
     },
     {
       "name": "인천공항 지상조업",
@@ -9822,8 +10537,18 @@
       "name": "KG모빌리티",
       "sector": "자동차",
       "category": "자동차·조선·식품·바이오",
-      "patternId": "r4-2222",
-      "keywords": "쌍용차,KG모빌리티,평택"
+      "patternId": "day-cont-2shift",
+      "keywords": "쌍용차,KG모빌리티,평택,2조2교대,주간연속2교대,2교대",
+      "teamCount": 2,
+      "teamOffsets": [
+        0,
+        7
+      ],
+      "teamLabels": [
+        "A조",
+        "B조"
+      ],
+      "verified": true
     },
     {
       "name": "KT&G",
@@ -9843,15 +10568,43 @@
       "name": "금호타이어",
       "sector": "타이어",
       "category": "자동차·조선·식품·바이오",
-      "patternId": "r4-2222",
-      "keywords": "금호타이어,광주,곡성"
+      "patternId": "std-4jo3gyodae-515252",
+      "keywords": "금호타이어,광주,곡성,4조3교대,전5휴1후5휴2야5휴2",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        5,
+        10,
+        15
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조",
+        "D조"
+      ],
+      "verified": true
     },
     {
       "name": "넥센타이어",
       "sector": "타이어",
       "category": "자동차·조선·식품·바이오",
-      "patternId": "r4-2222",
-      "keywords": "넥센,창녕,타이어"
+      "patternId": "std-4jo3gyodae-515252",
+      "keywords": "넥센,창녕,타이어,4조3교대,전5휴1후5휴2야5휴2",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        5,
+        10,
+        15
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조",
+        "D조"
+      ],
+      "verified": true
     },
     {
       "name": "농심",
@@ -9885,8 +10638,18 @@
       "name": "르노코리아",
       "sector": "자동차",
       "category": "자동차·조선·식품·바이오",
-      "patternId": "r4-2222",
-      "keywords": "르노,부산,삼성자동차"
+      "patternId": "r22-5252",
+      "keywords": "르노,부산,삼성자동차,2조2교대,주5휴2야5휴2",
+      "teamCount": 2,
+      "teamOffsets": [
+        0,
+        7
+      ],
+      "teamLabels": [
+        "A조",
+        "C조"
+      ],
+      "verified": true
     },
     {
       "name": "매일유업",
@@ -9906,8 +10669,18 @@
       "name": "빙그레",
       "sector": "식품",
       "category": "자동차·조선·식품·바이오",
-      "patternId": "r4-2222",
-      "keywords": "빙그레,남양주,김해"
+      "patternId": "r22-5252",
+      "keywords": "빙그레,남양주,김해,2조2교대,주5휴2야5휴2",
+      "teamCount": 2,
+      "teamOffsets": [
+        0,
+        7
+      ],
+      "teamLabels": [
+        "A조",
+        "C조"
+      ],
+      "verified": true
     },
     {
       "name": "삼성바이오로직스",
@@ -9915,7 +10688,20 @@
       "category": "자동차·조선·식품·바이오",
       "patternId": "r4-4334",
       "keywords": "삼바,바이오,인천,송도,4334,4조2교대,주야연속",
-      "teamCount": 4
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        4,
+        7,
+        11
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조",
+        "D조"
+      ],
+      "verified": true
     },
     {
       "name": "삼성바이오에피스",
@@ -9935,8 +10721,18 @@
       "name": "삼양식품",
       "sector": "식품",
       "category": "자동차·조선·식품·바이오",
-      "patternId": "r4-2222",
-      "keywords": "삼양,원주,밀양,불닭"
+      "patternId": "r22-5252",
+      "keywords": "삼양,원주,밀양,불닭,2조2교대,주5휴2야5휴2",
+      "teamCount": 2,
+      "teamOffsets": [
+        0,
+        7
+      ],
+      "teamLabels": [
+        "A조",
+        "C조"
+      ],
+      "verified": true
     },
     {
       "name": "서연이화",
@@ -9971,15 +10767,35 @@
       "name": "에스엘",
       "sector": "자동차부품",
       "category": "자동차·조선·식품·바이오",
-      "patternId": "r4-2222",
-      "keywords": "SL,경산,영천,램프"
+      "patternId": "r22-5252",
+      "keywords": "SL,경산,영천,램프,2조2교대,주5휴2야5휴2",
+      "teamCount": 2,
+      "teamOffsets": [
+        0,
+        7
+      ],
+      "teamLabels": [
+        "A조",
+        "C조"
+      ],
+      "verified": true
     },
     {
       "name": "오뚜기",
       "sector": "식품",
       "category": "자동차·조선·식품·바이오",
-      "patternId": "r4-2222",
-      "keywords": "오뚜기,안양,평택,라면"
+      "patternId": "r22-5252",
+      "keywords": "오뚜기,안양,평택,라면,2조2교대,주5휴2야5휴2",
+      "teamCount": 2,
+      "teamOffsets": [
+        0,
+        7
+      ],
+      "teamLabels": [
+        "A조",
+        "C조"
+      ],
+      "verified": true
     },
     {
       "name": "오리온",
@@ -9993,7 +10809,21 @@
       "sector": "음료",
       "category": "자동차·조선·식품·바이오",
       "patternId": "r4-2222",
-      "keywords": "오비맥주,청주,광주,이천"
+      "keywords": "오비맥주,청주,광주,이천",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        2,
+        4,
+        6
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조",
+        "D조"
+      ],
+      "verified": true
     },
     {
       "name": "유한양행",
@@ -10020,15 +10850,39 @@
       "name": "하림",
       "sector": "식품",
       "category": "자동차·조선·식품·바이오",
-      "patternId": "r4-2222",
-      "keywords": "하림,전주,익산,닭가공"
+      "patternId": "r22-5252",
+      "keywords": "하림,전주,익산,닭가공,2조2교대,주5휴2야5휴2",
+      "teamCount": 2,
+      "teamOffsets": [
+        0,
+        7
+      ],
+      "teamLabels": [
+        "A조",
+        "C조"
+      ],
+      "verified": true
     },
     {
       "name": "하이트진로",
       "sector": "음료",
       "category": "자동차·조선·식품·바이오",
-      "patternId": "r4-2222",
-      "keywords": "하이트,진로,이천,청주"
+      "patternId": "std-4jo3gyodae-515252",
+      "keywords": "하이트,진로,이천,청주,4조3교대,전5휴1후5휴2야5휴2",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        5,
+        10,
+        15
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조",
+        "D조"
+      ],
+      "verified": true
     },
     {
       "name": "한국지엠",
@@ -10041,15 +10895,43 @@
       "name": "한국타이어",
       "sector": "타이어",
       "category": "자동차·조선·식품·바이오",
-      "patternId": "r4-2222",
-      "keywords": "한국타이어,대전,금산"
+      "patternId": "std-4jo3gyodae-515252",
+      "keywords": "한국타이어,대전,금산,4조3교대,전5휴1후5휴2야5휴2",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        5,
+        10,
+        15
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조",
+        "D조"
+      ],
+      "verified": true
     },
     {
       "name": "한국타이어 대전공장",
       "sector": "타이어",
       "category": "자동차·조선·식품·바이오",
-      "patternId": "r4-2222",
-      "keywords": "한국타이어,대전,타이어"
+      "patternId": "std-4jo3gyodae-515252",
+      "keywords": "한국타이어,대전,타이어,4조3교대,전5휴1후5휴2야5휴2",
+      "teamCount": 4,
+      "teamOffsets": [
+        0,
+        5,
+        10,
+        15
+      ],
+      "teamLabels": [
+        "A조",
+        "B조",
+        "C조",
+        "D조"
+      ],
+      "verified": true
     },
     {
       "name": "한국항공우주",
@@ -10069,8 +10951,18 @@
       "name": "한온시스템",
       "sector": "자동차부품",
       "category": "자동차·조선·식품·바이오",
-      "patternId": "r4-2222",
-      "keywords": "한온,대전,울산,공조"
+      "patternId": "day-cont-2shift",
+      "keywords": "한온,대전,울산,공조,2조2교대,주간연속2교대,2교대",
+      "teamCount": 2,
+      "teamOffsets": [
+        0,
+        7
+      ],
+      "teamLabels": [
+        "A조",
+        "B조"
+      ],
+      "verified": true
     },
     {
       "name": "한화에어로스페이스",
@@ -10125,29 +11017,69 @@
       "name": "현대자동차 아산공장",
       "sector": "자동차",
       "category": "자동차·조선·식품·바이오",
-      "patternId": "r4-2222",
-      "keywords": "현대차,아산,쏘나타,그랜저"
+      "patternId": "day-cont-2shift",
+      "keywords": "현대차,아산,쏘나타,그랜저,2조2교대,주간연속2교대,2교대",
+      "teamCount": 2,
+      "teamOffsets": [
+        0,
+        7
+      ],
+      "teamLabels": [
+        "A조",
+        "B조"
+      ],
+      "verified": true
     },
     {
       "name": "현대자동차 울산공장",
       "sector": "자동차",
       "category": "자동차·조선·식품·바이오",
-      "patternId": "r4-2222",
-      "keywords": "현대차,울산,의장,프레스"
+      "patternId": "day-cont-2shift",
+      "keywords": "현대차,울산,의장,프레스,2조2교대,주간연속2교대,2교대",
+      "teamCount": 2,
+      "teamOffsets": [
+        0,
+        7
+      ],
+      "teamLabels": [
+        "A조",
+        "B조"
+      ],
+      "verified": true
     },
     {
       "name": "현대자동차 전주공장",
       "sector": "자동차",
       "category": "자동차·조선·식품·바이오",
-      "patternId": "r4-2222",
-      "keywords": "현대차,전주,버스,트럭"
+      "patternId": "day-cont-2shift",
+      "keywords": "현대차,전주,버스,트럭,2조2교대,주간연속2교대,2교대",
+      "teamCount": 2,
+      "teamOffsets": [
+        0,
+        7
+      ],
+      "teamLabels": [
+        "A조",
+        "B조"
+      ],
+      "verified": true
     },
     {
       "name": "현대케피코",
       "sector": "자동차부품",
       "category": "자동차·조선·식품·바이오",
-      "patternId": "r4-2222",
-      "keywords": "케피코,아산,전자제어"
+      "patternId": "day-cont-2shift",
+      "keywords": "케피코,아산,전자제어,2조2교대,주간연속2교대,2교대",
+      "teamCount": 2,
+      "teamOffsets": [
+        0,
+        7
+      ],
+      "teamLabels": [
+        "A조",
+        "B조"
+      ],
+      "verified": true
     }
   ]
 }
