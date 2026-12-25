@@ -1,8 +1,8 @@
 {
  "format": "gyodae-companies",
  "version": 2,
- "updatedAt": "2026-12-24T21:52:55+09:00",
- "source": "교대근무 built-in seed v1.4.2 (실측 근무표 회사·조 명칭·오프셋 반영 581곳) + 2026-12-24 외부자료 고신뢰 검증 반영(불일치 7곳 교정, 신규 승격 85곳, 보류 21곳) + 2026-12-24 2차 후속검증 반영(신규 high 불일치 4곳 교정: SKC에보닉(울산)·롯데베르살리스엘라스토머·현대오씨아이·GS바이오) + 2026-12-24 3차 대규모 확장(공기업·해경 파출소·교통/CCTV관제·특수경비·항만·IDC·시설관리 신규 43곳, verified 41곳; 공식 채용공고·공공기관 자료·언론·현직 커뮤니티 근거) + 2026-12-24 4차 기존 공기업·경찰·소방 교차검증 반영(일근 5곳 삭제, 코레일테크 3조2교대 교정, 한국지역난방공사 검증 필요 보류, 중복·상충 2쌍 삭제 → 617곳, verified 499곳)",
+ "updatedAt": "2026-12-25T10:35:00+09:00",
+ "source": "교대근무 built-in seed v1.4.2 (실측 근무표 회사·조 명칭·오프셋 반영 581곳) + 2026-12-24 외부자료 고신뢰 검증 반영(불일치 7곳 교정, 신규 승격 85곳, 보류 21곳) + 2026-12-24 2차 후속검증 반영(신규 high 불일치 4곳 교정: SKC에보닉(울산)·롯데베르살리스엘라스토머·현대오씨아이·GS바이오) + 2026-12-24 3차 대규모 확장(공기업·해경 파출소·교통/CCTV관제·특수경비·항만·IDC·시설관리 신규 43곳, verified 41곳; 공식 채용공고·공공기관 자료·언론·현직 커뮤니티 근거) + 2026-12-24 4차 기존 공기업·경찰·소방 교차검증 반영(일근 5곳 삭제, 코레일테크 3조2교대 교정, 한국지역난방공사 검증 필요 보류, 중복·상충 2쌍 삭제 → 617곳, verified 499곳) + 2026-12-25 v2.7.25: 현대제철(인천4조2교대) 앵커 2026-12-05 교정 · SK하이닉스 라벨 A/B/C·키워드 A6B6C6 · 삼성전자(화성) sdd-24-d6s6g6 교정 · 신규 검증 6곳(삼성전자 무선사업부·삼성디스플레이 기흥3조·삼성SDI 수원·삼성전자 수원 신·삼성전자 천안·HCM 평택고덕)",
  "categories": [
   {
    "name": "반도체·전자·디스플레이",
@@ -534,7 +534,7 @@
    "sector": "반도체",
    "category": "반도체·전자·디스플레이",
    "patternId": "r43-642",
-   "keywords": "하이닉스,SK,이천,청주,분당,DRAM,6근2휴,하이닉스형,B6C6A6",
+   "keywords": "하이닉스,SK,이천,청주,분당,DRAM,6근2휴,하이닉스형,A6B6C6",
    "anchorDate": "2026-12-01",
    "teamCount": 4,
    "teamOffsets": [
@@ -635,6 +635,27 @@
    "verified": true
   },
   {
+   "name": "삼성SDI(수원)(4조3교대)",
+   "sector": "배터리",
+   "category": "반도체·전자·디스플레이",
+   "patternId": "r43-20b",
+   "keywords": "삼성SDI,SDI,수원,4조3교대,전5휴2야5휴2후5휴1,전,후,야,휴,A조,B조,C조,D조",
+   "teamCount": 4,
+   "teamOffsets": [
+    0,
+    15,
+    10,
+    5
+   ],
+   "teamLabels": [
+    "A조",
+    "B조",
+    "C조",
+    "D조"
+   ],
+   "verified": true
+  },
+  {
    "name": "삼성SDI(전지사업부)",
    "sector": "배터리",
    "category": "반도체·전자·디스플레이",
@@ -709,6 +730,25 @@
     0,
     13,
     6
+   ],
+   "verified": true
+  },
+  {
+   "name": "삼성디스플레이(3조3교대)(기흥)",
+   "sector": "디스플레이",
+   "category": "반도체·전자·디스플레이",
+   "patternId": "sdd-21-giheung3",
+   "keywords": "삼성디스플레이,SDC,기흥,3조3교대,21일,D,D2,S,G,G2,휴,A조,B조,C조",
+   "teamCount": 3,
+   "teamOffsets": [
+    0,
+    7,
+    14
+   ],
+   "teamLabels": [
+    "A조",
+    "B조",
+    "C조"
    ],
    "verified": true
   },
@@ -996,15 +1036,93 @@
    "name": "삼성전자(화성)",
    "sector": "반도체",
    "category": "반도체·전자·디스플레이",
-   "patternId": "samsung-21-d5e5n5",
+   "patternId": "sdd-24-d6s6g6",
    "keywords": "삼성전자,삼성,화성,화성캠퍼스,4조3교대,D,S,G,A조,B조,C조,D조",
    "anchorDate": "2026-12-07",
    "teamCount": 4,
    "teamOffsets": [
     0,
-    5,
-    10,
-    15
+    6,
+    12,
+    18
+   ],
+   "verified": true,
+   "teamLabels": [
+    "A조",
+    "B조",
+    "C조",
+    "D조"
+   ]
+  },
+  {
+   "name": "삼성전자 무선사업부(4조3교대)",
+   "sector": "전자",
+   "category": "반도체·전자·디스플레이",
+   "patternId": "r43-642",
+   "keywords": "삼성전자,무선사업부,무선,휴대폰,스마트폰,4조3교대,주6휴2후6휴2야6휴2,주,후,야,휴,A조,B조,C조,D조",
+   "teamCount": 4,
+   "teamOffsets": [
+    0,
+    6,
+    12,
+    18
+   ],
+   "teamLabels": [
+    "A조",
+    "B조",
+    "C조",
+    "D조"
+   ],
+   "verified": true
+  },
+  {
+   "name": "삼성전자(수원)(4조3교대)(신)",
+   "sector": "전자",
+   "category": "반도체·전자·디스플레이",
+   "patternId": "samsung-20-suwin-n5e5d5",
+   "keywords": "삼성전자,수원,4조3교대,신,야5휴2후5휴1전5휴2,전,후,야,휴,A조,B조,C조,D조",
+   "teamCount": 4,
+   "teamLabels": [
+    "A조",
+    "B조",
+    "C조",
+    "D조"
+   ],
+   "verified": true
+  },
+  {
+   "name": "삼성전자(천안)(4조3교대)",
+   "sector": "전자",
+   "category": "반도체·전자·디스플레이",
+   "patternId": "sdd-20-d5s5g5",
+   "keywords": "삼성전자,천안,4조3교대,주5휴2석5휴1야5휴2,주,석,야,휴,1조,2조,3조,4조",
+   "teamCount": 4,
+   "teamLabels": [
+    "1조",
+    "2조",
+    "3조",
+    "4조"
+   ],
+   "verified": true
+  },
+  {
+   "name": "HCM(평택고덕 삼성현장)",
+   "sector": "반도체",
+   "category": "반도체·전자·디스플레이",
+   "patternId": "hcm-24-n6e6d6",
+   "keywords": "HCM,평택,고덕,삼성,4조3교대,야간6휴2스윙6휴2데이6휴2,데이,스윙,야간,휴,A조,B조,C조,D조",
+   "teamCount": 4,
+   "teamOffsets": [
+    0,
+    6,
+    12,
+    18
+   ],
+   "teamLabels": [
+    "A조",
+    "B조",
+    "C조",
+    "D조"
    ],
    "verified": true
   },
@@ -2645,15 +2763,15 @@
    "name": "SK에너지(울산)",
    "sector": "에너지",
    "category": "석유화학·정유·제철",
-   "patternId": "r4-2222",
+   "patternId": "skpic-16-n4-s4-m4",
    "keywords": "SK에너지,SK,울산,정유,4조3교대,N4S4M4,16일,1조,2조,3조,4조,4조2교대,주2휴2야2휴2",
    "anchorDate": "2026-12-06",
    "teamCount": 4,
    "teamOffsets": [
     0,
-    2,
-    4,
-    6
+    8,
+    12,
+    4
    ],
    "teamLabels": [
     "1조",
@@ -3310,15 +3428,15 @@
    "name": "포스코(4조3교대)",
    "sector": "철강",
    "category": "석유화학·정유·제철",
-   "patternId": "r4-2222",
+   "patternId": "posco-20-e5n5d5",
    "keywords": "포스코,POSCO,4조3교대,1·2·3,20일,A조,B조,C조,D조,4조2교대,주2휴2야2휴2",
    "anchorDate": "2026-12-03",
    "teamCount": 4,
    "teamOffsets": [
     0,
-    2,
-    4,
-    6
+    15,
+    10,
+    5
    ],
    "teamLabels": [
     "A조",
@@ -4766,7 +4884,7 @@
    "category": "석유화학·정유·제철",
    "patternId": "r4-2222",
    "keywords": "현대제철,인천,4조2교대,주2휴2야2휴2,A조,B조,C조,D조",
-   "anchorDate": "2026-10-26",
+   "anchorDate": "2026-12-05",
    "teamCount": 4,
    "teamOffsets": [
     0,

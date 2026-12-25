@@ -185,7 +185,7 @@
   <header class="hero">
     <span class="app">모두의 교대 · com.jin.shiftalarm.store</span>
     <h1>계정 삭제 안내</h1>
-    <p>시행일 2026년 12월 24일</p>
+    <p>시행일 2026년 12월 25일</p>
   </header>
 
   <div class="meta">
@@ -201,9 +201,9 @@
       <dt>문의처</dt>
       <dd><a href="mailto:shiftday.app@gmail.com">shiftday.app@gmail.com</a></dd>
       <dt>최신 버전</dt>
-      <dd>v2.7.14 (versionCode 65)</dd>
+      <dd>v2.7.26 (versionCode 77)</dd>
       <dt>시행일</dt>
-      <dd>2026년 12월 24일</dd>
+      <dd>2026년 12월 25일</dd>
     </dl>
   </div>
 
@@ -226,8 +226,8 @@
     <p><strong>모두의 교대</strong>(패키지명 <code>com.jin.shiftalarm.store</code>)는 로그인 없이(게스트 모드) 모든 기능을 이용할 수 있고, 카카오 또는 Google 로그인은 클라우드 자동 백업을 선택적으로 사용할 때만 이용합니다.</p>
     <p>계정과 관련해 서버에 저장되는 정보는 <strong>① Supabase Auth 로그인 계정</strong>(계정 식별자 <code>user_id</code>, 이메일 주소, 로그인 제공자 연결 정보)과 <strong>② <code>shift_alarms_backups</code> 테이블의 클라우드 백업 데이터 1건</strong>입니다.</p>
     <ul>
-      <li><strong>앱에서 삭제:</strong> [설정 → 백업 관리 → 계정·클라우드 데이터 삭제]로 클라우드 백업을 지우고 로그아웃할 수 있습니다. 기기의 모든 데이터까지 지우려면 [설정 → 앱 정보 → 앱 데이터 초기화]를 사용합니다.</li>
-      <li><strong>계정 자체의 삭제:</strong> 앱 안의 [계정·클라우드 데이터 삭제]는 클라우드 백업과 로그인 세션을 삭제하며, Supabase Auth에 등록된 로그인 계정 기록은 남습니다. 계정 기록까지 완전히 지우려면 <a href="mailto:shiftday.app@gmail.com">shiftday.app@gmail.com</a>으로 계정 삭제를 요청해 주세요. 카카오 계정에서 앱 연결을 해제하는 경우에도 같은 삭제가 진행됩니다.</li>
+      <li><strong>앱에서 한 번에 삭제:</strong> [설정 → 백업 관리 → 계정·클라우드 데이터 삭제]를 누르고 확인 창에서 [계정 삭제]를 누르면 <strong>Supabase Auth 로그인 계정과 클라우드 백업이 모두 즉시 삭제</strong>되고 로그아웃됩니다. 기기의 모든 데이터까지 지우려면 [설정 → 앱 정보 → 앱 데이터 초기화]를 사용합니다.</li>
+      <li><strong>이메일 요청(보조 방법):</strong> 앱에 로그인할 수 없거나 앱 안에서 삭제가 되지 않는 경우에는 <a href="mailto:shiftday.app@gmail.com">shiftday.app@gmail.com</a>으로 계정 삭제를 요청해 주세요. 확인 후 지체 없이(늦어도 10일 이내) 로그인 계정과 클라우드 백업을 삭제합니다. 카카오 계정에서 앱 연결을 해제하는 경우에도 같은 삭제가 진행됩니다.</li>
     </ul>
   </section>
 
@@ -238,11 +238,11 @@
     <ol class="steps">
       <li>앱의 <strong>[설정]</strong> 탭을 엽니다.</li>
       <li><strong>[백업 관리]</strong> 카드에서 <strong>[계정·클라우드 데이터 삭제]</strong>를 누릅니다.</li>
-      <li>확인 창에서 <strong>[삭제하고 로그아웃]</strong>을 누릅니다.</li>
+      <li>확인 창에서 <strong>[계정 삭제]</strong>를 누릅니다.</li>
     </ol>
     <ul>
-      <li>이 계정의 클라우드 백업 데이터를 서버에서 삭제하고 로그아웃합니다. 이 기기의 근무표·알람·메모는 그대로 남습니다.</li>
-      <li>인터넷 연결 문제 등으로 삭제가 실패하면 로그인이 유지되고 실패 사유가 표시되며, <strong>[계정·클라우드 데이터 삭제]</strong>를 다시 눌러 재시도할 수 있습니다.</li>
+      <li><strong>Supabase Auth 로그인 계정</strong>과 이 계정의 <strong>클라우드 백업 데이터</strong>를 서버에서 즉시 함께 삭제하고 로그아웃합니다. 이 기기의 근무표·알람·메모는 그대로 남습니다.</li>
+      <li>인터넷 연결 문제 등으로 삭제가 실패하면 로그인이 유지되고 실패 사유가 표시되며, <strong>[계정·클라우드 데이터 삭제]</strong>를 다시 눌러 재시도할 수 있습니다. 이미 삭제된 계정이거나 로그인이 만료된 경우에는 <strong>[이 기기에서 로그아웃]</strong>으로 이 기기의 로그인 정보만 지울 수 있습니다.</li>
     </ul>
 
     <h3>B. 기기의 모든 데이터까지 삭제</h3>
@@ -260,7 +260,7 @@
 
   <section class="card" id="s3">
     <h2><span class="num">03</span>방법 2 — 이메일로 계정 삭제 요청</h2>
-    <p>앱 안에서 지워지지 않는 로그인 계정 기록까지 완전히 삭제하려면 아래 주소로 요청해 주세요.</p>
+    <p>앱에 로그인할 수 없거나 앱 안에서 삭제가 되지 않는 경우에는 아래 주소로 계정 삭제를 요청해 주세요. 확인 후 지체 없이 로그인 계정과 클라우드 백업을 함께 삭제합니다.</p>
     <ul>
       <li><strong>받는 곳:</strong> <a href="mailto:shiftday.app@gmail.com">shiftday.app@gmail.com</a></li>
       <li><strong>제목 예:</strong> [모두의 교대] 계정 삭제 요청</li>
@@ -281,7 +281,7 @@
           <tr>
             <td>인증 계정<br>(Supabase Auth)</td>
             <td>계정 식별자(<code>user_id</code>), 로그인 이메일 주소, 카카오/Google 로그인 제공자 연결 정보</td>
-            <td>계정 기록은 남고 로그인 세션만 로그아웃</td>
+            <td>즉시 삭제</td>
             <td>삭제</td>
           </tr>
           <tr>
@@ -309,7 +309,7 @@
   <section class="card" id="s6">
     <h2><span class="num">06</span>처리 기간</h2>
     <ul>
-      <li><strong>앱 내 [계정·클라우드 데이터 삭제]:</strong> 즉시 처리됩니다(서버 응답 확인 후 완료 안내).</li>
+      <li><strong>앱 내 [계정·클라우드 데이터 삭제]:</strong> 즉시 처리됩니다. 로그인 계정과 클라우드 백업이 함께 삭제됩니다(서버 응답 확인 후 완료 안내).</li>
       <li><strong>앱 내 [앱 데이터 초기화]:</strong> 즉시 처리됩니다.</li>
       <li><strong>이메일 요청:</strong> 접수 확인 후 지체 없이, 늦어도 접수일로부터 10일 이내에 삭제하고 결과를 회신합니다.</li>
       <li><strong>카카오 연결 해제:</strong> 카카오의 연결 해제 알림을 받은 시점에 자동으로 처리됩니다.</li>
@@ -328,7 +328,7 @@
       <li><strong>개인정보 보호책임자:</strong> 성명: 김동진 (모두의 교대 팀)</li>
       <li><strong>이메일:</strong> <a href="mailto:shiftday.app@gmail.com">shiftday.app@gmail.com</a></li>
       <li><strong>개인정보처리방침:</strong> <a href="./privacy-policy.html">privacy-policy.html</a></li>
-      <li><strong>시행일:</strong> 2026년 12월 24일</li>
+      <li><strong>시행일:</strong> 2026년 12월 25일</li>
     </ul>
   </section>
 
