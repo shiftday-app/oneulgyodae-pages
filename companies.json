@@ -1,7 +1,7 @@
 {
  "format": "gyodae-companies",
  "version": 2,
- "updatedAt": "2026-12-25T10:35:00+09:00",
+ "updatedAt": "2026-12-26T06:40:00+09:00",
  "source": "교대근무 built-in seed v1.4.2 (실측 근무표 회사·조 명칭·오프셋 반영 581곳) + 2026-12-24 외부자료 고신뢰 검증 반영(불일치 7곳 교정, 신규 승격 85곳, 보류 21곳) + 2026-12-24 2차 후속검증 반영(신규 high 불일치 4곳 교정: SKC에보닉(울산)·롯데베르살리스엘라스토머·현대오씨아이·GS바이오) + 2026-12-24 3차 대규모 확장(공기업·해경 파출소·교통/CCTV관제·특수경비·항만·IDC·시설관리 신규 43곳, verified 41곳; 공식 채용공고·공공기관 자료·언론·현직 커뮤니티 근거) + 2026-12-24 4차 기존 공기업·경찰·소방 교차검증 반영(일근 5곳 삭제, 코레일테크 3조2교대 교정, 한국지역난방공사 검증 필요 보류, 중복·상충 2쌍 삭제 → 617곳, verified 499곳) + 2026-12-25 v2.7.25: 현대제철(인천4조2교대) 앵커 2026-12-05 교정 · SK하이닉스 라벨 A/B/C·키워드 A6B6C6 · 삼성전자(화성) sdd-24-d6s6g6 교정 · 신규 검증 6곳(삼성전자 무선사업부·삼성디스플레이 기흥3조·삼성SDI 수원·삼성전자 수원 신·삼성전자 천안·HCM 평택고덕)",
  "categories": [
   {
@@ -256,11 +256,11 @@
    "verified": true
   },
   {
-   "name": "LG디스플레이(NEW)",
+   "name": "LG디스플레이(4조3교대 · 신규)",
    "sector": "디스플레이",
    "category": "반도체·전자·디스플레이",
    "patternId": "lgd-new-28",
-   "keywords": "LG디스플레이,LGD,LG DISPLAY,NEW,4조3교대,28일,1·2·3,A,B,C,D",
+   "keywords": "LG디스플레이,LGD,LG DISPLAY,4조3교대,28일,1·2·3,A,B,C,D",
    "anchorDate": "2026-10-05",
    "teamCount": 4,
    "teamOffsets": [
@@ -918,7 +918,7 @@
    "sector": "반도체",
    "category": "반도체·전자·디스플레이",
    "patternId": "samsung-var-20",
-   "keywords": "삼성전자,삼성,화성,변형교대,변형,D,S,G,A,B,C,D",
+   "keywords": "삼성전자,삼성,화성,변형교대,변형,D,S,G,A,B,C",
    "anchorDate": "2026-12-03",
    "teamCount": 4,
    "teamOffsets": [
@@ -1076,11 +1076,11 @@
    "verified": true
   },
   {
-   "name": "삼성전자(수원)(4조3교대)(신)",
+   "name": "삼성전자(수원)(4조3교대)",
    "sector": "전자",
    "category": "반도체·전자·디스플레이",
    "patternId": "samsung-20-suwin-n5e5d5",
-   "keywords": "삼성전자,수원,4조3교대,신,야5휴2후5휴1전5휴2,전,후,야,휴,A조,B조,C조,D조",
+   "keywords": "삼성전자,수원,4조3교대,야5휴2후5휴1전5휴2,전,후,야,휴,A조,B조,C조,D조",
    "teamCount": 4,
    "teamLabels": [
     "A조",
@@ -1196,11 +1196,11 @@
    "verified": true
   },
   {
-   "name": "LG디스플레이(4조3교대 신형)",
+   "name": "LG디스플레이(4조3교대)",
    "sector": "디스플레이",
    "category": "반도체·전자·디스플레이",
    "patternId": "lgd-28-777",
-   "keywords": "LG디스플레이,LGD,LGDisplay,4조3교대,신형,28일,전·후·야·휴,A,B,C,D",
+   "keywords": "LG디스플레이,LGD,LGDisplay,4조3교대,28일,전·후·야·휴,A,B,C,D",
    "anchorDate": "2026-11-04",
    "teamCount": 4,
    "teamLabels": [
@@ -1400,7 +1400,7 @@
    "sector": "반도체소재",
    "category": "반도체·전자·디스플레이",
    "patternId": "r4-3333",
-   "keywords": "머크,Merck,Versum,버슘,반도체소재,평택,3333",
+   "keywords": "머크,Merck,Versum,버슘,반도체소재,평택",
    "teamCount": 4
   },
   {
@@ -1628,7 +1628,7 @@
    "sector": "반도체",
    "category": "반도체·전자·디스플레이",
    "patternId": "r4-3224",
-   "keywords": "온세미,onsemi,부천,파워반도체,MEMC,3224",
+   "keywords": "온세미,onsemi,부천,파워반도체,MEMC",
    "teamCount": 4
   },
   {
@@ -2502,7 +2502,7 @@
    "sector": "화학",
    "category": "석유화학·정유·제철",
    "patternId": "r53-323232",
-   "keywords": "SKC에보닉,SKC,에보닉,울산,5조3교대,323232,A조,B조,C조,D조,E조",
+   "keywords": "SKC에보닉,SKC,에보닉,울산,5조3교대,A조,B조,C조,D조,E조",
    "anchorDate": "2026-12-01",
    "teamCount": 5,
    "teamOffsets": [
@@ -3024,7 +3024,7 @@
    "sector": "화학",
    "category": "석유화학·정유·제철",
    "patternId": "r4-3333",
-   "keywords": "롯데에너지머티리얼즈,에너지머티리얼즈,롯데,일렉포일,4조2교대,3333,12일,1조,2조,3조,4조",
+   "keywords": "롯데에너지머티리얼즈,에너지머티리얼즈,롯데,일렉포일,4조2교대,12일,1조,2조,3조,4조",
    "anchorDate": "2026-12-10",
    "teamCount": 4,
    "teamOffsets": [
@@ -3330,7 +3330,7 @@
    "sector": "산업가스",
    "category": "석유화학·정유·제철",
    "patternId": "air-232",
-   "keywords": "에프덕,에어프로덕츠,Air Products,산업가스,울산,여수,평택,기흥,ASU,232",
+   "keywords": "에프덕,에어프로덕츠,Air Products,산업가스,울산,여수,평택,기흥,ASU",
    "teamCount": 4,
    "verified": true
   },
@@ -3339,7 +3339,7 @@
    "sector": "생활용품",
    "category": "석유화학·정유·제철",
    "patternId": "r4-4444",
-   "keywords": "유한킴벌리,유킴,김천,4444,주4휴4야4휴4,16일,A조,B조,C조,D조",
+   "keywords": "유한킴벌리,유킴,김천,주4휴4야4휴4,16일,A조,B조,C조,D조",
    "anchorDate": "2026-12-04",
    "teamCount": 4,
    "teamOffsets": [
@@ -3357,11 +3357,11 @@
    "verified": true
   },
   {
-   "name": "이수화학(4조2교대)2027후반기",
+   "name": "이수화학(4조2교대)",
    "sector": "화학",
    "category": "석유화학·정유·제철",
    "patternId": "r4-3333",
-   "keywords": "이수화학(4조2교대)2027후반기,야,주,휴,12일",
+   "keywords": "이수화학,4조2교대,야,주,휴,12일",
    "anchorDate": "2026-12-05",
    "teamCount": 4,
    "teamOffsets": [
@@ -6044,11 +6044,11 @@
    "verified": true
   },
   {
-   "name": "한국남동 강릉 5교대선택 2311",
+   "name": "한국남동발전(강릉)",
    "sector": "발전",
    "category": "공기업·발전·철도·공항",
    "patternId": "n1222-46",
-   "keywords": "한국남동,강릉,5교대,선택,2311,D,A,N,휴,10일,A,B,C,D,E",
+   "keywords": "한국남동,남동발전,강릉,5조,5교대,선택,D,A,N,휴,10일,A,B,C,D,E",
    "anchorDate": "2026-12-01",
    "teamCount": 5,
    "teamOffsets": [
@@ -6094,7 +6094,7 @@
    "sector": "발전",
    "category": "공기업·발전·철도·공항",
    "patternId": "n1222-36",
-   "keywords": "한국남동발전,남동발전,5조2교대,변형,D,A,N,휴,5일,A,B,C,D,E",
+   "keywords": "한국남동발전,남동발전,5조2교대,변형,D,A,N,휴,5일,B,C,E",
    "anchorDate": "2026-12-01",
    "teamCount": 5,
    "teamOffsets": [
@@ -6118,7 +6118,7 @@
    "sector": "발전",
    "category": "공기업·발전·철도·공항",
    "patternId": "n1222-37",
-   "keywords": "한국남동발전,남동발전,여수,5조2교대,D,A,N,휴,5일,A,B,C,D,E",
+   "keywords": "한국남동발전,남동발전,여수,5조2교대,D,A,N,휴,5일,B,C,E",
    "anchorDate": "2026-12-01",
    "teamCount": 5,
    "teamOffsets": [
@@ -6142,7 +6142,7 @@
    "sector": "발전",
    "category": "공기업·발전·철도·공항",
    "patternId": "n1222-48",
-   "keywords": "한국남동발전,남동발전,영동화력,D,N,비,7일,A,B,C,D",
+   "keywords": "한국남동발전,남동발전,영동화력,D,N,비,7일,A,B,C",
    "anchorDate": "2026-12-01",
    "teamCount": 4,
    "teamLabels": [
@@ -6218,7 +6218,7 @@
    "sector": "발전",
    "category": "공기업·발전·철도·공항",
    "patternId": "n1222-36",
-   "keywords": "한국남동발전,남동발전,고성,5조2교대,D,A,N,휴,5일,A,B,C,D,E",
+   "keywords": "한국남동발전,남동발전,고성,5조2교대,D,A,N,휴,5일,B,C,E",
    "anchorDate": "2026-12-01",
    "teamCount": 5,
    "teamOffsets": [
@@ -6264,7 +6264,7 @@
    "sector": "발전",
    "category": "공기업·발전·철도·공항",
    "patternId": "n1222-38",
-   "keywords": "한국남동발전,남동발전,분당발전본부,분당,D,A,N,비,5일,A,B,C,D,E",
+   "keywords": "한국남동발전,남동발전,분당발전본부,분당,D,A,N,비,5일,B,C,E",
    "anchorDate": "2026-12-01",
    "teamCount": 5,
    "teamOffsets": [
@@ -6288,7 +6288,7 @@
    "sector": "발전",
    "category": "공기업·발전·철도·공항",
    "patternId": "n1222-39",
-   "keywords": "한국남동발전,남동발전,삼천포,삼천포발전본부,한국남동발전 삼천포발전본부,5조,A,N,D,휴,5일,A,B,C,D,E",
+   "keywords": "한국남동발전,남동발전,삼천포,삼천포발전본부,한국남동발전 삼천포발전본부,5조,A,N,D,휴,5일,B,C,E",
    "anchorDate": "2026-12-01",
    "teamCount": 5,
    "teamOffsets": [
@@ -6312,7 +6312,7 @@
    "sector": "발전",
    "category": "공기업·발전·철도·공항",
    "patternId": "n1222-40",
-   "keywords": "한국남동발전,남동발전,여수,D,A,N,비,5일,A,B,C,D,E",
+   "keywords": "한국남동발전,남동발전,여수,D,A,N,비,5일,B,C,E",
    "anchorDate": "2026-12-01",
    "teamCount": 5,
    "teamOffsets": [
@@ -6360,7 +6360,7 @@
    "sector": "발전",
    "category": "공기업·발전·철도·공항",
    "patternId": "n1222-41",
-   "keywords": "한국남동발전,남동발전,여수발전본부,D,A,N,비,6일,A,B,C,D,E",
+   "keywords": "한국남동발전,남동발전,여수발전본부,D,A,N,비,6일,B,C,E",
    "anchorDate": "2026-12-01",
    "teamCount": 5,
    "teamOffsets": [
@@ -6384,7 +6384,7 @@
    "sector": "발전",
    "category": "공기업·발전·철도·공항",
    "patternId": "n1222-40",
-   "keywords": "한국남동발전,남동발전,영동에코,D,A,N,비,5일,A,B,C,D,E",
+   "keywords": "한국남동발전,남동발전,영동에코,D,A,N,비,5일,B,C,E",
    "anchorDate": "2026-12-01",
    "teamCount": 5,
    "teamOffsets": [
@@ -6408,7 +6408,7 @@
    "sector": "발전",
    "category": "공기업·발전·철도·공항",
    "patternId": "n1222-19",
-   "keywords": "한국남동발전,남동발전,영동화력,AN,D,휴,5일,A,B,C,D,E",
+   "keywords": "한국남동발전,남동발전,영동화력,AN,D,휴,5일,A,B,C,E",
    "anchorDate": "2026-12-05",
    "teamCount": 5,
    "teamOffsets": [
@@ -6432,7 +6432,7 @@
    "sector": "발전",
    "category": "공기업·발전·철도·공항",
    "patternId": "n1222-19",
-   "keywords": "한국남동발전,남동발전,영흥화력,D,A,휴,5일,A,B,C,D,E",
+   "keywords": "한국남동발전,남동발전,영흥화력,D,A,휴,5일,B,C,E",
    "anchorDate": "2026-12-04",
    "teamCount": 5,
    "teamOffsets": [
@@ -6478,7 +6478,7 @@
    "sector": "발전",
    "category": "공기업·발전·철도·공항",
    "patternId": "n1222-39",
-   "keywords": "한국남동발전,남동발전,석탄5조,영흥,A,N,D,휴,5일,A,B,C,D,E",
+   "keywords": "한국남동발전,남동발전,석탄5조,영흥,A,N,D,휴,5일,B,C,E",
    "anchorDate": "2026-12-01",
    "teamCount": 5,
    "teamOffsets": [
@@ -6558,7 +6558,7 @@
    "sector": "공공시설",
    "category": "공기업·발전·철도·공항",
    "patternId": "n1222-30",
-   "keywords": "서울생활사박물관,생활사박물관,박물관,N,H,D,4일,A,B,C,D",
+   "keywords": "서울생활사박물관,생활사박물관,박물관,N,H,D,4일,A,B,C",
    "anchorDate": "2026-12-01",
    "teamCount": 4,
    "teamOffsets": [
@@ -6657,7 +6657,7 @@
    "sector": "가스",
    "category": "공기업·발전·철도·공항",
    "patternId": "n1222-34",
-   "keywords": "가스공사,평택,LNG,기지,5조3교대,2242",
+   "keywords": "가스공사,평택,LNG,기지,5조3교대",
    "teamCount": 5,
    "teamOffsets": [
     0,
@@ -6711,7 +6711,7 @@
    "sector": "발전",
    "category": "공기업·발전·철도·공항",
    "patternId": "r53-323232",
-   "keywords": "한국남동발전,남동발전,여수,5조3교대,D,A,N,휴,5일,A,B,C,D,E,323232",
+   "keywords": "한국남동발전,남동발전,여수,5조3교대,D,A,N,휴,5일,B,C,E",
    "anchorDate": "2026-12-01",
    "teamCount": 5,
    "teamOffsets": [
@@ -6735,7 +6735,7 @@
    "sector": "발전",
    "category": "공기업·발전·철도·공항",
    "patternId": "r53-323232",
-   "keywords": "남부발전,하동,신인천,5조3교대,323232",
+   "keywords": "남부발전,하동,신인천,5조3교대",
    "teamCount": 5,
    "teamOffsets": [
     0,
@@ -6758,7 +6758,7 @@
    "sector": "발전",
    "category": "공기업·발전·철도·공항",
    "patternId": "r53-323232",
-   "keywords": "남부발전,하동,화력,5조3교대,323232",
+   "keywords": "남부발전,하동,화력,5조3교대",
    "teamCount": 5,
    "teamOffsets": [
     0,
@@ -6788,7 +6788,7 @@
    "sector": "발전",
    "category": "공기업·발전·철도·공항",
    "patternId": "r53-323232",
-   "keywords": "동서발전,당진,울산,호남,5조3교대,323232",
+   "keywords": "동서발전,당진,울산,호남,5조3교대",
    "teamCount": 5,
    "teamOffsets": [
     0,
@@ -6811,7 +6811,7 @@
    "sector": "발전",
    "category": "공기업·발전·철도·공항",
    "patternId": "r53-323232",
-   "keywords": "동서발전,당진,화력,5조3교대,323232",
+   "keywords": "동서발전,당진,화력,5조3교대",
    "teamCount": 5,
    "teamOffsets": [
     0,
@@ -6834,7 +6834,7 @@
    "sector": "발전",
    "category": "공기업·발전·철도·공항",
    "patternId": "r53-323232",
-   "keywords": "동서발전,울산,복합화력,5조3교대,323232",
+   "keywords": "동서발전,울산,복합화력,5조3교대",
    "teamCount": 5,
    "teamOffsets": [
     0,
@@ -6857,7 +6857,7 @@
    "sector": "발전",
    "category": "공기업·발전·철도·공항",
    "patternId": "r53-323232",
-   "keywords": "서부발전,태안,평택,5조3교대,323232",
+   "keywords": "서부발전,태안,평택,5조3교대",
    "teamCount": 5,
    "teamOffsets": [
     0,
@@ -6880,7 +6880,7 @@
    "sector": "발전",
    "category": "공기업·발전·철도·공항",
    "patternId": "r53-323232",
-   "keywords": "서부발전,태안,화력,5조3교대,323232",
+   "keywords": "서부발전,태안,화력,5조3교대",
    "teamCount": 5,
    "teamOffsets": [
     0,
@@ -6903,7 +6903,7 @@
    "sector": "발전",
    "category": "공기업·발전·철도·공항",
    "patternId": "r53-323232",
-   "keywords": "서부발전,평택,복합화력,5조3교대,323232",
+   "keywords": "서부발전,평택,복합화력,5조3교대",
    "teamCount": 5,
    "teamOffsets": [
     0,
@@ -6933,7 +6933,7 @@
    "sector": "원자력",
    "category": "공기업·발전·철도·공항",
    "patternId": "r53-323232",
-   "keywords": "한수원,원전,월성,고리,한빛,한울,5조3교대,323232",
+   "keywords": "한수원,원전,월성,고리,한빛,한울,5조3교대",
    "teamCount": 5,
    "teamOffsets": [
     0,
@@ -6956,7 +6956,7 @@
    "sector": "원자력",
    "category": "공기업·발전·철도·공항",
    "patternId": "r53-323232",
-   "keywords": "한수원,고리,부산,원전,5조3교대,323232",
+   "keywords": "한수원,고리,부산,원전,5조3교대",
    "teamCount": 5,
    "teamOffsets": [
     0,
@@ -6979,7 +6979,7 @@
    "sector": "원자력",
    "category": "공기업·발전·철도·공항",
    "patternId": "r53-323232",
-   "keywords": "한수원,월성,경주,원전,5조3교대,323232",
+   "keywords": "한수원,월성,경주,원전,5조3교대",
    "teamCount": 5,
    "teamOffsets": [
     0,
@@ -7002,7 +7002,7 @@
    "sector": "원자력",
    "category": "공기업·발전·철도·공항",
    "patternId": "r53-323232",
-   "keywords": "한수원,한빛,영광,원전,5조3교대,323232",
+   "keywords": "한수원,한빛,영광,원전,5조3교대",
    "teamCount": 5,
    "teamOffsets": [
     0,
@@ -7025,7 +7025,7 @@
    "sector": "원자력",
    "category": "공기업·발전·철도·공항",
    "patternId": "r53-323232",
-   "keywords": "한수원,한울,울진,원전,5조3교대,323232",
+   "keywords": "한수원,한울,울진,원전,5조3교대",
    "teamCount": 5,
    "teamOffsets": [
     0,
@@ -7069,7 +7069,7 @@
    "sector": "발전",
    "category": "공기업·발전·철도·공항",
    "patternId": "r53-323232",
-   "keywords": "중부발전,보령,서천,신보령,5조3교대,323232",
+   "keywords": "중부발전,보령,서천,신보령,5조3교대",
    "teamCount": 5,
    "teamOffsets": [
     0,
@@ -7092,7 +7092,7 @@
    "sector": "발전",
    "category": "공기업·발전·철도·공항",
    "patternId": "r53-323232",
-   "keywords": "중부발전,보령,화력,5조3교대,323232",
+   "keywords": "중부발전,보령,화력,5조3교대",
    "teamCount": 5,
    "teamOffsets": [
     0,
@@ -7151,7 +7151,7 @@
    "sector": "발전정비",
    "category": "공기업·발전·철도·공항",
    "patternId": "r4-2123",
-   "keywords": "한전산업개발,발전정비,2123,주2휴1야2휴3",
+   "keywords": "한전산업개발,발전정비,주2휴1야2휴3",
    "teamCount": 4
   },
   {
@@ -10853,7 +10853,7 @@
    "sector": "바이오",
    "category": "자동차·조선·식품·바이오",
    "patternId": "r4-4334",
-   "keywords": "삼바,바이오,인천,송도,4334,4조2교대,주야연속",
+   "keywords": "삼바,바이오,인천,송도,4조2교대,주야연속",
    "teamCount": 4,
    "teamOffsets": [
     0,
@@ -10926,7 +10926,7 @@
    "sector": "기계·펌프",
    "category": "자동차·조선·식품·바이오",
    "patternId": "r4-4444",
-   "keywords": "에드워드,Edwards,반도체펌프,4444",
+   "keywords": "에드워드,Edwards,반도체펌프",
    "teamCount": 4
   },
   {
@@ -11725,7 +11725,7 @@
    "sector": "교통관제",
    "category": "보안·물류·교통",
    "patternId": "r4-juyabibi",
-   "keywords": "경기도교통정보센터,교통정보,상황근무,4조2교대,주간,야간,비번,비번",
+   "keywords": "경기도교통정보센터,교통정보,상황근무,4조2교대,주간,야간,비번",
    "teamCount": 4,
    "teamOffsets": [
     0,
