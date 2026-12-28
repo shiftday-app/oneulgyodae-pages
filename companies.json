@@ -2252,7 +2252,7 @@
    "verified": true
   },
   {
-   "name": "LG화학(주야비)",
+   "name": "LG화학",
    "sector": "석유화학",
    "category": "석유화학·정유·제철",
    "patternId": "lg-3-juyabi",
@@ -7186,7 +7186,7 @@
    "verified": true
   },
   {
-   "name": "119산불특수대응단 (당비당비비)",
+   "name": "119산불특수대응단",
    "sector": "소방",
    "category": "소방·경찰·해경·교정·관제",
    "patternId": "fire-5-dangbidangbi",
@@ -7210,7 +7210,7 @@
    "verified": true
   },
   {
-   "name": "119산불특수대응단 (주주당비비)",
+   "name": "119산불특수대응단",
    "sector": "소방",
    "category": "소방·경찰·해경·교정·관제",
    "patternId": "fire-5-jujudangbi",
@@ -7234,7 +7234,7 @@
    "verified": true
   },
   {
-   "name": "119종합상황실(당비휴휴)",
+   "name": "119종합상황실",
    "sector": "소방관제",
    "category": "소방·경찰·해경·교정·관제",
    "patternId": "n1222-13",
@@ -7666,7 +7666,7 @@
    "verified": true
   },
   {
-   "name": "경찰(당비반)",
+   "name": "경찰",
    "sector": "경찰",
    "category": "소방·경찰·해경·교정·관제",
    "patternId": "n1222-05",
@@ -7686,7 +7686,7 @@
    "verified": true
   },
   {
-   "name": "경찰(당비휴)",
+   "name": "경찰",
    "sector": "경찰",
    "category": "소방·경찰·해경·교정·관제",
    "patternId": "r32-dangbi-off",
@@ -7706,7 +7706,7 @@
    "verified": true
   },
   {
-   "name": "경찰(당휴비)",
+   "name": "경찰",
    "sector": "경찰",
    "category": "소방·경찰·해경·교정·관제",
    "patternId": "n1222-06",
@@ -7818,7 +7818,7 @@
    "verified": true
   },
   {
-   "name": "경찰(서울 주야휴비)",
+   "name": "경찰(서울)",
    "sector": "경찰",
    "category": "소방·경찰·해경·교정·관제",
    "patternId": "r4-juyahyubi",
@@ -7900,7 +7900,7 @@
    "verified": true
   },
   {
-   "name": "경찰(주야휴일)",
+   "name": "경찰",
    "sector": "경찰",
    "category": "소방·경찰·해경·교정·관제",
    "patternId": "n1222-23",
@@ -8084,7 +8084,7 @@
    "verified": true
   },
   {
-   "name": "경찰4교대(주야휴비)",
+   "name": "경찰4교대",
    "sector": "경찰",
    "category": "소방·경찰·해경·교정·관제",
    "patternId": "r4-juyahyubi",
@@ -8350,7 +8350,7 @@
    "verified": true
   },
   {
-   "name": "소방본부 (서울 당비비)",
+   "name": "소방본부(서울)",
    "sector": "소방",
    "category": "소방·경찰·해경·교정·관제",
    "patternId": "r31-dangbibi",
@@ -8370,7 +8370,7 @@
    "verified": true
   },
   {
-   "name": "소방본부(강원 당비비)",
+   "name": "소방본부(강원)",
    "sector": "소방",
    "category": "소방·경찰·해경·교정·관제",
    "patternId": "r31-dangbibi",
@@ -8430,7 +8430,7 @@
    "verified": true
   },
   {
-   "name": "소방본부(경기 당비휴)",
+   "name": "소방본부(경기)",
    "sector": "소방",
    "category": "소방·경찰·해경·교정·관제",
    "patternId": "r32-dangbi-off",
@@ -8470,7 +8470,7 @@
    "verified": true
   },
   {
-   "name": "소방본부(경남 당비비)",
+   "name": "소방본부(경남)",
    "sector": "소방",
    "category": "소방·경찰·해경·교정·관제",
    "patternId": "r31-dangbibi",
@@ -8532,7 +8532,7 @@
    "verified": true
   },
   {
-   "name": "소방본부(경북 당비비)",
+   "name": "소방본부(경북)",
    "sector": "소방",
    "category": "소방·경찰·해경·교정·관제",
    "patternId": "r31-dangbibi",
@@ -8754,7 +8754,7 @@
    "verified": true
   },
   {
-   "name": "소방본부(신 당비비)",
+   "name": "소방본부(신)",
    "sector": "소방",
    "category": "소방·경찰·해경·교정·관제",
    "patternId": "r31-dangbibi",
@@ -8774,7 +8774,7 @@
    "verified": true
   },
   {
-   "name": "소방본부(인천 당비비)",
+   "name": "소방본부(인천)",
    "sector": "소방",
    "category": "소방·경찰·해경·교정·관제",
    "patternId": "r31-dangbibi",
@@ -8814,7 +8814,7 @@
    "verified": true
   },
   {
-   "name": "소방본부(전남 당당비비휴휴)",
+   "name": "소방본부(전남)",
    "sector": "소방",
    "category": "소방·경찰·해경·교정·관제",
    "patternId": "n1222-11",
@@ -8834,7 +8834,7 @@
    "verified": true
   },
   {
-   "name": "소방본부(전남 당비비)",
+   "name": "소방본부(전남)",
    "sector": "소방",
    "category": "소방·경찰·해경·교정·관제",
    "patternId": "r31-dangbibi",
@@ -8934,7 +8934,7 @@
    "verified": true
   },
   {
-   "name": "소방본부(충남 당비비)",
+   "name": "소방본부(충남)",
    "sector": "소방",
    "category": "소방·경찰·해경·교정·관제",
    "patternId": "r31-dangbibi",
@@ -8996,7 +8996,7 @@
    "verified": true
   },
   {
-   "name": "소방본부(충북 당비비)",
+   "name": "소방본부(충북)",
    "sector": "소방",
    "category": "소방·경찰·해경·교정·관제",
    "patternId": "r31-dangbibi",
@@ -9232,7 +9232,7 @@
    ]
   },
   {
-   "name": "경찰(주야비일)",
+   "name": "경찰",
    "sector": "경찰",
    "category": "소방·경찰·해경·교정·관제",
    "patternId": "n1222-43",
@@ -9274,7 +9274,7 @@
    "verified": true
   },
   {
-   "name": "경찰5교대(주야심비휴주야비비휴)",
+   "name": "경찰5교대",
    "sector": "경찰",
    "category": "소방·경찰·해경·교정·관제",
    "patternId": "n1222-44",
@@ -9858,7 +9858,7 @@
    ]
   },
   {
-   "name": "서울교통공사(주휴비야)",
+   "name": "서울교통공사",
    "sector": "보안",
    "category": "보안·물류·교통",
    "patternId": "n1222-15",
@@ -10124,7 +10124,7 @@
    "verified": true
   },
   {
-   "name": "기아차(2주야)",
+   "name": "기아차",
    "sector": "제조",
    "category": "자동차·조선·식품·바이오",
    "patternId": "n1222-12",
@@ -10589,7 +10589,7 @@
    "verified": true
   },
   {
-   "name": "현대자동차(주아)",
+   "name": "현대자동차",
    "sector": "자동차",
    "category": "자동차·조선·식품·바이오",
    "patternId": "r22-5252",
@@ -11683,7 +11683,7 @@
    "verified": true
   },
   {
-   "name": "해양경찰 파출소(당비휴)",
+   "name": "해양경찰 파출소",
    "sector": "해양경찰",
    "category": "소방·경찰·해경·교정·관제",
    "patternId": "r32-dangbi-off",
@@ -11702,7 +11702,7 @@
    "verified": true
   },
   {
-   "name": "해양경찰 도서지역 파출소(당비비)",
+   "name": "해양경찰 도서지역 파출소",
    "sector": "해양경찰",
    "category": "소방·경찰·해경·교정·관제",
    "patternId": "r31-dangbibi",
