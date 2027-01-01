@@ -185,7 +185,7 @@
   <header class="hero">
     <span class="app">모두의 교대 · com.jin.shiftalarm.store</span>
     <h1>계정 삭제 안내</h1>
-    <p>시행일 2026년 12월 29일</p>
+    <p>시행일 2027년 1월 1일</p>
   </header>
 
   <div class="meta">
@@ -202,9 +202,9 @@
       <dd><a href="mailto:shifday.app@gmail.com">shifday.app@gmail.com</a></dd>
       <!-- 버전 표기: 최신 버전은 아래 dd 한 줄만 교체 -->
       <dt>최신 버전</dt>
-      <dd>v2.7.66 (versionCode 117)</dd>
+      <dd>v2.7.77 (versionCode 128)</dd>
       <dt>시행일</dt>
-      <dd>2026년 12월 29일</dd>
+      <dd>2027년 1월 1일</dd>
     </dl>
   </div>
 
@@ -225,10 +225,10 @@
   <section class="card" id="s1">
     <h2><span class="num">01</span>한눈에 보기</h2>
     <p><strong>모두의 교대</strong>(패키지명 <code>com.jin.shiftalarm.store</code>)는 로그인 없이(게스트 모드) 모든 기능을 이용할 수 있고, 카카오 또는 Google 로그인은 클라우드 자동 백업을 선택적으로 사용할 때만 이용합니다.</p>
-    <p>계정과 관련해 서버에 저장되는 정보는 <strong>① Supabase Auth 로그인 계정</strong>(계정 식별자 <code>user_id</code>, 이메일 주소, 로그인 제공자 연결 정보)과 <strong>② <code>shift_alarms_backups</code> 테이블의 클라우드 백업 데이터 1건</strong>입니다.</p>
+    <p>계정과 관련해 서버에 저장되는 정보는 <strong>① Supabase Auth 로그인 계정</strong>(계정 식별자 <code>user_id</code>, 이메일 주소, 로그인 제공자 연결 정보), <strong>② <code>shift_alarms_backups</code> 테이블의 최신 클라우드 백업 1건</strong>, <strong>③ <code>shift_alarms_backups_history</code> 테이블의 이전 백업 최대 3건</strong>입니다.</p>
     <ul>
-      <li><strong>앱에서 한 번에 삭제:</strong> [설정 → 백업 관리 → 계정·클라우드 데이터 삭제]를 누르고 확인 창에서 [계정 삭제]를 누르면 <strong>Supabase Auth 로그인 계정과 클라우드 백업이 모두 즉시 삭제</strong>되고 로그아웃됩니다. 기기의 모든 데이터까지 지우려면 [설정 → 앱 정보 → 앱 데이터 초기화]를 사용합니다.</li>
-      <li><strong>이메일 요청(보조 방법):</strong> 앱에 로그인할 수 없거나 앱 안에서 삭제가 되지 않는 경우에는 <a href="mailto:shifday.app@gmail.com">shifday.app@gmail.com</a>으로 계정 삭제를 요청해 주세요. 확인 후 지체 없이(늦어도 10일 이내) 로그인 계정과 클라우드 백업을 삭제합니다. 카카오 계정에서 앱 연결을 해제하는 경우에도 같은 삭제가 진행됩니다.</li>
+      <li><strong>앱에서 한 번에 삭제:</strong> [설정 → 백업 관리 → 계정·클라우드 데이터 삭제]를 누르고 확인 창에서 [계정 삭제]를 누르면 <strong>Supabase Auth 로그인 계정과 클라우드 백업(최신 백업 <code>shift_alarms_backups</code>과 이전 백업 이력 <code>shift_alarms_backups_history</code> 모두)이 즉시 삭제</strong>되고 로그아웃됩니다. 기기의 모든 데이터까지 지우려면 [설정 → 앱 정보 → 앱 데이터 초기화]를 사용합니다. 다만 [앱 데이터 초기화]는 최신 클라우드 백업만 삭제하고 이전 백업 이력은 계정에 남으므로, 이력까지 지우려면 [계정·클라우드 데이터 삭제]나 이메일 요청을 이용해 주세요.</li>
+      <li><strong>이메일 요청(보조 방법):</strong> 앱에 로그인할 수 없거나 앱 안에서 삭제가 되지 않는 경우에는 <a href="mailto:shifday.app@gmail.com">shifday.app@gmail.com</a>으로 계정 삭제를 요청해 주세요. 확인 후 지체 없이(늦어도 10일 이내) 로그인 계정과 클라우드 백업(최신 백업·이전 백업 이력 모두)을 삭제합니다. 카카오 계정에서 앱 연결을 해제하는 경우에도 같은 삭제가 진행됩니다.</li>
     </ul>
   </section>
 
@@ -242,7 +242,7 @@
       <li>확인 창에서 <strong>[계정 삭제]</strong>를 누릅니다.</li>
     </ol>
     <ul>
-      <li><strong>Supabase Auth 로그인 계정</strong>과 이 계정의 <strong>클라우드 백업 데이터</strong>를 서버에서 즉시 함께 삭제하고 로그아웃합니다. 이 기기의 근무표·알람·메모는 그대로 남습니다.</li>
+      <li><strong>Supabase Auth 로그인 계정</strong>과 이 계정의 <strong>클라우드 백업 데이터</strong>(최신 백업 <code>shift_alarms_backups</code> 및 이전 백업 이력 <code>shift_alarms_backups_history</code> 최대 3건)를 서버에서 즉시 함께 삭제하고 로그아웃합니다. 이 기기의 근무표·알람·메모는 그대로 남습니다.</li>
       <li>인터넷 연결 문제 등으로 삭제가 실패하면 로그인이 유지되고 실패 사유가 표시되며, <strong>[계정·클라우드 데이터 삭제]</strong>를 다시 눌러 재시도할 수 있습니다. 이미 삭제된 계정이거나 로그인이 만료된 경우에는 <strong>[이 기기에서 로그아웃]</strong>으로 이 기기의 로그인 정보만 지울 수 있습니다.</li>
     </ul>
 
@@ -252,16 +252,17 @@
     </ol>
     <ul>
       <li>근무표·알람·메모·급여 설정·배지 꾸미기·기기 백업 파일·로그인 정보가 모두 지워지고 첫 설치 상태로 돌아갑니다.</li>
-      <li>로그인한 계정의 클라우드 백업도 함께 삭제됩니다. 이 동작은 되돌릴 수 없습니다.</li>
+      <li>로그인한 계정의 최신 클라우드 백업(<code>shift_alarms_backups</code>)도 함께 삭제됩니다. 이 동작은 되돌릴 수 없습니다.</li>
+      <li>다만 이전 백업 이력(<code>shift_alarms_backups_history</code>, 최대 3건)은 계정에 남습니다. 이력까지 즉시 지우려면 아래 A의 [계정·클라우드 데이터 삭제]를 실행하거나 이메일로 삭제를 요청해 주세요.</li>
     </ul>
 
     <h3>C. 카카오 연결 해제</h3>
-    <p>카카오 로그인을 이용한 경우, 카카오 계정의 <strong>[연결된 서비스 관리]</strong>에서 이 앱의 연결을 해제하면 카카오의 연결 해제 알림을 받아 Supabase 인증 계정과 클라우드 백업을 함께 삭제합니다.</p>
+    <p>카카오 로그인을 이용한 경우, 카카오 계정의 <strong>[연결된 서비스 관리]</strong>에서 이 앱의 연결을 해제하면 카카오의 연결 해제 알림을 받아 Supabase 인증 계정과 클라우드 백업(최신 백업·이전 백업 이력 모두)을 함께 삭제합니다.</p>
   </section>
 
   <section class="card" id="s3">
     <h2><span class="num">03</span>방법 2 — 이메일로 계정 삭제 요청</h2>
-    <p>앱에 로그인할 수 없거나 앱 안에서 삭제가 되지 않는 경우에는 아래 주소로 계정 삭제를 요청해 주세요. 확인 후 지체 없이 로그인 계정과 클라우드 백업을 함께 삭제합니다.</p>
+    <p>앱에 로그인할 수 없거나 앱 안에서 삭제가 되지 않는 경우에는 아래 주소로 계정 삭제를 요청해 주세요. 확인 후 지체 없이 로그인 계정과 클라우드 백업(최신 백업·이전 백업 이력 모두)을 함께 삭제합니다.</p>
     <ul>
       <li><strong>받는 곳:</strong> <a href="mailto:shifday.app@gmail.com">shifday.app@gmail.com</a></li>
       <li><strong>제목 예:</strong> [모두의 교대] 계정 삭제 요청</li>
@@ -287,14 +288,20 @@
           </tr>
           <tr>
             <td>클라우드 백업<br>(<code>shift_alarms_backups</code>)</td>
-            <td>근무표 설정, 알람, 메모·일정, 급여 설정, 배지 꾸미기, 모임 근무표 정보, 백업 갱신 시각·앱 버전</td>
+            <td>최신 백업 1건 — 근무표 설정, 알람, 메모·일정, 급여 설정, 배지 꾸미기, 모임 근무표 정보, 화면 취향 설정(글씨·배지·메모 크기, 달력 표시 옵션, 모임 배율 등), 기본 휴가 배지 삭제 상태, 백업 갱신 시각·앱 버전</td>
+            <td>즉시 삭제</td>
             <td>삭제</td>
+          </tr>
+          <tr>
+            <td>이전 백업 이력<br>(<code>shift_alarms_backups_history</code>)</td>
+            <td>새 백업으로 덮어쓰기 직전의 이전 백업 최대 3건(최신 백업과 같은 항목: 근무표 설정, 알람, 메모·일정, 급여 설정, 배지 꾸미기, 모임 근무표 정보, 화면 취향 설정, 기본 휴가 배지 삭제 상태), 백업 시각·앱 버전. 3건을 넘는 오래된 행은 자동 삭제</td>
+            <td>즉시 삭제</td>
             <td>삭제</td>
           </tr>
         </tbody>
       </table>
     </div>
-    <p class="sub">카카오 계정의 [연결된 서비스 관리]에서 앱 연결을 해제해도 이메일 요청과 같이 인증 계정과 클라우드 백업이 함께 삭제됩니다. 기기에 저장된 로그인 토큰·세션은 [계정·클라우드 데이터 삭제] 또는 [앱 데이터 초기화] 시 지워집니다.</p>
+    <p class="sub">카카오 계정의 [연결된 서비스 관리]에서 앱 연결을 해제해도 이메일 요청과 같이 인증 계정과 클라우드 백업(최신 백업·이전 백업 이력 모두)이 함께 삭제됩니다. 기기에 저장된 로그인 토큰·세션은 [계정·클라우드 데이터 삭제] 또는 [앱 데이터 초기화] 시 지워집니다. 다만 [앱 데이터 초기화]는 최신 백업(<code>shift_alarms_backups</code>)만 삭제하며 이전 백업 이력(<code>shift_alarms_backups_history</code>)은 계정에 남습니다.</p>
   </section>
 
   <section class="card" id="s5">
@@ -311,8 +318,8 @@
   <section class="card" id="s6">
     <h2><span class="num">06</span>처리 기간</h2>
     <ul>
-      <li><strong>앱 내 [계정·클라우드 데이터 삭제]:</strong> 즉시 처리됩니다. 로그인 계정과 클라우드 백업이 함께 삭제됩니다(서버 응답 확인 후 완료 안내).</li>
-      <li><strong>앱 내 [앱 데이터 초기화]:</strong> 즉시 처리됩니다.</li>
+      <li><strong>앱 내 [계정·클라우드 데이터 삭제]:</strong> 즉시 처리됩니다. 로그인 계정과 클라우드 백업(최신 백업·이전 백업 이력 모두)이 함께 삭제됩니다(서버 응답 확인 후 완료 안내).</li>
+      <li><strong>앱 내 [앱 데이터 초기화]:</strong> 즉시 처리됩니다. 기기의 모든 데이터와 최신 클라우드 백업(<code>shift_alarms_backups</code>)이 삭제되며, 이전 백업 이력(<code>shift_alarms_backups_history</code>)은 계정에 남습니다.</li>
       <li><strong>이메일 요청:</strong> 접수 확인 후 지체 없이, 늦어도 접수일로부터 10일 이내에 삭제하고 결과를 회신합니다.</li>
       <li><strong>카카오 연결 해제:</strong> 카카오의 연결 해제 알림을 받은 시점에 자동으로 처리됩니다.</li>
     </ul>
@@ -331,7 +338,7 @@
       <li><strong>이메일:</strong> <a href="mailto:shifday.app@gmail.com">shifday.app@gmail.com</a></li>
       <li><strong>이용약관:</strong> <a href="./terms.html">terms.html</a></li>
       <li><strong>개인정보처리방침:</strong> <a href="./privacy-policy.html">privacy-policy.html</a></li>
-      <li><strong>시행일:</strong> 2026년 12월 29일</li>
+      <li><strong>시행일:</strong> 2027년 1월 1일</li>
     </ul>
   </section>
 
